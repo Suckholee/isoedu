@@ -1,0 +1,76 @@
+{
+  "programId": "kstartup-179820",
+  "title": "제42회 국제의료기기·병원설비전시회(KIMES 2027) 참가기업 모집 공고",
+  "analyzedAt": "2026-11-25T00:16:01.516608+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179820",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈",
+  "unresolved": [
+    "지원대상은입주/졸업또는서울10년미만,요건검토는서울10년미만으로기재해예외범위미확정.",
+    "주최공개홈만확인·실제로그인접수필드/파일제한·정정미확인.마감23:59는KStartup만명시."
+  ],
+  "eligibility": {
+    "summary": "서울바이오허브입주/졸업 또는서울소재바이오·의료창업10년미만기업.본사/주사무소·영업소·연구소등서울.요건검토문구는서울·10년을공통조건처럼적어입주졸업예외범위확인필요.",
+    "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+  },
+  "support": {
+    "summary": "4기업·1기업1부스 임차료/장치비 포함.2027.3.18~21 COEX.디자인에따라홍보그래픽요구·결과/실적사후제출.금전지원한도/비율·기타자부담미공표.",
+    "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+  },
+  "application": {
+    "summary": "서울바이오허브로그인→예약신청/프로그램→KIMES배너.서명/날인한모든자료1압축파일.11/30요건·12/3~7서면평가·12/11이메일결과."
+  },
+  "period": {
+    "start": "2026-11-13",
+    "end": "2026-11-27",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+  },
+  "evaluation": {
+    "summary": "서면기술30/시장20/기업역량20/지원적절30.위원5내외외부과반,산술평균70이상고득점4사·차순위가능.입주+2/졸업+1.평가점수/의견비공개.",
+    "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+  },
+  "exclusions": {
+    "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+  },
+  "businessPlan": {
+    "format": "지정참가계획서 최대3쪽·표/도식/이미지가능. 별도기술설명서해당항목만·미해당은해당없음.",
+    "reference": "HWP별첨2·3",
+    "sections": [
+      {
+        "name": "기업개요"
+      },
+      {
+        "name": "기술/제품특성·경쟁력·시장성"
+      },
+      {
+        "name": "인력/재무/실적역량·추진의지"
+      },
+      {
+        "name": "미팅포함참가계획·기대효과"
+      },
+      {
+        "name": "기술설명:적응증·모달리티·단계·기전·전임상/임상·시장·이미지"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "지정HWP5종",
+      "condition": "참가신청/계획/기술설명/개인정보동의/기업정보동의.서명/날인.개인정보5년,대표·담당서명.",
+      "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+    },
+    {
+      "name": "IR·기업증빙",
+      "condition": "IR자유양식(기밀제외),사업자등록증·국세/지방세완납·법인등기 모두최근3개월발급.",
+      "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+    },
+    {
+      "name": "우수성자료",
+      "condition": "선택,제품도식/그래픽추가요구가능.",
+      "reference": "KStartup 본문; KIMES모집PDF1~5쪽전문/3·4쪽표시각; HWP별첨5종전체; 스캔포스터PDF1쪽전면; 서울바이오허브공개홈"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "programId": "kstartup-179929",
+  "title": "모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집",
+  "analyzedAt": "2026-12-10T04:11:29.992831+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1xcxQGvTz5AiQP-pHuNcvXEdi_zISAdHOq82lMiegWCzN4w",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인",
+  "unresolved": [
+    "Google신청폼401로문항/필수동의/파일형식용량미확인·12/11재시도.",
+    "상세1/2차무관대포스터2차대상표기충돌·선정배점/자부담미공표·최신정정확인필요."
+  ],
+  "eligibility": {
+    "summary": "모두의창업프로젝트재도전자중사업모델/IR역량강화필요자·상세1/2차무관,포스터상단2차표기와대상범위충돌. 4팀선정,업종지역업력규모수치조건미기재·회사적합성미판정.",
+    "reference": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인"
+  },
+  "support": {
+    "summary": "지원기간12/17~2027-01-31,사전진단멘토링1회+1:1IR컨설팅2회이상/회2시간이상(대면/온라인변경가능),BM·투자전략·피치덱기획디자인(PPTX/PDF)·스토리/발표질의코칭·모의데모데이. 현금직접지원한도/비율미공표.",
+    "reference": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인"
+  },
+  "application": {
+    "summary": "12/10 18:00까지Google폼 https://forms.gle/4imaZq4hZepyvDVy6 에참가신청·기존아이디어자료제출. 공개GET401반복으로문항·파일형식/용량·동의미확인,우회/신청없음."
+  },
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-10",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인"
+  },
+  "evaluation": {
+    "summary": "서류평가12/10~15·4팀선정·12/17발표예정. 세부배점/제외/정정미공표.",
+    "reference": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인"
+  },
+  "exclusions": {
+    "items": [
+      "제외조건·자부담구체공표없음. 폼401로추가조건미확인."
+    ],
+    "reference": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인"
+  },
+  "businessPlan": {
+    "format": "기존모두의창업프로젝트아이디어자료재사용·별도신규사업계획서양식게시없음",
+    "reference": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "기존모두의창업참가신청서·사업계획등아이디어자료",
+      "condition": "필수·1/2차제출본(상세)·포스터2차표기충돌·폼파일조건401미확인",
+      "reference": "KStartup신청/서류/서류평가/지원/문의, 스캔포스터PDF1쪽전체시각(대상·기간·횟수·소요시간·QR), 공개신청폼401 확인"
+    }
+  ]
+}

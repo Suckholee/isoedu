@@ -1,0 +1,50 @@
+{
+  "programId": "kstartup-179854",
+  "title": "2026 첨단산업 스케일업 AX·PoC 지원 성과공유회",
+  "analyzedAt": "2026-11-26T00:06:51.948986+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179854",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML",
+  "unresolved": [
+    "공개온라인페이지는동적행사목록셸/연결확인중으로해당행사접수상태/최종동의내용미확인.0건표시로행사마감단정안함.",
+    "문의kwonyi@ccek.kr도메인표기는기관확인필요."
+  ],
+  "eligibility": {
+    "summary": "기술창업관심누구나.업종/지역/업력/규모제한미기재.",
+    "reference": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML"
+  },
+  "support": {
+    "summary": "무료참관·다과,12/3 14~17시의정부문화역이음모둠홀(평화로525).특강·AX/PoC성과·네트워킹,기업지원금신청과구분.",
+    "reference": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML"
+  },
+  "application": {
+    "summary": "온라인사전등록,방문/메일본문허용.공개HTML에성명/휴대전화/이메일/소속/유형·직접입력/목적·첨부·개인정보동의보이나Supabase연결확인중/모집0건셸로행사실제연결미검증."
+  },
+  "period": {
+    "start": "2026-11-20",
+    "end": "2026-12-02",
+    "deadlineTime": "17:00",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML"
+  },
+  "evaluation": {
+    "summary": "일반참관등록·선정평가없음.",
+    "reference": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML"
+  },
+  "exclusions": {
+    "reference": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "사전등록",
+      "condition": "본문제출서류없음.공개셸첨부선택필드는행사필수서류로단정안함.",
+      "reference": "KStartup신청/행사/문의·스캔PDF1쪽전면·대체TXT;공식행사신청페이지공개HTML"
+    }
+  ]
+}

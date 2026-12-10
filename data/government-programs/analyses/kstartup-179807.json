@@ -1,0 +1,56 @@
+{
+  "programId": "kstartup-179807",
+  "title": "제 2회 판다밋업 : AI 반도체 글로벌 파트너십 Innovation Bridge",
+  "analyzedAt": "2026-11-24T00:08:34.415060+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179807",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명",
+  "unresolved": [
+    "제목 제2회 AI반도체 대 첨부/폼 제4회 기후테크. 정정공지 여부 미확인.",
+    "본문 마감11/25 00:00 대 포스터11/25 날짜만 표기. 말일까지로 확대 해석하지 않음. 행사명목16:00종료 뒤16:10네트워킹 포함.",
+    "공개 신청폼에 구체적 개인정보 처리기관·보유기간 고지 미확인."
+  ],
+  "eligibility": {
+    "summary": "기후테크 관련 종사자 및 관심 있는 모든 참가자,40명 선착순. 소속 없는 개인도 신청 폼에 개인으로 기재. 업종·지역·업력 수치 제한 미기재.",
+    "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명"
+  },
+  "support": {
+    "summary": "11/26 GGGI3층 기후테크 정책·전력망 기술·해외진출 강연 및 네트워킹. 명목14:30~16:00, 입장14:00·네트워킹16:00~16:10. 참가비·보조금/비율/자부담 미공표.",
+    "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명"
+  },
+  "application": {
+    "summary": "공개 Google Form 등록, 메일/문자로 참가안내. 공고제목 제2회 AI반도체 대 실제포스터/본문/폼 제4회 기후테크 행사 불일치. 공식폼의 프로그램 기준으로 식별하되 원제목ID보존."
+  },
+  "period": {
+    "start": "2026-11-13",
+    "end": "2026-11-25",
+    "deadlineTime": "00:00",
+    "timezone": "Asia/Seoul",
+    "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명"
+  },
+  "evaluation": {
+    "summary": "신청자 선착순40명, 기업 선정·투자 확약 아님.",
+    "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명"
+  },
+  "exclusions": {
+    "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "참가정보",
+      "condition": "성명·연락처·이메일·소속(없으면 개인)·소재지·기업구분 필수.",
+      "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명"
+    },
+    {
+      "name": "사전질의",
+      "condition": "백종복단장/김종규대표 각 질문이 폼상 필수. 파일·사업계획서 업로드 없음. 개인정보 보유기간·구체적 처리 고지 미확인.",
+      "reference": "공개 K-Startup 본문; 포스터 JPG 전체·대체 TXT; Google Form 전체 문항/설명"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "programId": "kstartup-179714",
+  "title": "김해시중장년기술창업센터 2026년 하반기 신규 입주(자)기업 모집",
+  "analyzedAt": "2026-11-20T00:38:44.988944+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179714",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석.",
+  "unresolved": [
+    "입주기간 충돌: K-Startup 1년+1회연장과 첨부PDF 최대3년. 공식기관 최종기간 확인 필요.",
+    "기관 원본 다운로드2개가 문서 아닌 응답. URL/응답해시 origin-check-2026-11-20.json 보존, 다음날 재시도.",
+    "개인정보양식 수집항목은 생년월일인데 고유식별 주민번호 동의·평가위원 참여불가 문구 포함. 신청자 적용범위 기관 확인, 플랫폼 추가수집 안함. HWP 전체 시각 미검증."
+  ],
+  "eligibility": {
+    "summary": "공고일 기준 만40세 이상 전문/기술 분야 예비창업자 또는 창업3년 이내 기업(퇴직예정 재직자 가능). 센터 소재지 사업자등록, 예비창업자는 입주일6개월 이내 등록. 납세체납/채무불이행/참여제한 및 단순 숙박·임대·음식 등 제외. 본사·연구소 지사 입주 가능 문구의 정부지원 공간 중복 범위는 기관 확인."
+  },
+  "support": {
+    "summary": "공유사무실2개사, 임대료·관리비 무상, 사무공간/복사/전문가 멘토링·네트워크. 사업화지원 최대500만원은 별도 프로그램/선발 조건이며 자동 지급으로 확정하지 않음. 기본기간에 원문충돌 있어 기관 확인 필요.",
+    "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+  },
+  "application": {
+    "channel": "이메일 jo4679@gbia.or.kr 또는 방문접수(11/27 18:00)"
+  },
+  "period": {
+    "start": "2026-11-02",
+    "end": "2026-11-27",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+  },
+  "evaluation": {
+    "summary": "11/30 평가·12/1 결과·2027.1 입주 예정. 평균70점 이상 고득점,30/20/20/20/10 지표. 수상1/여성·장애인1/성실재창업1 또는 우수3 가점 해당 증빙 필요.",
+    "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+  },
+  "businessPlan": {
+    "format": "HWP 붙임1~3 지정서식, 명시 페이지 제한 없음. 입주6개월내 예비창업 등록 확약 체크. 허위사실 불이익 확인.",
+    "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석.",
+    "sections": [
+      {
+        "name": "아이템명·범주/소개·목표시장·경쟁차별성·개발단계·이미지"
+      },
+      {
+        "name": "대표/팀 역량·창업동기·입주후 추진계획"
+      },
+      {
+        "name": "제품사양·개발필요성/진척"
+      },
+      {
+        "name": "국내외 시장규모·향후3년 전망·수요처"
+      },
+      {
+        "name": "사업목표 및 달성방안·고용 등 파급효과"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "붙임1 입주신청서",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+    },
+    {
+      "name": "붙임2 사업계획서",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+    },
+    {
+      "name": "붙임3 개인정보 수집·이용·제공동의서",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+    },
+    {
+      "name": "기창업자 사업자등록증",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+    },
+    {
+      "name": "가점 증빙:2년내 정부수상/여성·장애인/성실경영평가 등",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세; 모집PDF1~3쪽(배치도2쪽 시각), HWP 신청서/사업계획서/개인정보동의 전체 추출, JPG 포스터·TXT 읽음. gbia 공식 notice1187 본문 확인, download.php 2개는 문서 아닌 HTML 응답으로 미확인, K-Startup 배포본으로 분석."
+    }
+  ]
+}

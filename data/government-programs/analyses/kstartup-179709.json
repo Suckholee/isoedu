@@ -1,0 +1,95 @@
+{
+  "programId": "kstartup-179709",
+  "title": "한국외국어대학교 창업보육센터 입주기업 모집",
+  "analyzedAt": "2026-11-21T00:12:02.539568+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179709",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증. HWPX 내장 첫쪽 Preview/PrvImage.png 시각 확인(외대 사진문구만·실제 공간사진은 별도JPG). 전체페이지 렌더검증과 구별.",
+  "unresolved": [
+    "자격 충돌: 공고3년미만 vs 신청서 기존업체2년미만. 표의2014시장/2018·2019일정 예시 연도 최신 서식 확인 필요.",
+    "입주기간 상세최대7년 vs 공고1년계약·최대5년연장 및6~7년차요금표 병존. 적용기간·월요금 최종 확인 필요.",
+    "문서 발급 유효기간·주민번호 요구범위·HWP전체 시각배치 및 담당기관 정정 미확인."
+  ],
+  "eligibility": {
+    "summary": "사업성 우수 기술형 예비창업자 또는 창업3년미만 기업. 전기·전자/정보통신/컴퓨터 및 해외수출 소비재 우대. 금융불량거래/센터제외업종/정부지원 부적격 등 제외. 본문3년미만이나 신청서 기존업체 칸은2년미만으로 불일치, 경계기업 판단 보류."
+  },
+  "support": {
+    "summary": "용인 한국외대 글로벌캠퍼스207호15평1실. 보증금330만원. 2층15평 표 기준가 월66만원/1~2년차442,200원(실적할인조건)·전기전화 별도. 최종 적용금액·부가세 기관확인. 시설/주차·교수자문·시제품·전시·IP지원 등, 정액 보조금 아님. 세액감면 문구는 공고기관 설명으로만 보존하고 개별 세무혜택 판단 안함.",
+    "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+  },
+  "application": {
+    "channel": "이메일 sjm@hufs.ac.kr, 11/22 23:59는 K-Startup 상세 기준"
+  },
+  "period": {
+    "start": "2026-11-03",
+    "end": "2026-11-22",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+  },
+  "evaluation": {
+    "summary": "서류(적격/계획/경영활동) 및 발표(사업설명·질의) 후 평균70점 이상 고득점. 수행능력·기술/시장/사업성, 세부 배점·발표분량 미명시.",
+    "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+  },
+  "exclusions": {
+    "items": [
+      "공고의 창업보육센터 제외 업종 및 금융 규제, 입주 적격 조건 확인."
+    ],
+    "reference": "K-Startup 상세, 입주 공고·입주 신청/계획·동의 HWP 각 본문/표, 호실 HWPX 문자 및 JPG 전체 시각"
+  },
+  "businessPlan": {
+    "format": "HWP 지정서식, 사업계획서 총10쪽 이내·보충자료 별첨가능. 예시연도2014/2018/2019 잔존·최신 적용연도 확인 후 작성, 임의 사실 삽입 안함.",
+    "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증.",
+    "sections": [
+      {
+        "name": "창업계획요약(사업개념·시장·아이템)"
+      },
+      {
+        "name": "사업개념·목적·핵심특성"
+      },
+      {
+        "name": "아이템 특성/개발진척·시장규모"
+      },
+      {
+        "name": "상품화·판매계획"
+      },
+      {
+        "name": "소요자금 및 조달계획(천원)"
+      },
+      {
+        "name": "사업화 추진일정"
+      },
+      {
+        "name": "대표자 경력·사업화/정부과제 실적"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "입주신청서 및10쪽 이내 사업계획서",
+      "condition": "필수",
+      "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+    },
+    {
+      "name": "대표자 주민등록등본·이력서",
+      "condition": "필수",
+      "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+    },
+    {
+      "name": "대표자 및 참여자별 개인정보 동의서",
+      "condition": "필수",
+      "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+    },
+    {
+      "name": "사업자등록증·법인등기부등본(해당시)",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+    },
+    {
+      "name": "재무제표 및 기타 평가증빙(해당시)",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세·붙임1입주공고/붙임2신청·10쪽계획·이력서/붙임3동의서 HWP BodyText/Section0 전문 재검토. 207호 JPG 및 HWPX 사진문구 확인. 모집 마감11/22, 전체HWP시각배치 미검증."
+    }
+  ]
+}

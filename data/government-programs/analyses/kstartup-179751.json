@@ -1,0 +1,41 @@
+{
+  "programId": "kstartup-179751",
+  "title": "[창업] 실패하지 않는 내 매장 자리 찾기",
+  "analyzedAt": "2026-11-18T00:19:39.457207+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179751",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1AWjVjjAs_0EbVmzEmvlKIW4928bg-8dkiQHh2MYyT4O0vQ",
+  "status": "공식 상세·첨부 분석 완료",
+  "reviewStatus": "complete",
+  "reviewScope": "공식 주최기관 안내·신청서 공개 문항, 스캔 PDF 포스터 1쪽 시각 확인",
+  "unresolved": [],
+  "eligibility": {
+    "summary": "만 19~39세 예비·초기 창업가. 오프라인은 마포 거주·재직·재학 우선, 다음 서북권, 참여목적·충실도, 미달 시 기타 지역 근거리순."
+  },
+  "support": {
+    "summary": "11/24·26 각 14~16시 마포청년나루 3층 또는 Zoom 무료, 두 회차 참석 필수. 입지·상권, 계약 및 고정비·손익 실습. 직접 지원금 없음.",
+    "reference": "공식 주최기관 안내·신청서 공개 문항, 스캔 PDF 포스터 1쪽 시각 확인"
+  },
+  "application": {
+    "channel": "https://www.naroo.or.kr/bbs/content.php?co_id=program_02&np_seq=1314"
+  },
+  "period": {
+    "start": "2026-11-09",
+    "end": "2026-11-23",
+    "deadlineTime": "14:00",
+    "timezone": "Asia/Seoul",
+    "reference": "공식 주최기관 안내·신청서 공개 문항, 스캔 PDF 포스터 1쪽 시각 확인"
+  },
+  "evaluation": "공고상 별도 심사 없음, 주최 양식은 오프라인 초과 시 우선순위 적용. 11/23 18:00 이전 개별 문자.",
+  "requiredDocuments": [
+    {
+      "name": "온라인 신청서(신청자 정보, 청년 연령·생활권, 참여 방식 택1, 아이템·참여 목적, 개인정보 및 촬영 동의)",
+      "condition": "필수",
+      "reference": "공식 주최기관 안내·신청서 공개 문항, 스캔 PDF 포스터 1쪽 시각 확인"
+    },
+    {
+      "name": "사고·질병 등 불참 페널티 면제 요청 시 증빙",
+      "condition": "해당 시",
+      "reference": "공식 주최기관 안내·신청서 공개 문항, 스캔 PDF 포스터 1쪽 시각 확인"
+    }
+  ]
+}

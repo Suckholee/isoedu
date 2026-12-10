@@ -1,0 +1,95 @@
+{
+  "programId": "kstartup-179748",
+  "title": "2027년 1인 창조기업 지원센터 상반기 신규 입주기업 1차 모집 공고",
+  "analyzedAt": "2026-11-29T03:00:21.688892+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179748",
+  "pdfUrl": "https://www.incheon.go.kr/comm/getFile?srvcId=MFNewInfo&upperNo=2046349&fileTy=ATTACH&fileNo=1",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터; 포스터 실제 시각 확인. ZIP 별첨 두 HWP와 KStartup 양식 바이트 대조.",
+  "unresolved": [
+    "공고와 신청서 평가표의 청년2점 가점 불일치 미해결",
+    "HWP 삽입 이미지·도형 및 개인정보 동의 고유식별정보 문구 최종 제출 범위 확인 필요"
+  ],
+  "eligibility": {
+    "summary": "IT·디지털·제조 등 429개 업종의 예비 또는 창업 7년 이내 1인 창조기업. 타 직장 재직/건강보험 직장가입 여부와 1인 인정범위 확인, KStartup 정회원·인천센터 지정 필요. JST 5층 공동형 10개사·좌석당 1명.",
+    "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+  },
+  "support": {
+    "summary": "지정석·집기·회의실, 교육·멘토링·마케팅·시제품 등. 현금 지원 한도·보조율 미공표. 월 55,000원 VAT 포함, 6개월 선납, 보증금 없음. 2027.1.1~12.31, 최장3년.",
+    "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+  },
+  "application": {
+    "summary": "gracejin@itp.or.kr 이메일. 신청서·계획서 PDF 1개와 증빙 PDF 1개로 구분, 업체명(대표자명) 파일명. 12/4 18시 이후 제외. 12/10 심사·12/11 통보·12/16~22 계약."
+  },
+  "period": {
+    "start": "2026-11-09",
+    "end": "2026-12-04",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터; 포스터 실제 시각 확인. ZIP 별첨 두 HWP와 KStartup 양식 바이트 대조."
+  },
+  "evaluation": {
+    "summary": "창업자30·사업계획20·기술20·시장20·기타10. 가점 최대3점: 최근2년 경진대회1·여성/장애인1·성실경영1/우수성실3. 양식 평가표에는 청년 만39세 이하2점이 추가되어 공고표와 충돌.",
+    "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+  },
+  "exclusions": {
+    "items": [
+      "인정범위 별첨의 제외 업종·상시근로자/공동창업·성장유예 규정 확인 필요. 허위서류·자격 미충족 제외. 프로그램 참여율 50% 미만은 연장 제외."
+    ],
+    "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+  },
+  "businessPlan": {
+    "format": "지정 HWP 작성 후 PDF 변환, 안내·청색글씨 수정, 평가표 삭제",
+    "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터",
+    "sections": [
+      {
+        "name": "아이템 개요·이미지·시장·차별성·개발단계",
+        "items": [],
+        "limit": "총10페이지 이내"
+      },
+      {
+        "name": "대표자/팀 역량·창업동기·입주 후 계획",
+        "items": [],
+        "limit": "총10페이지 이내"
+      },
+      {
+        "name": "제품·국내외 시장/3년 전망·목표·달성방안·파급효과",
+        "items": [],
+        "limit": "총10페이지 이내"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "입주신청서·사업계획서",
+      "condition": "공통·서명/날인, 계획서10쪽 이내",
+      "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+    },
+    {
+      "name": "기업신용정보·개인정보 동의서 및 이력서",
+      "condition": "공통·자필스캔/전자서명, 텍스트서명 불가",
+      "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+    },
+    {
+      "name": "사업자등록증명·4대보험명부·건강보험자격득실",
+      "condition": "창업기업",
+      "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+    },
+    {
+      "name": "2025·2026 매출·지식재산권·수출 실적",
+      "condition": "창업기업 해당 실적",
+      "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+    },
+    {
+      "name": "사업자등록사실여부 사실증명",
+      "condition": "예비창업자",
+      "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+    },
+    {
+      "name": "가점 증빙",
+      "condition": "해당자; 모든 증빙26년11월 이후 발급",
+      "reference": "공고 HWP §모집개요·지원대상·선정·신청, 신청서 HWP Section0~2, 인정범위 HWP 전체; 인천시 공식 PDF 및 ZIP 양식·포스터"
+    }
+  ]
+}

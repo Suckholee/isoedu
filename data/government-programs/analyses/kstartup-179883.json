@@ -1,0 +1,55 @@
+{
+  "programId": "kstartup-179883",
+  "title": "「2026년 제4회 부기테크 투자쇼 」일반 참가자(참관객) 모집",
+  "analyzedAt": "2026-11-27T00:16:47.017723+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179883",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1eDrRSoT7GHXLAiB23HCj2BjnKn1o-fIEPFVn3rDGwYlJog",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항",
+  "unresolved": [
+    "KStartup 제목제4회,공식포털/첨부/폼은제5회. 공식제5회로내용분석하되 출처제목이력보존·최신정정확인필요.",
+    "기간충돌 KStartup11/25 09~12/2 16시 대 공식포털11/24 09~12/2 15:59. 공식접수처기준달력기록·16시로연장안함.",
+    "공개폼개인정보목적·보유/이용에 제3회잔존,실제수집소속/직위/기관/목적과고지항목차이. 최종동의정책확인필요."
+  ],
+  "eligibility": {
+    "summary": "예비/기창업·투자사/유관기관 등 일반참관. IR8사는 이미 명단확정으로 이 공고에서 발표기업신청과 구분.",
+    "reference": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항"
+  },
+  "support": {
+    "summary": "12/3 13:30~15:30 벡스코1홀세미나장. 리버스피칭·기선정8사IR/20투자사참관. 보조금/투자확정 없음. 참가비미공표.",
+    "reference": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항"
+  },
+  "application": {
+    "summary": "부산창업포털 공식제5회 링크의 동일폼. 성명·직함·소속·기관구분·참관목적·연락처·개인정보동의필수,이메일선택."
+  },
+  "period": {
+    "start": "2026-11-24",
+    "end": "2026-12-02",
+    "deadlineTime": "15:59",
+    "timezone": "Asia/Seoul",
+    "reference": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항"
+  },
+  "evaluation": {
+    "summary": "참관평가없음.8사각10분발표는기선정기업·신청요건아님.",
+    "reference": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항"
+  },
+  "exclusions": {
+    "items": [
+      "특정 업종/지역/업력 제한 미명시. 개인정보동의거부시자료/정보공유대상제외 고지."
+    ],
+    "reference": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "GoogleForm 일반참관신청",
+      "condition": "7필수+이메일선택. 사업계획서/IR덱 파일요구없음. 동의고지에 제3회잔존.",
+      "reference": "부기테크PDF2쪽 전문/모든표시각·기관공식제5회상세·공개폼8문항"
+    }
+  ]
+}

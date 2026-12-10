@@ -1,0 +1,25 @@
+{
+  "programId": "kstartup-179705",
+  "title": "2027년도 초기창업·창업도약 패키지 사업 신규 주관기관 모집 수정공고",
+  "analyzedAt": "2026-11-17T00:06:50.294416+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179705",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "수정공고 PDF 1·4~7·11~13·17~19쪽, HWPX 계획서 4종 및 증빙서식 2종, 신청 매뉴얼 6쪽, 초기·도약 FAQ 2종",
+  "unresolved": [
+    "로그인 이후 실제 필드와 변경 HWPX 네 종류의 이전본 대비 셀 단위 변경 미확인. 수정공고 서류평가 문구는 민간 B등급 미만 제외, 도약 FAQ는 신용평가 BB-·회사채 BB-·기업어음 B0을 명시하므로 종류별 적용은 기관에 재확인 필요."
+  ],
+  "eligibility": {},
+  "support": "기관 운영비(안): 초기 일반 3.3억, 여성/사회연대/마일스톤 5.4억 내외. 도약 기본/전문/스케일업 4.1/7.1/11.3억 내외, 프로그램비 정부지원사업비 40% 이상 편성. 자부담·투자재원은 자율이나 제시한 계획 이행 의무. 창업기업 직접 모집과 별개.",
+  "application": {
+    "channel": "K-Startup PMS 유형별 접수, 대표자 가입, 제출완료 필수"
+  },
+  "period": {
+    "start": "2026-10-30",
+    "end": "2026-11-23",
+    "deadlineTime": "16:00",
+    "timezone": "Asia/Seoul",
+    "reference": "수정공고 PDF 1·4~7·11~13·17~19쪽, HWPX 계획서 4종 및 증빙서식 2종, 신청 매뉴얼 6쪽, 초기·도약 FAQ 2종"
+  },
+  "evaluation": "서류→발표 20분+질의 10분→사업운영위원회. 단계별 60점 미만 탈락, 유형·권역에 따라 조정."
+}

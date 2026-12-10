@@ -1,0 +1,61 @@
+{
+  "programId": "kstartup-179826",
+  "title": "2027 서귀포시 STARTUPBAY 입주기업 9기 모집(~12/07)",
+  "analyzedAt": "2026-12-03T00:51:19.188739+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179826",
+  "status": "상세 확인·첨부/양식 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "상세본문만·첨부0개·실제첨부분석건수제외",
+  "unresolved": [
+    "공식게시글HTTP200복구·공고/양식DOCX/HWP/포스터 첨부표시확인,다운로드컨트롤JS 방식으로파일본문미확보·신청폼미확인",
+    "공개본문최대20팀/연장기업수차감·3년이내대2024.1.1이후/39세예외30%·상세독립10실대지원4실차이 미해결"
+  ],
+  "eligibility": {
+    "summary": "만39세이하예비/3년이내(2024.1.1이후등록)·기술네트워크전문성기업30%이내나이예외·서귀포주소이전",
+    "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+  },
+  "support": {
+    "summary": "2027.1.4~12.31 임관리무료·독립10개대지원4개,공동10팀·최대20팀/기존연장에따라변동",
+    "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+  },
+  "application": {
+    "summary": "온라인공식안내·12/7 23:59는KStartup근거·공식페이지SSL만료실패"
+  },
+  "period": {
+    "start": "2026-11-17",
+    "end": "2026-12-07",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+  },
+  "evaluation": {
+    "summary": "서류→발표→선정·배점미확인",
+    "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+  },
+  "exclusions": {
+    "items": [],
+    "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+  },
+  "businessPlan": {
+    "format": "원기관양식미확보",
+    "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "입주신청·개인정보동의",
+      "condition": "필수지정양식실물미확보",
+      "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+    },
+    {
+      "name": "발표PDF",
+      "condition": "필수자유양식",
+      "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+    },
+    {
+      "name": "대표이력서·신분증",
+      "condition": "필수지정양식실물미확보",
+      "reference": "KStartup 상세 신청·서류·모집·지원절·공식STARTUPBAY접속실패"
+    }
+  ]
+}

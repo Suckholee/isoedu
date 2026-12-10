@@ -1,0 +1,60 @@
+{
+  "programId": "kstartup-179822",
+  "title": "2026 강원권 LIPS 민간운영사 연합 INVESTOR DAY 12월",
+  "analyzedAt": "2026-11-19T00:02:26.162394+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179822",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup·강원센터39227 공개 안내, 공식 HWP 참가신청·개인정보동의 및 IR첨부 조건",
+  "unresolved": [
+    "공식 양식 제목12월 대 신청확약11월 잔존, 동의서 기관명목록 컴퍼니엑스 중복. 공식 신청 Google Form HTTP401로 실제 입력·업로드 한도 미확인."
+  ],
+  "eligibility": {
+    "summary": "투자·LIPS연계 희망 업력1년이상 기업. 1년미만 제외. 특정지역 제한 공고 명시 없음."
+  },
+  "support": {
+    "summary": "12/1 13:30~17:00 서울역스페이스쉐어3센터104호. IR·전문심사역 상담·투자/LIPS연계 검토, 현금·투자 확정 아님.",
+    "reference": "K-Startup·강원센터39227 공개 안내, 공식 HWP 참가신청·개인정보동의 및 IR첨부 조건"
+  },
+  "application": {
+    "channel": "https://forms.gle/uwxvp6pMzk173t5i7"
+  },
+  "period": {
+    "start": "2026-11-16",
+    "end": "2026-11-26",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup·강원센터39227 공개 안내, 공식 HWP 참가신청·개인정보동의 및 IR첨부 조건"
+  },
+  "evaluation": {
+    "summary": "선착순·서류 검토.",
+    "reference": "K-Startup·강원센터39227 공개 안내, 공식 HWP 참가신청·개인정보동의 및 IR첨부 조건"
+  },
+  "businessPlan": {
+    "format": "HWP 기업·아이템 정보, 별첨IRDeck(PDF권장), 분량 미공표",
+    "reference": "K-Startup·강원센터39227 공개 안내, 공식 HWP 참가신청·개인정보동의 및 IR첨부 조건",
+    "sections": [
+      {
+        "name": "아이템요약"
+      },
+      {
+        "name": "기업현황·설립·인증"
+      },
+      {
+        "name": "참여·상담희망"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "공식HWP 참가신청서·동의서·IRDeck(PDF권장)",
+      "condition": "필수",
+      "reference": "K-Startup·강원센터39227 공개 안내, 공식 HWP 참가신청·개인정보동의 및 IR첨부 조건"
+    },
+    {
+      "name": "희망투자상담기관1·2순위 및 벤처/초기창업 여부 기재",
+      "condition": "해당 시",
+      "reference": "K-Startup·강원센터39227 공개 안내, 공식 HWP 참가신청·개인정보동의 및 IR첨부 조건"
+    }
+  ]
+}

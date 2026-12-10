@@ -1,0 +1,44 @@
+{
+  "programId": "bizinfo-127971",
+  "title": "[경남] 함안군 2026년 농업발전기금 긴급융자 시행계획 공고",
+  "analyzedAt": "2026-11-18T00:24:08.323891+00:00",
+  "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127971",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "제2026-66호 스캔 PDF 1쪽 전체 육안, 융자표 및 2~5절",
+  "unresolved": [
+    "마감 시각, 별도 방문 배부 신청·사업계획 양식 및 추가 제출서류 세부 미확인."
+  ],
+  "eligibility": {
+    "summary": "함안군 관내 주소 농어업인·농업법인 중 겨울수박 바이러스 피해 농업인. 타 시군 전출 시 선정 취소 또는 회수.",
+    "reference": "제2026-66호 스캔 PDF 1쪽 전체 육안, 융자표 및 2~5절"
+  },
+  "support": {
+    "summary": "총 융자 15억6,700만원. 운영 개인5천만/법인1억, 1년 거치 3년 균분; 시설 개인5천만/법인2억, 2년 거치 3년 균분. 공고 표기 고정금리(최대 5% 지원).",
+    "reference": "제2026-66호 스캔 PDF 1쪽 전체 육안, 융자표 및 2~5절"
+  },
+  "application": {
+    "channel": "주소지 읍·면사무소 방문, 우편 불가; NH농협은행 함안군지부 취급"
+  },
+  "period": {
+    "start": "2026-11-16",
+    "end": "2026-11-25",
+    "timezone": "Asia/Seoul",
+    "reference": "제2026-66호 스캔 PDF 1쪽 전체 육안, 융자표 및 2~5절"
+  },
+  "evaluation": {
+    "summary": "공고에 평가 방식·배점 미공표.",
+    "reference": "제2026-66호 스캔 PDF 1쪽 전체 육안, 융자표 및 2~5절"
+  },
+  "businessPlan": {
+    "format": "읍·면 방문 수령. 공개 양식·분량 미확인",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "읍·면 배부 융자신청서·사업계획서 및 기타 요구서류",
+      "condition": "필수",
+      "reference": "제2026-66호 스캔 PDF 1쪽 전체 육안, 융자표 및 2~5절"
+    }
+  ]
+}

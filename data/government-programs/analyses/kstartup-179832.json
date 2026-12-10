@@ -1,0 +1,71 @@
+{
+  "programId": "kstartup-179832",
+  "title": "「Next OI 기술 커넥트(Pre-meetup)」 참여 스타트업 모집",
+  "analyzedAt": "2026-11-26T00:06:51.948986+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179832",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "NextOI공고HWP1~6절·수요기업참고목록,별첨HWP붙임1~3전체본문/표/동의; 공개GoogleForm401",
+  "unresolved": [
+    "공고2절12/14참여필수 대 개요/시간표/절차12/15 충돌.정정미확인.",
+    "제출파일명 참여_ 대 참가지원서_ 충돌,신청서회사소개/등록증추가표기대본문3종목록차이.",
+    "공개폼HTTP401유지·업로드필드/현재접수상태미확인·우회안함."
+  ],
+  "eligibility": {
+    "summary": "기술협력 희망 창업7년 이내(신산업10년) 스타트업, 지역 제한 없음."
+  },
+  "support": {
+    "summary": "약100개사 사전 자료 배포 및 수요기업 선택 매칭. 12/15 서울 포시즌스13:30~16:00, 회당40분 최대3회. 현금·자부담 수치 공표 없음.",
+    "reference": "공고 HWP 1~6절·수요기업별 표, 별첨 HWP 참가/기술소개·사업계획/동의서 전체"
+  },
+  "application": {
+    "summary": "GoogleForm만접수,현재401로필드미확인. 수요기업1~3순위선택→매칭,다수매칭시스타트업선택권.12/15포시즌스13:30~16시·최대3회40분."
+  },
+  "period": {
+    "start": "2026-11-18",
+    "end": "2026-11-26",
+    "deadlineTime": "16:00",
+    "timezone": "Asia/Seoul",
+    "reference": "NextOI공고HWP1~6절·수요기업참고목록,별첨HWP붙임1~3전체본문/표/동의; 공개GoogleForm401"
+  },
+  "evaluation": {
+    "summary": "자격/서류충족시매칭기회제공,수요기업관심기술기반선택·미선택스타트업대면없음.11/30~12/4검토·12/7~11매칭안내.배점미기재.",
+    "reference": "NextOI공고HWP1~6절·수요기업참고목록,별첨HWP붙임1~3전체본문/표/동의; 공개GoogleForm401"
+  },
+  "exclusions": {
+    "reference": "NextOI공고HWP1~6절·수요기업참고목록,별첨HWP붙임1~3전체본문/표/동의; 공개GoogleForm401"
+  },
+  "businessPlan": {
+    "format": "본문5쪽 이내·11pt 권장, 목차/표 유지·행추가 허용, 안내 삭제. 파일당100MB",
+    "reference": "공고 HWP 1~6절·수요기업별 표, 별첨 HWP 참가/기술소개·사업계획/동의서 전체",
+    "sections": [
+      {
+        "name": "기술명·개요·기능"
+      },
+      {
+        "name": "기술력·차별성"
+      },
+      {
+        "name": "개발단계·산출물"
+      },
+      {
+        "name": "협업 사업화"
+      },
+      {
+        "name": "대표·팀 역량"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "지정신청·기술/사업계획·동의",
+      "condition": "필수3종,파일당100MB.별첨신청서하단회사소개서·사업자등록증각1부추가표기.대표서명·개인정보5년및참여기관/수요기업공유.본문5쪽이내11pt권장·목차표유지/행추가가능.",
+      "reference": "NextOI공고HWP1~6절·수요기업참고목록,별첨HWP붙임1~3전체본문/표/동의; 공개GoogleForm401"
+    },
+    {
+      "name": "실적/IR",
+      "condition": "필요시현장별도지참,공개원치않는영업기밀기재유의.",
+      "reference": "NextOI공고HWP1~6절·수요기업참고목록,별첨HWP붙임1~3전체본문/표/동의; 공개GoogleForm401"
+    }
+  ]
+}

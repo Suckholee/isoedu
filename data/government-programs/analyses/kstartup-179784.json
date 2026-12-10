@@ -1,0 +1,65 @@
+{
+  "programId": "kstartup-179784",
+  "title": "2026년 서울지식재산센터 IP창업클럽: 스타트업 IP:ON (~11/23까지, 선착순)",
+  "analyzedAt": "2026-11-22T01:07:57.361202+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179784",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup상세, IP창업클럽PDF1~2쪽전체추출·전면시각·PDF클릭신청URL 대조. Linktree현재직접링크와동일Google양식이 /closedform으로이동·선착순40명모집완료 명시. 기존11/13공개폼분석의필드자료는과거확인값으로만보존.",
+  "unresolved": [
+    "모집상태변경: 공식안내Linktree와동일Google폼은접수마감/선착순40명완료, K-Startup11/23 18시마감표시잔존. 정확종료일시미공개·기존날짜유지/신청전기관확인.",
+    "공고시작일11/12 09시와PDF11/3 상이·대상서울제한/누구나표현차이. 폐쇄후현재문항·동의전문재확인불가.",
+    "마감안내 개별통보11/19(금)표기요일일치여부/정확안내일은기관확인, 실제접수마감일로추정안함."
+  ],
+  "eligibility": {
+    "summary": "서울소재 예비/초기창업자 및IP기반창업희망시민, IP디딤돌참여자우선·40명선착순. PDF누구나문구와상세서울제한표현차이. 11/22확인현재실제신청폼마감, 신규신청가능판정안함."
+  },
+  "support": {
+    "summary": "11/26 14~18 서울창업허브M+8층컨퍼런스홀1·2(강서구마곡중앙8로14), 특강·기업발표·IP/창업1:1멘토링·네트워킹. 멘토링사전신청필수·주차지원불가. 금액지원/등록비 별도명시없음.",
+    "reference": "K-Startup상세, IP창업클럽PDF1~2쪽전체추출·전면시각·PDF클릭신청URL 대조. Linktree현재직접링크와동일Google양식이 /closedform으로이동·선착순40명모집완료 명시. 기존11/13공개폼분석의필드자료는과거확인값으로만보존."
+  },
+  "application": {
+    "channel": "https://linktr.ee/ipseoul → 동일Google신청폼 closedform(접수마감)"
+  },
+  "period": {
+    "start": "2026-11-12",
+    "end": "2026-11-23",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup상세, IP창업클럽PDF1~2쪽전체추출·전면시각·PDF클릭신청URL 대조. Linktree현재직접링크와동일Google양식이 /closedform으로이동·선착순40명모집완료 명시. 기존11/13공개폼분석의필드자료는과거확인값으로만보존."
+  },
+  "evaluation": {
+    "summary": "선착순약40명·IP디딤돌참여우선. 현재Linktree와Google폼모두선착순40명모집완료. 정확조기마감시각미공개, 명목11/23기한으로접수가능취급안함.",
+    "reference": "K-Startup상세, IP창업클럽PDF1~2쪽전체추출·전면시각·PDF클릭신청URL 대조. Linktree현재직접링크와동일Google양식이 /closedform으로이동·선착순40명모집완료 명시. 기존11/13공개폼분석의필드자료는과거확인값으로만보존."
+  },
+  "exclusions": {
+    "items": [
+      "별도 업력·규모 수치 미기재. 필수 동의 비동의 시 참여 어려움."
+    ],
+    "reference": "K-Startup 및 PDF p1~2 전문·전체 시각, 공개 참가 신청서"
+  },
+  "businessPlan": {
+    "format": "별도사업계획서/제출양식파일요구없음. 현재closedform으로기존필수문항재열람불가. 과거11/13공개문항은 evidence기존파일에보존, 오늘새로읽었다고표시안함.",
+    "reference": "K-Startup상세, IP창업클럽PDF1~2쪽전체추출·전면시각·PDF클릭신청URL 대조. Linktree현재직접링크와동일Google양식이 /closedform으로이동·선착순40명모집완료 명시. 기존11/13공개폼분석의필드자료는과거확인값으로만보존.",
+    "sections": [
+      {
+        "name": "참가자/기업정보(과거확인문항)"
+      },
+      {
+        "name": "멘토링희망·상담주제(사전신청)"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "참가신청(현재마감·신규접수불가 안내)",
+      "condition": "필수",
+      "reference": "K-Startup상세, IP창업클럽PDF1~2쪽전체추출·전면시각·PDF클릭신청URL 대조. Linktree현재직접링크와동일Google양식이 /closedform으로이동·선착순40명모집완료 명시. 기존11/13공개폼분석의필드자료는과거확인값으로만보존."
+    },
+    {
+      "name": "1:1멘토링 희망자 사전신청",
+      "condition": "해당 시",
+      "reference": "K-Startup상세, IP창업클럽PDF1~2쪽전체추출·전면시각·PDF클릭신청URL 대조. Linktree현재직접링크와동일Google양식이 /closedform으로이동·선착순40명모집완료 명시. 기존11/13공개폼분석의필드자료는과거확인값으로만보존."
+    }
+  ]
+}

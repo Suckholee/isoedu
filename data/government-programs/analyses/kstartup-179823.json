@@ -1,0 +1,58 @@
+{
+  "programId": "kstartup-179823",
+  "title": "2026-6회 호남권 엔젤투자 설명회 in 전북 상담부스 참여기업 모집",
+  "analyzedAt": "2026-11-19T00:02:26.162394+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179823",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v14dza_oKwK_BGL9ZSAU62oYPCOeKbavEpQdZr42vPK56xQA",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "기획PDF2쪽, K-Startup 상담부스 상세, 호남 엔젤투자 피칭룸 공개 신청 필드",
+  "unresolved": [
+    "공고 접수11/17부터, 피칭룸 호남 공통11/12부터로 충돌. 상담회 지정 차수 선택 및 예비창업자의 필수 등록번호·설립일 적용 방식 미확인."
+  ],
+  "eligibility": {
+    "summary": "전북 소재 스타트업·예비창업자 대상8개사내외. 전체 설명회 관심자 누구나와 상담신청 대상은 구별."
+  },
+  "support": {
+    "summary": "11/26 김제 죽산삶거리 14:30~ 상담부스, 기업당1시간 내. 투자진단·멘토링·연계 검토, 참가비없음·투자확약 아님.",
+    "reference": "기획PDF2쪽, K-Startup 상담부스 상세, 호남 엔젤투자 피칭룸 공개 신청 필드"
+  },
+  "application": {
+    "channel": "https://www.kban.or.kr/jsp/ext/mrt/angelTalkTalk.jsp"
+  },
+  "period": {
+    "start": "2026-11-17",
+    "end": "2026-11-25",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "기획PDF2쪽, K-Startup 상담부스 상세, 호남 엔젤투자 피칭룸 공개 신청 필드"
+  },
+  "evaluation": {
+    "summary": "선착순 및 업종·투자 연계 고려 매칭.",
+    "reference": "기획PDF2쪽, K-Startup 상담부스 상세, 호남 엔젤투자 피칭룸 공개 신청 필드"
+  },
+  "businessPlan": {
+    "format": "소개자료/IR·계획서 최대20MB, 지정분량 없음",
+    "reference": "기획PDF2쪽, K-Startup 상담부스 상세, 호남 엔젤투자 피칭룸 공개 신청 필드",
+    "sections": [
+      {
+        "name": "제품·서비스1000자"
+      },
+      {
+        "name": "기술·시장·투자 소개"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "공개 신청폼 회사·대표/담당 연락처·등록/설립/업종·인원·매출·주소·제품서비스(1000자내)·기업소개IR/계획자료20MB이하·동의",
+      "condition": "필수",
+      "reference": "기획PDF2쪽, K-Startup 상담부스 상세, 호남 엔젤투자 피칭룸 공개 신청 필드"
+    },
+    {
+      "name": "제품이미지20MB이하",
+      "condition": "해당 시",
+      "reference": "기획PDF2쪽, K-Startup 상담부스 상세, 호남 엔젤투자 피칭룸 공개 신청 필드"
+    }
+  ]
+}

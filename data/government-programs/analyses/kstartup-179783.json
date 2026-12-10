@@ -1,0 +1,116 @@
+{
+  "programId": "kstartup-179783",
+  "title": "[LH한국토지주택공사] 판교제2테크노밸리 기업성장센터(F2블록) 산업시설(임대) 입점기업 모집공고",
+  "analyzedAt": "2026-11-30T00:06:12.489132+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179783",
+  "pdfUrl": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69422105",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조; LH공식공고동일사업확인·공식HWPX/PDF7쪽 대조(초안과공고일/평균면적차이)·평면도PDF5쪽모두시각·공식임대XLSX42행/PDF42행전수값대조·분류XLSX10차1196/11차1205행구조검토.",
+  "unresolved": [
+    "LH공식HTML호실314/404/412면적 대첨부표불일치·평면도604호월임대료5원차이·시트명26.10월잔존·최신호실조건기관확인필요",
+    "호실수우선/추첨과가산서식적용·신청양식7~9층표기대공급2~7층·동의개인정보항목차이 미해결",
+    "표준산업분류10/11차참고표는확보했으나관리기본계획별도5자리허용업종명세미확보·회사판정불가·HWPX전체서식조판미검증"
+  ],
+  "eligibility": {
+    "summary": "수도권에본사또는전체사업장이있는창업10년차이하민간기업(신청접수일·여러사업자는최초개시일·개인법인전환은개인개업일) 또는자격있는공기업/준정부지원기관. 산업집적법/관리기본계획5자리허용업종및구조/하중/소음기준. 산업시설42개호·성남창업로54.",
+    "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+  },
+  "support": {
+    "summary": "유상산업시설임대·확정현금보조금아님. 최초5년·심사갱신5년범위,기입점추가호실은기존만기까지. PDF42실 전용67.77~180.52㎡,보증금19,471,500~49,281,000원·월세1,475,130~3,733,420원 VAT별도(619호상한). 임대료3개월선납·관리비월후납·장비/인테리어철거보증가능. 상세최대면적/월세·보증금범위와차이.",
+    "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+  },
+  "application": {
+    "summary": "첨부신청기간12/1~4 10~16시(12~13제외),방문시간사전협의·등기우편기간내소인且12/4도착. LH경기남부지역본부분당성남대로54번길3 2층임대공급운영1팀. 호실별보증금10%신청예약금사전납부·확인후접수(이번납부없음).12/7~9심사→12/10 16시이후결과→12/28~30계약→3개월내입점."
+  },
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-04",
+    "deadlineTime": "16:00",
+    "timezone": "Asia/Seoul",
+    "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+  },
+  "evaluation": {
+    "summary": "자격/업종서류확인후경쟁없으면희망호실. 경쟁시신청호실개수많은적격기업우선·동률추첨,탈락적격은미신청호실2차재신청같은방법. 허브/BI추천·벤처/이노비즈가산증빙요구되나현공고는배점미공표·단순IR점수로추정안함.",
+    "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+  },
+  "exclusions": {
+    "items": [
+      "LH직원·배우자·부모·자녀신청불가. 허용업종아님·대기/수질/악취/폐기물등공해·피혁염색도금/석유화학등부적합·하중/소음초과장비. 무단전대/양도불가(지원기관예외),임대료2회체납등해지."
+    ],
+    "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+  },
+  "businessPlan": {
+    "format": "LH지정HWPX·해당없음표시/지면부족별지가능·장비총하중/소음필수",
+    "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조",
+    "sections": [
+      {
+        "name": "대표/담당/기업/소재지·희망호실/인원·5자리업종·인허가/IP/정부지원·연혁",
+        "items": [],
+        "limit": "총쪽수미공표"
+      },
+      {
+        "name": "최근3개년재무요약대차대조/손익/연구개발비",
+        "items": [],
+        "limit": "총쪽수미공표"
+      },
+      {
+        "name": "입주동기/판교활성화·사업조직/운영역량·기업간기술연계·기대효과",
+        "items": [],
+        "limit": "총쪽수미공표"
+      },
+      {
+        "name": "허브/BI추천·벤처/이노비즈가산증빙",
+        "items": [],
+        "limit": "총쪽수미공표"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "임대신청·사업계획·개인정보동의",
+      "condition": "LH소정양식·개인정보기재대표/경영진/담당자각동의",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "법인등기 또는 개인주민등록등본·사업자등록증",
+      "condition": "공통·모든증빙공고이후발급",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "국세지방세완납증명",
+      "condition": "공통·유효기간확인",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "최근3개년국세청재무·IP·공장등록",
+      "condition": "해당기업",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "인감증명·사용인감계",
+      "condition": "인감계는사용인감시",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "신청예약금입금확인·통장사본",
+      "condition": "공통·탈락반환계좌",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "허브/BI졸업추천·벤처/이노비즈·중앙기관장추천",
+      "condition": "해당가점·지원기관",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "위임장·대리신분증",
+      "condition": "대리접수/계약·인감증명 등계약단계추가확인",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    },
+    {
+      "name": "GH입주계약신청·법정사업계획",
+      "condition": "LH임대계약전관리기관허용업종재심사",
+      "reference": "판교LH 입점모집HWPX Contents/section0 §1~6 전체·신청/사업/동의HWPX 전체·층별조건HWPX 표전체·호실별조건PDF1쪽시각대조"
+    }
+  ]
+}

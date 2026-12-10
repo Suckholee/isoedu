@@ -1,0 +1,54 @@
+{
+  "programId": "kstartup-179857",
+  "title": "2026년 보건의료 빅데이터 미래포럼",
+  "analyzedAt": "2026-11-28T00:05:34.865798+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179857",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1bQTD_DY2O7K_jMn8eeNrhdELPT3nT0eoHaPyBTJYOlVGnQ",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인",
+  "unresolved": [
+    "Naver최종신청폼HTTP200이나JS셸만확보·필수입력/동의/보유기간/파일항목미확인.",
+    "접수마감12/2 22시는KStartup만명시. 최종신청처접수상태/정원·최신변경미검증."
+  ],
+  "eligibility": {
+    "summary": "보건의료빅데이터/AI연구자·전문가·유관기관·관심국민누구나. 업력/규모/소재지제한미명시.",
+    "reference": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인"
+  },
+  "support": {
+    "summary": "12/3 14~17:10 백범김구기념관컨벤션홀·13:30등록. 데이터거버넌스/의료AX/활용사례강연·질의. 참가비무료·직접지원금없음.",
+    "reference": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인"
+  },
+  "application": {
+    "summary": "공고연결공개행사페이지에서사전등록naver.me/Ix0MCp6B→form.naver.com/response/2jj3wJ0iAd6정상리디렉션. 최종폼HTML은JS셸."
+  },
+  "period": {
+    "start": "2026-11-20",
+    "end": "2026-12-02",
+    "deadlineTime": "22:00",
+    "timezone": "Asia/Seoul",
+    "reference": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인"
+  },
+  "evaluation": {
+    "summary": "선착순참가·배점/정원미공표. 포스터시상은별도기선정우수사례행사로신규상금신청공고아님.",
+    "reference": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인"
+  },
+  "exclusions": {
+    "items": [
+      "별도제외조건미공표·선착순사전등록."
+    ],
+    "reference": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "사전등록온라인신청",
+      "condition": "지정URL입력. 최종폼셸로필수문항·동의/보유기간·첨부필요여부미확인. 공고에사업계획/증빙제출지정없음.",
+      "reference": "보건의료미래포럼PDF1쪽텍스트+전체포스터시각·공식연결행사안내/시간표·Naver폼셸확인"
+    }
+  ]
+}

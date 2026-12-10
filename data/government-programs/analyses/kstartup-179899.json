@@ -1,0 +1,53 @@
+{
+  "programId": "kstartup-179899",
+  "title": "[한양대학교] AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)",
+  "analyzedAt": "2026-11-28T00:05:34.865798+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179899",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문",
+  "unresolved": [
+    "공개폼신청기간12/1(월) 대포스터12/1(화)요일불일치. 날짜는모두2026.12.1이며요일을근거로날짜변경안함. 마감23:59는KStartup만명시.",
+    "개인정보동의의보유기간·수집전체항목세부고지미공표·실제잔여정원/접수동작미검증."
+  ],
+  "eligibility": {
+    "summary": "수도권내예비/기창업자·창업관심자. 공개폼 한양서울학부/대학원·수도권일반인 구분. 업력/규모/업종수치제한미명시.",
+    "reference": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문"
+  },
+  "support": {
+    "summary": "12/2 18~20시 한양대서울HIT1층양민용커리어라운지. 신기영의사례기반BusinessAI교육. 직접지원금없음·교육비미공표.",
+    "reference": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문"
+  },
+  "application": {
+    "summary": "공개GoogleForm신청. 성명·소속구분·소속직위·휴대폰·메일·유입경로·개인정보동의필수,창업구분선택. 파일제출없음."
+  },
+  "period": {
+    "start": "2026-11-26",
+    "end": "2026-12-01",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문"
+  },
+  "evaluation": {
+    "summary": "선착순·평가배점없음. 참가확정/정원미확인.",
+    "reference": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문"
+  },
+  "exclusions": {
+    "items": [
+      "별도제외조건미공표·선착순. 정원수/잔여석미명시."
+    ],
+    "reference": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인참가신청",
+      "condition": "필수7항목(6질문+동의),창업구분선택. 포스터/본문제출서류없음. 개인정보목적본인확인/안내·보유기간미공표.",
+      "reference": "한양대AI특강포스터JPG전체시각·대체TXT전문·공개GoogleForm문항/동의·KStartup본문"
+    }
+  ]
+}

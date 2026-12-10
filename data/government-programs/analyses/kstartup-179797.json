@@ -1,0 +1,25 @@
+{
+  "programId": "kstartup-179797",
+  "title": "모두의 창업 등 정부지원사업 완벽 대비! 「1:1 창업 멘토링」 참가자 모집",
+  "analyzedAt": "2026-11-17T00:05:19.935752+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179797",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 신청·제출, 포스터 JPG/대체 TXT, 강남구 주최처 218 및 Google Form 응답",
+  "unresolved": [
+    "날짜 충돌: K-Startup 11/12 08:00~11/29 23:59, 포스터·본문 11/10~11/29 24:00. 주최처 게시일만 11/12. 신청 Google Form 401, 세부 문항·업로드 규격 미확인."
+  ],
+  "eligibility": {},
+  "support": "12/10 강남구여성능력개발센터 50분 BM·마케팅 또는 MVP 멘토링. 선정 후 5천원, 보조금 없음.",
+  "application": {
+    "channel": "https://forms.gle/LHzCKtSipbjNBTgr6"
+  },
+  "period": {
+    "start": "2026-11-12",
+    "end": "2026-11-29",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 신청·제출, 포스터 JPG/대체 TXT, 강남구 주최처 218 및 Google Form 응답"
+  },
+  "evaluation": "서류·선착순 우대, 12/2 개별 연락."
+}

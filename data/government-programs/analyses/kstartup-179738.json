@@ -1,0 +1,67 @@
+{
+  "programId": "kstartup-179738",
+  "title": "2027년 인천관광기업지원센터 입주기업 모집",
+  "analyzedAt": "2026-11-19T00:02:26.162394+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179738",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v12s1f7vEy1f1UCCZlM1sgPJUmUTCf8bRk3bmwF_NAWswgHg",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "모집PDF7쪽 및 독립·공유HWP 신청서 각1종, 포스터JPG·대체TXT 시각 및 시설 공개안내",
+  "unresolved": [
+    "선정수 충돌: 총괄표1인공유1개사 대 PDF p4 서류최종3개사. 공유계획양식에 독립공간/매출고용 세부 다른데 적용 기관 확인.2027유효 중소기업확인서 제출시점·누락예외와1월31일 토요일오기 확인 필요."
+  ],
+  "eligibility": {
+    "summary": "관광분야 예비·창업7년이하. 예비는1인공유/오픈공간 가능,4·2인실기창업. 타 공적공간 중복, 제외업종·도용·체납/채무·휴폐업·제재·기입주3년초과 제외(공유경험 예외)."
+  },
+  "support": {
+    "summary": "15개사내외,2027년1년. 독립1년차 임대료0·관리비80%자부담: 월60,800/120,000/182,400/214,080원.2~3년차임대30%·관리80%, 공유공간무상. 추가인터넷 등 자부담.",
+    "reference": "모집PDF7쪽 및 독립·공유HWP 신청서 각1종, 포스터JPG·대체TXT 시각 및 시설 공개안내"
+  },
+  "application": {
+    "channel": "incheontourbiz@ito.or.kr; 제목/파일 2027년입주기업신청_기업명"
+  },
+  "period": {
+    "start": "2026-11-05",
+    "end": "2026-11-25",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "모집PDF7쪽 및 독립·공유HWP 신청서 각1종, 포스터JPG·대체TXT 시각 및 시설 공개안내"
+  },
+  "evaluation": {
+    "summary": "독립정량10+정성90,공유정성100,60점이상고득점.4·2인실서류3배수→PT,1인/오픈서류만.12/2·11심사예정.",
+    "reference": "모집PDF7쪽 및 독립·공유HWP 신청서 각1종, 포스터JPG·대체TXT 시각 및 시설 공개안내"
+  },
+  "businessPlan": {
+    "format": "HWP를 PDF각각 변환, 대표날인·가이드삭제. 계획15쪽/PT20쪽 초과각1점감점",
+    "reference": "모집PDF7쪽 및 독립·공유HWP 신청서 각1종, 포스터JPG·대체TXT 시각 및 시설 공개안내",
+    "sections": [
+      {
+        "name": "입주배경"
+      },
+      {
+        "name": "관광BM·시장"
+      },
+      {
+        "name": "사업전략·실적"
+      },
+      {
+        "name": "지속성"
+      },
+      {
+        "name": "협업·인천관광기여"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "공간별 신청1쪽·계획15쪽·동의·청렴 PDF각각, 등록증/대표등본, 해당 등본(공고이후), 중소기업확인2027유효",
+      "condition": "필수",
+      "reference": "모집PDF7쪽 및 독립·공유HWP 신청서 각1종, 포스터JPG·대체TXT 시각 및 시설 공개안내"
+    },
+    {
+      "name": "독립4대보험공고이후(1인예외), 부가세25년·26년1~9월가능분,25년재무/1년미만개시대차,가점. 발표대상PT20쪽, 선정후세금·창업확인 등",
+      "condition": "해당 시",
+      "reference": "모집PDF7쪽 및 독립·공유HWP 신청서 각1종, 포스터JPG·대체TXT 시각 및 시설 공개안내"
+    }
+  ]
+}

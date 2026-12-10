@@ -1,0 +1,93 @@
+{
+  "programId": "kstartup-179906",
+  "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
+  "analyzedAt": "2026-12-08T00:09:07.674703+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179906",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1dJQcDK0bY6n4d_CtTJjMihcOzuJob02LHkOEpL3PQqPZTQ",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "공고PDF p1~7 전체본문·표·평가표/도면 시각검토, 제출서식HWP 별첨3~4 전체, 공개 Google폼31블록/24질문·분기·마지막확인 선택지(질문정의 JSON) 대조",
+  "unresolved": [
+    "공고/폼 본문13:00와 폼 마지막 확인선택지16:00 충돌. 보수적으로13:00 달력 유지, 기관 정정확인 필요.",
+    "K-Startup 전기료 일괄실비와 PDF p1/폼의 1인실 무료 충돌.",
+    "HWP 고유식별정보 주민번호 서면동의·등본 처리범위 및 HWP 전체 배치 미확인. 본문 해당자 서류와 필수표 대상범위 재확인 필요."
+  ],
+  "eligibility": {
+    "summary": "공고일 기준 대표자 만19세 이상, 창업7년 이내 개인/법인 기창업자. 본점 또는 지점 센터 이전 가능. 2인실은 첨단기술·국방10분야, 1인실은 해당10분야+IT·푸드테크6분야. 총5개(2인1/1인4). 양주거주 대표·양주기업 각1점 최대2점. 예비창업자는 해당하지 않음.",
+    "reference": "공고PDFp1·4/신청폼자가진단·공실분기"
+  },
+  "support": {
+    "summary": "양주시 평화로1215. 계약일~2027-12-31. 임대료 무료; PDF p1/공개폼은 1인실 전기료 무료,2인실 실비. K-Startup 전기실비 일괄 안내와 충돌 유지. 책상·의자·에어컨/공용회의실·스튜디오, 예산 내 사업화·멘토링 및 해당기업 투자/전시/판로연계. 현금 한도·비율 미정, 지원금 확정 아님.",
+    "reference": "공고PDFp1~3공간·사용료·혜택/공개폼공실선택"
+  },
+  "application": {
+    "summary": "12/8 13시까지 Google폼과 yjstartup@gmail.com 지정서식·증빙 동시 제출 필수(둘 중 하나 누락 무효). 공개폼31블록/24질문·공실별분기 재확인; 마지막 필수확인 선택지만16시로 남아 본문13시와 충돌. 공식 모집 링크 https://yjstartup.com/program/programview.php?pg_id=20 추가 확인 필요."
+  },
+  "period": {
+    "start": "2026-11-27",
+    "end": "2026-12-08",
+    "deadlineTime": "13:00",
+    "timezone": "Asia/Seoul",
+    "reference": "공고PDFp4~5/공개폼첫머리·최종확인선택지"
+  },
+  "evaluation": {
+    "summary": "서류→발표 각 평균70점 이상 중 고득점. 서류 역량30/기술시장40/활동계획30,양주가점최대2. 발표 역량30/기술시장30/계획적정성30/기타10. 동점 기술시장→역량→활동계획. 12/9서류·결과(공실별2배수),12/11 13:30이후 발표5분+질의5분,12/14결과,1/4 14시OT입주 예정.",
+    "reference": "공고PDFp6~7평가표·p4일정"
+  },
+  "exclusions": {
+    "items": [
+      "창업 제외업종·환경공해업종, 본/지점 이전 불가, 금융불량거래·국세지방세체납, 공고일 유사사무공간 지원 수혜. 단 입주 전 종료/포기 시 신청 가능."
+    ],
+    "reference": "공고PDFp1제한표/공개폼자가진단"
+  },
+  "businessPlan": {
+    "format": "첨부 지정양식·제출방법은 신청절차 참고",
+    "reference": "제출서식HWP별첨3 기업주요실적·사업계획1~8질문/최대5p",
+    "sections": [
+      {
+        "name": "한줄서비스·해결문제·주고객·경쟁사·시장규모/근거",
+        "items": []
+      },
+      {
+        "name": "사업진척/단계·입주후업무일정·역량/자원보완",
+        "items": []
+      },
+      {
+        "name": "기업매출/고용/자금연계/IP/수상/인증현황",
+        "items": []
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "신청·계획·개인정보동의",
+      "condition": "지정별첨3/4·사업종료후5년·주민번호고유식별서면동의범위확인",
+      "reference": "공고PDFp5필수/해당자표·HWP별첨3/4·Google폼최종확인"
+    },
+    {
+      "name": "발표PDF",
+      "condition": "5분자유양식",
+      "reference": "공고PDFp5필수/해당자표·HWP별첨3/4·Google폼최종확인"
+    },
+    {
+      "name": "주민등본·사업자등록·국세지방세완납",
+      "condition": "공고일기준·본문해당자표기와필수표충돌",
+      "reference": "공고PDFp5필수/해당자표·HWP별첨3/4·Google폼최종확인"
+    },
+    {
+      "name": "법인등기·재무제표",
+      "condition": "법인·VAT증명도제출",
+      "reference": "공고PDFp5필수/해당자표·HWP별첨3/4·Google폼최종확인"
+    },
+    {
+      "name": "VAT과세표준",
+      "condition": "2024~2026상반기업력범위",
+      "reference": "공고PDFp5필수/해당자표·HWP별첨3/4·Google폼최종확인"
+    },
+    {
+      "name": "4대보험명부·실적증빙",
+      "condition": "해당자·고용/투자/IP/상장/인증기재내용모두증빙",
+      "reference": "공고PDFp5필수/해당자표·HWP별첨3/4·Google폼최종확인"
+    }
+  ]
+}

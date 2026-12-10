@@ -1,0 +1,53 @@
+{
+  "programId": "kstartup-179835",
+  "title": "예비, 초기 창업자가 반드시 알아야 할 스타트업 마케팅 방법론 - 제11차 DDM 벤처스타트업 아카데미",
+  "analyzedAt": "2026-11-27T00:15:08.268053+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179835",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항",
+  "unresolved": [
+    "KStartup 접수 버튼 URL 오류 지속. 첨부 대체TXT 신청URL의 공개폼은 확인했으나 포스터 QR 실제 디코딩은 미완료.",
+    "개인정보동의 문항에 수집항목/보유기간 상세 고지 미공표. 실제 접수/현재 잔여정원 미검증."
+  ],
+  "eligibility": {
+    "summary": "스타트업 마케팅 관심자 누구나. 공개폼 예비/기창업/기타 구분·지역/업력 제한 미명시.",
+    "reference": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항"
+  },
+  "support": {
+    "summary": "11/27 15:00~16:30 DDM유니콘 마케팅 무료교육·질의응답. 직접 지원금 없음.",
+    "reference": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항"
+  },
+  "application": {
+    "summary": "첨부 대체TXT의 forms.gle/oaLY7QYM83RKaGrf8로 실제 교육명 일치 공개폼 확인. KStartup 접수 버튼은 여전히 URL 대신 강의 제목. 온라인폼 작성."
+  },
+  "period": {
+    "start": "2026-11-18",
+    "end": "2026-11-27",
+    "deadlineTime": "15:00",
+    "timezone": "Asia/Seoul",
+    "reference": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항"
+  },
+  "evaluation": {
+    "summary": "선착순·정원내. 평가배점 없음·정원 수 미명시.",
+    "reference": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항"
+  },
+  "exclusions": {
+    "items": [
+      "별도 제외조건 미공표. 선착순 정원 내 접수."
+    ],
+    "reference": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "공개폼 필수 8문항",
+      "condition": "성명·구분·소속·연락처·이메일·유입경로·스타트업정보제공찬반·개인정보동의. 파일 업로드/사업계획서 요구 없음.",
+      "reference": "포스터 JPG 전체 시각·대체TXT 전문·KStartup 본문·공개 Google Form 8문항"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "programId": "kstartup-179836",
+  "title": "대전 팁스타운 26년 제3차 팁스아카데미 : 스타트업의 새로운 기회, 오픈이노베이션",
+  "analyzedAt": "2026-11-24T00:08:34.415060+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179836",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v16uvTn2HnAyshIqyqAixJaBP84zzv_1FEALGkQdEKc06idA",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면",
+  "unresolved": [
+    "모아폼은 자동응답방지/JS 화면으로 실제 필수문항·정원·접수상태 미확인. 접근제한 우회 없이 다음날 재시도."
+  ],
+  "eligibility": {
+    "summary": "대전 팁스타운 입주기업 및 지역 내 창업기업 등. 업종·업력·규모 수치 미기재.",
+    "reference": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면"
+  },
+  "support": {
+    "summary": "11/25 16~18시 대전 팁스타운1층 팁스홀(유성구 대학로99), 오픈이노베이션 사례·민관사업 소개. 현금지원·비율·자부담·참가비 수치 미공표.",
+    "reference": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면"
+  },
+  "application": {
+    "summary": "모아폼 온라인 사전신청(포스터QR). 모아폼 첫화면은 자동응답방지 확인·JS필요 화면만 확보, 실제 등록문항·접수상태 미확인."
+  },
+  "period": {
+    "start": "2026-11-19",
+    "end": "2026-11-24",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면"
+  },
+  "evaluation": {
+    "summary": "공고상 선정절차 없음, 선착순 신청 마감 가능.",
+    "reference": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면"
+  },
+  "exclusions": {
+    "reference": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "사전등록",
+      "condition": "공고상 제출서류 없음. 실제 온라인 질문은 자동응답방지 화면으로 미확인.",
+      "reference": "K-Startup 신청/교육/문의; 스캔PDF 포스터1쪽 전면 시각 및 모아폼 공개 첫화면"
+    }
+  ]
+}

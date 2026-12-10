@@ -1,0 +1,55 @@
+{
+  "programId": "kstartup-179844",
+  "title": "AMCHAM-SBA K-Beauty Forum 2026 참가기업 모집(무료)",
+  "analyzedAt": "2026-11-29T03:02:15.984359+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179844",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1J0-5_Y57q6JESQXr_XLDwRBbJd9bDilhS-sUu7hFT0pJsA",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세; PDF2쪽 모두 실제 시각 검토.",
+  "unresolved": [
+    "SBA 원문 페이지200은 JS셸·최신 상세 확인 안됨",
+    "Microsoft등록폼200은 JS셸·필수문항/개인정보동의·좌석잔여 미확인",
+    "상세와첨부 참가대상 범위 충돌 미해결"
+  ],
+  "eligibility": {
+    "summary": "KStartup은 서울소재 뷰티중소기업, 첨부는 AMCHAM/SBA회원사·정부관계자·국내외뷰티업계 등250명 내외로 더 넓음. 업력·매출/인원 기준 미공표.",
+    "reference": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세"
+  },
+  "support": {
+    "summary": "무료 포럼12/7 13:30~17:20 코엑스마곡4층 르웨스트홀B. 미국시장·AI·규제/법률·비자·브랜드/IP·물류통관·M&A·네트워킹, 현금지원 없음.",
+    "reference": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세"
+  },
+  "application": {
+    "summary": "첨부p2 Microsoft Forms 링크 온라인등록,12/4 정오 또는좌석조기마감. 공개폼 GET200이나 JS셸로 문항/동의전문·접수상태 미확인. 제출없음."
+  },
+  "period": {
+    "start": "2026-11-19",
+    "end": "2026-12-04",
+    "deadlineTime": "12:00",
+    "timezone": "Asia/Seoul",
+    "reference": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세; PDF2쪽 모두 실제 시각 검토."
+  },
+  "evaluation": {
+    "summary": "KStartup선착순 무료접수, 정량평가/가점/선발통보 규정 미공표.",
+    "reference": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세"
+  },
+  "exclusions": {
+    "items": [
+      "구체 제외 업종/지역/업력 규정 첨부 미공표. 좌석제한으로 조기마감 가능, 신청 완료/선발 확정 판단 불가."
+    ],
+    "reference": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인 참가등록",
+      "condition": "공개공고 별도파일/계획서 지정없음·실제폼 문항미확인",
+      "reference": "AMCHAM-SBA K-Beauty Forum2026 PDF p1~2 전체·시각 대조, KStartup 상세"
+    }
+  ]
+}

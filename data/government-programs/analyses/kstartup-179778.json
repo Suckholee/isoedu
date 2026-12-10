@@ -1,0 +1,55 @@
+{
+  "programId": "kstartup-179778",
+  "title": "2026년 기업공개(IPO) 상장지원 인사이트데이 참가자 모집(~11.23)",
+  "analyzedAt": "2026-11-23T03:39:44.061120+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179778",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기",
+  "unresolved": [
+    "주소 충돌: 본문·대체TXT 남천동로128 대 이미지·폼 동천로128. 공통 BIFC2 22층, 기관 확인 필요.",
+    "행사 종료시각은 공개폼17:30 대 포스터·초청장·본문18:00. 정정 공지 확인되지 않아 충돌 유지."
+  ],
+  "eligibility": {
+    "summary": "IPO 관심 창업·성장기업, 투자자, 증권사·유관기관·시민 참관. 1:1 상담은 창업기업만. 업종·업력·매출 상한 미기재.",
+    "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기"
+  },
+  "support": {
+    "summary": "무료 참관(공개 폼 명시), IPO 제도·기술특례·IR·전자증권 강연·전문가 컨설팅·교류. 금전 지원한도·비율·자부담 없음으로 추정하지 않고 현금지원 미공표로 기록.",
+    "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기"
+  },
+  "application": {
+    "summary": "공개 Google Form 등록→창업기업 상담희망 분기→희망기관 1~3순위·상담내용. 상담시간 지정 불가, 기관별 수용·일정과 순위로 운영사무국 배정. 수요 많으면 조기 마감 가능."
+  },
+  "period": {
+    "start": "2026-11-10",
+    "end": "2026-11-23",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기"
+  },
+  "evaluation": {
+    "summary": "일반 참관은 신청자 모두. 상담은 희망 순위·기관별 인원·일정에 따라 배정되며 희망기관과 달라질 수 있음.",
+    "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기"
+  },
+  "exclusions": {
+    "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "일반 등록 문항",
+      "condition": "개인정보 동의, 성명·소속·직책·휴대전화·이메일·참가자유형·목적. 명찰 제작용 정확한 정보. 프로그램 종료 후 1년 보유.",
+      "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기"
+    },
+    {
+      "name": "상담 문항",
+      "condition": "창업기업 중 희망자. 매칭기관 제3자 제공 동의, 기관 1~3순위, 희망 분야·상담내용. 상담 운영 종료까지 보유(법정 보존 예외).",
+      "reference": "포스터·초청장 JPG 2장 전면 시각 + 대체 TXT 2개; K-Startup 신청방법/선정/문의; 공개 Google Form 전체 직렬화 문항·분기"
+    }
+  ]
+}

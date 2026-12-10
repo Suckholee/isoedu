@@ -1,0 +1,52 @@
+{
+  "programId": "kstartup-179745",
+  "title": "임팩트 페스타 2026 참관객 모집",
+  "analyzedAt": "2026-11-16T00:02:23.067164+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179745",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세, 포스터 전면, CP949 대체 TXT, 주최 등록 페이지와 Google 참가 신청서",
+  "unresolved": [
+    "K-Startup 18:00, 실제 접수 양식·주최 행사 페이지 12:00. 주최 접수에 따른 12:00을 우선 적용하고 상세 차이는 보존. 실시간 잔여 인원 미확인."
+  ],
+  "eligibility": {
+    "summary": "소셜벤처에 관심 있는 누구나 참가. 참관 모집이며 IR 출전 신청과 구별.",
+    "reference": "K-Startup 상세, 포스터 전면, CP949 대체 TXT, 주최 등록 페이지와 Google 참가 신청서"
+  },
+  "support": {
+    "summary": "11/24 14~18시 서울시청 3층 대회의실. 무료 IR 본선·성과공유·네트워킹, 참관객 현금지원 없음.",
+    "reference": "K-Startup 상세, 포스터 전면, CP949 대체 TXT, 주최 등록 페이지와 Google 참가 신청서"
+  },
+  "application": {
+    "summary": "공개 구글폼 신청, 확정 문자·메일. 주최 등록 페이지와 실제 양식 모두 11/20 12시 마감."
+  },
+  "period": {
+    "start": "2026-11-06",
+    "end": "2026-11-20",
+    "deadlineTime": "12:00",
+    "timezone": "Asia/Seoul",
+    "reference": "주최 페이지 신청란, 공식 Google 신청 폼 등록마감"
+  },
+  "evaluation": {
+    "summary": "100인 충족 시 마감 안내, 참관 확정 개별 통지.",
+    "reference": "K-Startup 상세, 포스터 전면, CP949 대체 TXT, 주최 등록 페이지와 Google 참가 신청서"
+  },
+  "exclusions": {
+    "items": [
+      "수용 인원 제한. 참가 신청 후 확정 안내 필요."
+    ],
+    "reference": "K-Startup 상세, 포스터 전면, CP949 대체 TXT, 주최 등록 페이지와 Google 참가 신청서"
+  },
+  "businessPlan": {
+    "format": "별도 사업계획서 미기재",
+    "reference": "K-Startup 상세, 포스터 전면, CP949 대체 TXT, 주최 등록 페이지와 Google 참가 신청서",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "Google 등록 폼",
+      "condition": "참여유형·성명·소속·직책·연락처·메일·기대 프로그램·참여 목적·경로·촬영 및 개인정보 고지/동의. 뉴스레터 선택.",
+      "reference": "공개 Google 폼"
+    }
+  ]
+}

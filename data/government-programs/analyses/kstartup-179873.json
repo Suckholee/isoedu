@@ -1,0 +1,54 @@
+{
+  "programId": "kstartup-179873",
+  "title": "2026 서울창업허브 공덕 12월 허브아워 - 투자, 유통, 브랜드",
+  "analyzedAt": "2026-11-27T00:16:47.017723+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179873",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1lwZN4XA9qNItDGtLjb1s9uzd762ZTIaIsRtlyc1g9DPUpA",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401",
+  "unresolved": [
+    "공식 GoogleForm HTTP401, 실제필수문항·동의/보유기간·IR덱형식/용량 미확인. 공개제한 우회없음.",
+    "프라이머00개사는 공란형정원. 파트너별투자금은 조건이며 확정지원금 아님. 최신 정정 여부/접수완료 미검증."
+  ],
+  "eligibility": {
+    "summary": "서울 본점/지점/기업부설연구소 중1개 소재 인정. 파트너별 업력·분야·라운드 상이. 프라이머 극초기3년우대,다흥투자3년이내(디지털헬스케어제외),유통7년이내 제품출시,브랜드 업력제한 미명시.",
+    "reference": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401"
+  },
+  "support": {
+    "summary": "투자검토·유통/브랜드 컨설팅. 투자금액/지분은 조건협의·투자보장아님. 프라이머 배치30기1억원/지분10%Post10억원·크리에이터3기협의,코벤트 초기5천만원또는3~5억/PreIPO80~500억,다흥3천만~1억. 일반지원보조금/자부담으로 오인금지.",
+    "reference": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401"
+  },
+  "application": {
+    "summary": "공식상세 동일 GoogleForm. 12/3~4선정안내·12/10다흥·12/11코벤트·12/14프라이머·12/14~15스케일업4사. 신청 많으면 지연."
+  },
+  "period": {
+    "start": "2026-11-23",
+    "end": "2026-12-02",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401"
+  },
+  "evaluation": {
+    "summary": "파트너 직접선발. 3~5사내외 또는00개사·투자핏검토. 수치배점미공표. 선정이 투자확정아님.",
+    "reference": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401"
+  },
+  "exclusions": {
+    "items": [
+      "다흥 직접투자 디지털헬스케어 제외. 각파트너 기준 미충족·정원선발 유의. 체납 등 일반제외 임의추가안함."
+    ],
+    "reference": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401"
+  },
+  "businessPlan": {
+    "format": "IR덱 제출 안내. 별도지정계획서·분량·파일형식미공표.",
+    "reference": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "Google Form 기업/담당정보·IR덱",
+      "condition": "KStartup 기업명·사업자번호·대표/담당성명/연락/메일·IR덱. 실제필수/분기/파일한도는401로미확인.",
+      "reference": "허브아워 PDF2쪽 전문/표2쪽 시각·JPG 중복안내·기관공식상세·GoogleForm401"
+    }
+  ]
+}

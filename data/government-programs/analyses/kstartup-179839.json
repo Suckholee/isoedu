@@ -1,0 +1,105 @@
+{
+  "programId": "kstartup-179839",
+  "title": "2027년 상반기 경기도여성창업보육센터 입주기업 모집 공고",
+  "analyzedAt": "2026-11-29T03:00:21.688892+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179839",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨; PDF4쪽 표·비용·일정·제출서류 시각 대조.",
+  "unresolved": [
+    "공식과 KStartup 시작일·인용고시 차이에 대한 정정 여부 미확인",
+    "등본/등·초본 및 12/23요일 불일치 확인 필요",
+    "KStartup HWP 공간사진·공식 HWP 이미지/도형 시각 대조 남음"
+  ],
+  "eligibility": {
+    "summary": "공고일 경기도 본사 창업3년 이내 여성기업 또는 경기도 거주 여성 예비창업자. 기존기업 대표자 거주는 도외 가능. 공용실4개사(1·2·3·5호), 안산 경기테크노파크.",
+    "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+  },
+  "support": {
+    "summary": "사무공간·집기·멘토링·교육·시제품/홍보 지원(지원금·비율 미공표), TP시설50%할인 유료이용. 월33,000원 VAT·관리비 포함, 보증금90,000원 반환. 2027.1.1~12.31 평가후 최대3년.",
+    "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+  },
+  "application": {
+    "summary": "꿈마루 창업지원→입주신청에 비공개 게시·지정 제목으로 업로드하고 반드시 전화 접수확인(10~16시·12~13시 제외). 12/11 1차결과·12/17 면접·12/23까지 최종·12/31까지 계약."
+  },
+  "period": {
+    "start": "2026-11-13",
+    "end": "2026-12-04",
+    "deadlineTime": "15:00",
+    "timezone": "Asia/Seoul",
+    "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨; PDF4쪽 표·비용·일정·제출서류 시각 대조."
+  },
+  "evaluation": {
+    "summary": "자격심사 후 창업자30/계획20/기술20/시장20/기타10. 합산평균60이상 고득점순. 발표10분+질의10분, 불참0점. 면접 발표자료 별도 사전 제출.",
+    "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+  },
+  "exclusions": {
+    "items": [
+      "타 BI 입주경력, 창업제외업종, 금융불량규제, 재단 부적합 판단. 공식 PDF는 중기부고시2025-15를 인용하며 KStartup2021-90과 다름."
+    ],
+    "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+  },
+  "businessPlan": {
+    "format": "공식 HWP, 양식 변경·삭제 불가/해당없음 공란/표행 추가 가능, 목차·청색안내 삭제·검정글씨",
+    "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨",
+    "sections": [
+      {
+        "name": "일반현황·2026성과·팀",
+        "items": [],
+        "limit": "목차1쪽 제외15페이지 내외"
+      },
+      {
+        "name": "개요/문제인식",
+        "items": [],
+        "limit": "목차1쪽 제외15페이지 내외"
+      },
+      {
+        "name": "실현가능성·개발일정·사업비(정부/현금/현물)",
+        "items": [],
+        "limit": "목차1쪽 제외15페이지 내외"
+      },
+      {
+        "name": "성장전략·시장·BM·투자·로드맵·사회가치",
+        "items": [],
+        "limit": "목차1쪽 제외15페이지 내외"
+      },
+      {
+        "name": "대표자/팀·협력기관 역량",
+        "items": [],
+        "limit": "목차1쪽 제외15페이지 내외"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "입주신청서·개인정보동의·대표 경력·사업계획서",
+      "condition": "공통·공식 HWP 지정양식",
+      "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+    },
+    {
+      "name": "사업자등록증·법인등기부등본",
+      "condition": "기창업자/법인 해당자",
+      "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+    },
+    {
+      "name": "최근1개년 재무제표",
+      "condition": "해당자",
+      "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+    },
+    {
+      "name": "주민등록등본",
+      "condition": "예비창업자; 양식에는 등·초본으로 표기 차이",
+      "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+    },
+    {
+      "name": "발표자료",
+      "condition": "서류합격자 면접 전",
+      "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+    },
+    {
+      "name": "신용·형사처벌 확인자료",
+      "condition": "최종합격자 계약 시 추가",
+      "reference": "꿈마루 공식 공고 PDF p1~4, 입주신청서 HWP 전체 및 사업계획서 HWP 전체, KStartup 사진별첨"
+    }
+  ]
+}

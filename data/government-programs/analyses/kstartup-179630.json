@@ -1,0 +1,77 @@
+{
+  "programId": "kstartup-179630",
+  "title": "[은행연합회] 청년 소상공인 컨설팅 지원 사업",
+  "analyzedAt": "2026-11-21T00:12:02.539568+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179630",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존.",
+  "unresolved": [
+    "모집상태충돌: K-Startup11/30 23:59까지청년모집, 첨부9/15~예산소진, 공식신청처청년모집이미마감. 정확조기마감시각미공개, 기존달력날짜삭제/임의변경안함·청년신청전기관확인필요.",
+    "연령20~39와1988년생이후조건의기준일미명시. Walla후속입력/개인정보동의/파일한도미확인.",
+    "운영처현재지역상권모집·별도환경개선마감정보는이청년모집과구분. 지원조건·정정일시확인필요."
+  ],
+  "eligibility": {
+    "summary": "K-Startup/포스터:청년대표20~39세 및1988년생이후, 25년연매출0초과1억원이하(26신규는개업후연환산),업종별근로자 제조/건설/운송/광업10인미만·그외5인미만. 휴폐업·정책자금제외업종 제외. 그러나 공식신청처는청년모집마감·현재지역상권만모집 명시. 청년공고의 신청가능 판단 안함. 지역상권은별도분류(서울/광역시/경기7개시제외)이며 이청년ID로 대체·통합하지 않음."
+  },
+  "support": {
+    "summary": "희망장소·일정을 컨설턴트와협의해사업장방문3회 대면컨설팅 전액무료. 경영/디자인/마케팅/기술/디지털전환. 공식홈페이지의별도600만원사업환경개선은10/2 23:59 신청마감·10개소별도심사이며청년컨설팅보장지원금아님.",
+    "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+  },
+  "application": {
+    "channel": "https://www.kpcsosang.cloud/ → https://walla.my/v/6MotqzycSgCEXp2tla7a (현재 청년모집마감 명시)"
+  },
+  "period": {
+    "start": "2026-10-28",
+    "end": "2026-11-30",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+  },
+  "evaluation": {
+    "summary": "K-Startup은선착순, 운영처는서류·사업성/지속가능성/지원타당성종합심사·개별안내/유선진단→컨설턴트매칭. 정량배점미공개. 현재청년모집은마감.",
+    "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+  },
+  "businessPlan": {
+    "format": "별도사업계획서제출 요구없음. 온라인신청·증빙첨부·개인정보동의 안내, Walla동적질문/후속단계는미확인.",
+    "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존.",
+    "sections": [
+      {
+        "name": "사업현황·희망컨설팅분야"
+      },
+      {
+        "name": "대표자/매출/근로자/모집지역 자격"
+      },
+      {
+        "name": "신청서류 및 동의"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "사업자등록증명원(신청3개월이내·열람용/사업자등록증 대체불가)",
+      "condition": "필수",
+      "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+    },
+    {
+      "name": "4대보험사업장가입자명부 또는유효한중소기업확인서[소기업·소상공인] 중1종",
+      "condition": "필수",
+      "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+    },
+    {
+      "name": "연매출입증(부가세과세표준/면세수입금액증명·신청3개월이내·열람용불가)",
+      "condition": "필수",
+      "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+    },
+    {
+      "name": "은행추천서(우대 해당시)",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+    },
+    {
+      "name": "2026신규창업자는개업후현재매출자료",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세·은행연합회 청년무료컨설팅PDF1쪽 전체추출·전면시각, 첨부안내 공식 kpcsosang.cloud 전체 본문·FAQ·서류표·현재모집상태. 연결 Walla신청폼은 Next 셸만확인. 상세공고와 실제청년모집종료 충돌 보존."
+    }
+  ]
+}

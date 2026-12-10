@@ -1,0 +1,58 @@
+{
+  "programId": "kstartup-179631",
+  "title": "[무료 AI 역량강화 교육] 생성형 AI 기반 무역 금융 리스크 최적화 과정(선착순 모집)",
+  "analyzedAt": "2026-11-20T00:38:44.988944+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179631",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세, TXT 교육안내 전체 및 PNG 포스터 시각 확인; challvion.ai 재직자9기 공개 강좌 본문·6개 챕터·수강신청 모달 HTML의 필드/첨부/동의 확인. 실제 회원가입·수강신청 안함.",
+  "unresolved": [
+    "공개 강좌 본문은 2종 서류 반드시 제출, 모달은 첨부서류 선택으로 표기 충돌. 실제 회원 인증 후 최종 접수·파일 제한 동작 미검증.",
+    "TXT의 AM18:00은 강좌 공식표09:00~18:00과 함께 오기 가능성 보존. G-PASS2027 인정·개인정보 일반 정책의 적용범위는 강좌 담당자 확인 필요."
+  ],
+  "eligibility": {
+    "summary": "글로벌 공공조달 및 수출(예비)기업의 실무자·중간관리자 등 재직자 중 AI 도입·디지털전환을 계획/운영하는 대상. 정원25명, 서류 확인 후 확정 문자. 신청서류 미제출·연락 불가 시 자동취소 가능. 개인 노트북 필수. 별도 업력/기업규모/지역 제외 제한은 공고에 명시된 범위만 적용."
+  },
+  "support": {
+    "summary": "2026.11.30·12.1·12.2·12.7·12.8·12.9 총6일48시간 09~18, 구로 경인로482 E동1702. 교육비100%·식사/교재 지원. 80% 이상 이수 시 수료증 및3만원 상당 기념품. 2027 G-PASS 심사 교육실적 인정 안내는 해당 교육자료의 설명이며 별도 공식 G-PASS 기준 검증 미실시.",
+    "reference": "K-Startup 상세, TXT 교육안내 전체 및 PNG 포스터 시각 확인; challvion.ai 재직자9기 공개 강좌 본문·6개 챕터·수강신청 모달 HTML의 필드/첨부/동의 확인. 실제 회원가입·수강신청 안함."
+  },
+  "application": {
+    "channel": "https://challvion.ai/course/%ec%9e%ac%ec%a7%81%ec%9e%90-%ea%b3%bc%ec%a0%95-9%ea%b8%b0%ec%83%9d%ec%84%b1%ed%98%95-ai-%ea%b8%b0%eb%b0%98-%eb%ac%b4%ec%97%ad-%ea%b8%88%ec%9c%b5-%eb%a6%ac%ec%8a%a4%ed%81%ac-%ec%b5%9c%ec%a0%81/"
+  },
+  "period": {
+    "start": "2026-10-27",
+    "end": "2026-11-27",
+    "deadlineTime": "12:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 상세, TXT 교육안내 전체 및 PNG 포스터 시각 확인; challvion.ai 재직자9기 공개 강좌 본문·6개 챕터·수강신청 모달 HTML의 필드/첨부/동의 확인. 실제 회원가입·수강신청 안함."
+  },
+  "evaluation": {
+    "summary": "신청 및 서류제출 → 검토 → 확정 문자. 별도 정량 점수·선착순 여부 미명시. 미참여·중도이탈 시 미수료 및 동일사업 제한 가능(기관 안내).",
+    "reference": "K-Startup 상세, TXT 교육안내 전체 및 PNG 포스터 시각 확인; challvion.ai 재직자9기 공개 강좌 본문·6개 챕터·수강신청 모달 HTML의 필드/첨부/동의 확인. 실제 회원가입·수강신청 안함."
+  },
+  "businessPlan": {
+    "format": "별도 사업계획서 요구 없음. 사이트 회원가입 후 수강신청 모달 이름·연락처·이메일 필수/소속 선택, PDF/JPG/PNG 각10MB 이하 첨부. 개인정보 및 환불규정 필수동의. 미첨부 시 담당자 메일 별도 제출 안내.",
+    "reference": "K-Startup 상세, TXT 교육안내 전체 및 PNG 포스터 시각 확인; challvion.ai 재직자9기 공개 강좌 본문·6개 챕터·수강신청 모달 HTML의 필드/첨부/동의 확인. 실제 회원가입·수강신청 안함.",
+    "sections": [
+      {
+        "name": "AI 도입·실무 적용 목적(대상 확인)"
+      },
+      {
+        "name": "본 강좌 6개 모듈: 바이어 데이터/전처리/연체·부도예측/회수전략/금융에이전트/자사 솔루션 도입"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "사업자등록증",
+      "condition": "필수",
+      "reference": "K-Startup 상세, TXT 교육안내 전체 및 PNG 포스터 시각 확인; challvion.ai 재직자9기 공개 강좌 본문·6개 챕터·수강신청 모달 HTML의 필드/첨부/동의 확인. 실제 회원가입·수강신청 안함."
+    },
+    {
+      "name": "2026년 발급 재직증명서",
+      "condition": "필수",
+      "reference": "K-Startup 상세, TXT 교육안내 전체 및 PNG 포스터 시각 확인; challvion.ai 재직자9기 공개 강좌 본문·6개 챕터·수강신청 모달 HTML의 필드/첨부/동의 확인. 실제 회원가입·수강신청 안함."
+    }
+  ]
+}

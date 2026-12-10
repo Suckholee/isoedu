@@ -1,0 +1,42 @@
+{
+  "programId": "kstartup-179707",
+  "title": "[동대문구 창업지원센터] 11월 메이커스페이스(레이저커터, 3D프린팅) 교육 일정",
+  "analyzedAt": "2026-11-18T00:19:39.457207+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179707",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 신청기간·교육안내, PNG 포스터/대체 TXT, 주최 공지 및 공식 신청 양식 2종 응답 종료 확인",
+  "unresolved": [
+    "공고 명목 마감 11/24 18:00과 실제 신청 상태 충돌: 11/18 확인 당시 레이저·3D 두 폼 모두 응답 종료. 종료 정확 시각·추가접수 여부·닫힌 양식 필드 미확인."
+  ],
+  "eligibility": {
+    "summary": "레이저커터 또는 3D프린터에 관심 있는 누구나; 업력·지역 제한 없음."
+  },
+  "support": {
+    "summary": "동대문 뚝딱공방, 동일 과정 회차별 14~17시. 레이저 11/4·18, 3D 11/11·25. 교육 및 장비 재료 무료, 현금 지원 없음.",
+    "reference": "K-Startup 신청기간·교육안내, PNG 포스터/대체 TXT, 주최 공지 및 공식 신청 양식 2종 응답 종료 확인"
+  },
+  "application": {
+    "channel": "과정별 공식 신청 폼(두 폼 응답 종료)"
+  },
+  "period": {
+    "start": "2026-11-03",
+    "end": "2026-11-24",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 신청기간·교육안내, PNG 포스터/대체 TXT, 주최 공지 및 공식 신청 양식 2종 응답 종료 확인"
+  },
+  "evaluation": "선착순, 초과 시 전화 안내 및 후속 과정 순차 배정.",
+  "requiredDocuments": [
+    {
+      "name": "과정별 Google Form 사전 신청",
+      "condition": "필수",
+      "reference": "K-Startup 신청기간·교육안내, PNG 포스터/대체 TXT, 주최 공지 및 공식 신청 양식 2종 응답 종료 확인"
+    },
+    {
+      "name": "윈도우 노트북, 충전기, 마우스·패드 지참",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청기간·교육안내, PNG 포스터/대체 TXT, 주최 공지 및 공식 신청 양식 2종 응답 종료 확인"
+    }
+  ]
+}

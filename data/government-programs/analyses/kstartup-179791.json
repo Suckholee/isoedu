@@ -1,0 +1,59 @@
+{
+  "programId": "kstartup-179791",
+  "title": "경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 4회차",
+  "analyzedAt": "2026-11-21T00:12:02.539568+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179791",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 기간·대상, JPG 포스터 전면 및 TXT, 공식 Google 공개신청서 전체 문항·동의 재확인(11/21). 실제 제출 안함.",
+  "unresolved": [
+    "대상 범위 충돌: K-Startup 예비 포함, 포스터/공개폼 창업7년미만. 예비 입력예시와 적용 자격 기관확인 필요.",
+    "개인정보 보유기간은 행사종료후 관련규정따라 보관으로만 기재되어 구체기간 미확인."
+  ],
+  "eligibility": {
+    "summary": "경기도 내 스타트업. 공개폼·포스터는 창업7년미만, K-Startup 대상은 예비창업 포함·업력미표기. 기업당 최대2명, 선착순20명·조기마감 가능. 예비창업자 입력예시는 있으나 최종적용은 기관 확인."
+  },
+  "support": {
+    "summary": "11/24 11:00~12:30 부천 소사로487 BIG센터3층 미디어홀. 권오숭 KILSA Global 글로벌진출·스케일업강연+브라운백 네트워킹·점심도시락 무료. 현금지원 없음.",
+    "reference": "K-Startup 기간·대상, JPG 포스터 전면 및 TXT, 공식 Google 공개신청서 전체 문항·동의 재확인(11/21). 실제 제출 안함."
+  },
+  "application": {
+    "channel": "https://forms.gle/nZnY9A8RUwFHQs8j9"
+  },
+  "period": {
+    "start": "2026-11-12",
+    "end": "2026-11-22",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 기간·대상, JPG 포스터 전면 및 TXT, 공식 Google 공개신청서 전체 문항·동의 재확인(11/21). 실제 제출 안함."
+  },
+  "evaluation": {
+    "summary": "온라인 제출순 확정, 기업당2명·총20명.11/23 개별 확정 안내 예정. 실제 접수잔여수 미확인.",
+    "reference": "K-Startup 기간·대상, JPG 포스터 전면 및 TXT, 공식 Google 공개신청서 전체 문항·동의 재확인(11/21). 실제 제출 안함."
+  },
+  "exclusions": {
+    "items": [
+      "기업당 최대 2명. 업력·예비 범위가 자료별로 달라 확인 필요."
+    ],
+    "reference": "K-Startup, 포스터 이미지 전체 및 대체문자, 공개 신청서 전문"
+  },
+  "businessPlan": {
+    "format": "사업계획서/파일 첨부 없음. 온라인 텍스트/선택문항, 강연질문은 선택.",
+    "reference": "K-Startup 기간·대상, JPG 포스터 전면 및 TXT, 공식 Google 공개신청서 전체 문항·동의 재확인(11/21). 실제 제출 안함.",
+    "sections": [
+      {
+        "name": "기업·참가자 정보 및 업종"
+      },
+      {
+        "name": "해외진출·스케일업 사전질문(선택)"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인 참가신청(기업명/성명·휴대전화·이메일·참석인원·업종·개인정보동의)",
+      "condition": "필수",
+      "reference": "K-Startup 기간·대상, JPG 포스터 전면 및 TXT, 공식 Google 공개신청서 전체 문항·동의 재확인(11/21). 실제 제출 안함."
+    }
+  ]
+}

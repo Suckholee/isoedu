@@ -1,0 +1,80 @@
+{
+  "programId": "kstartup-179794",
+  "title": "2026 서울게임콘텐츠센터 프라이빗 IR 참가기업 모집",
+  "analyzedAt": "2026-11-23T03:39:44.061120+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세; 공고 PDF 4쪽 전체 텍스트·2/3쪽 표 시각; SBA 공개 셸; 기존 11/13 확보 HWPX 지정 양식 전문 재독(오늘 원격403)",
+  "unresolved": [
+    "시작일 K-Startup11/12 13시 대 PDF11/11. 마감11/23 15시는 일치.",
+    "공고 PDF 게임영상 필수 대 지정HWPX 해당시/출시예정 가급적. 예외 기관 확인 필요.",
+    "기업마당 상세 연결 재설정, HWPX 재다운로드403. 기존11/13 보관본 전문 재독했으나 최신본 동일성 미확인. SBA는 공개 셸만 표시, 실제 온라인 접수필드 미확인."
+  ],
+  "eligibility": {
+    "summary": "투자희망 서울 게임개발 법인/개인사업자 4개 이내, 마감일까지 사업등록 완료. 법인 사업자/등기, 개인 사업자/대표등본, 기업부설연구소 서울 인정서를 통한 서울소재 입증. 업력·매출 규모 수치 미공표.",
+    "reference": "PDF p2"
+  },
+  "support": {
+    "summary": "무료, 기업 비용부담 없음(PDF p1). 11/28~12/17 기업별2회 이상 IR컨설팅, 12/18 14~15시 SETEC 프라이빗IR(기업15분 내외·전문VC5인 내외), 성과공유14~20시. 현금지원·투자확약 없음.",
+    "reference": "PDF p1·4"
+  },
+  "application": {
+    "summary": "SBA 온라인 접수. 소정 양식 한글 원본+날인PDF, 서식별 파일명으로 한폴더 ZIP. 용량 초과 시 신청서 외 첨부는 gamecenter@sba.seoul.kr로 마감 전 도착분. 사본 접수 가능, 추후 원본 요구. 로그인후 실제필드 미확인."
+  },
+  "period": {
+    "start": "2026-11-12",
+    "end": "2026-11-23",
+    "deadlineTime": "15:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 상세; 공고 PDF 4쪽 전체 텍스트·2/3쪽 표 시각; SBA 공개 셸; 기존 11/13 확보 HWPX 지정 양식 전문 재독(오늘 원격403)"
+  },
+  "evaluation": {
+    "summary": "11/25~27 서면심사. 전문가≥5인, 최고·최저 각1 제외(동점 복수면 각1만), 평균 소수5째 반올림. 경영능력15/실행가능20/성장30/콘텐츠35, 2024~26 SBA실시지원 선정 가점1. 동점 콘텐츠→성장→실행→경영 순.",
+    "reference": "PDF p3"
+  },
+  "exclusions": {
+    "reference": "PDF p2"
+  },
+  "businessPlan": {
+    "format": "지정 한글 신청서 내 게임콘텐츠 소개 및 사업 참여 계획 + 자유형식 IR",
+    "reference": "K-Startup 상세 / PDF p1~4 전문·전면 시각, SBA 공개 상세 셸",
+    "sections": [
+      {
+        "name": "게임 개요",
+        "items": [
+          "국·영문 이름, 장르·플랫폼·대상·등급, 개발 단계·출시 일정"
+        ]
+      },
+      {
+        "name": "기업 현황",
+        "items": [
+          "사업자·조직·업종·설립일·인력·소재지·대표·담당"
+        ]
+      },
+      {
+        "name": "콘텐츠 및 참여계획",
+        "items": [
+          "플랫폼·지원 언어, 출시 계획, 해당 링크, 이미지·콘셉트·캐릭터·스토리 및 투자 목표"
+        ]
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "사업신청서 및 수집·이용 동의",
+      "condition": "지정 한글 원본 1부·날인 PDF 1부. 실제 참여 인력 전원 날인·서명, 개인정보 5년 보유.",
+      "reference": "PDF p2 및 기업마당 HWPX 서식"
+    },
+    {
+      "name": "게임 영상·서울 소재 증빙·투자유치 IR",
+      "condition": "필수. 영상 파일 또는 링크. 법인 사업자등록증 또는 등기부, 개인 사업자등록증 등 3개월 이내 발급 PDF. IR 자유양식.",
+      "reference": "PDF p2 모집·제출표"
+    },
+    {
+      "name": "SBA 사업 선정 협약서·계약서",
+      "condition": "2024~2026 가점 대상 선택",
+      "reference": "PDF p2~3"
+    }
+  ]
+}

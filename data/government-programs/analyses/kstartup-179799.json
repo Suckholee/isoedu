@@ -1,0 +1,25 @@
+{
+  "programId": "kstartup-179799",
+  "title": "2027년 G-Space 입주기업 발굴·육성사업 입주기업 모집공고",
+  "analyzedAt": "2026-11-17T00:05:19.935752+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179799",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "붙임1 PDF 9p(시설 사진·심사표), 붙임2 HWP 신청·기업정보·계획, 붙임3 JPG, 붙임4 포털 매뉴얼 PDF 6p 및 공개 링크",
+  "unresolved": [
+    "원문 신청 링크 404, 경남창업포털 홈 200. 해당 상세·실제 첨부 제한 재확인 필요."
+  ],
+  "eligibility": {},
+  "support": "약 15개, 양산 2027년 1년 공간 무료, 액셀러레이팅·멘토링·투자 연계. 직접 지급 한도 없음.",
+  "application": {
+    "channel": "https://www.gnstartup.kr/"
+  },
+  "period": {
+    "start": "2026-11-09",
+    "end": "2026-12-04",
+    "deadlineTime": "15:00",
+    "timezone": "Asia/Seoul",
+    "reference": "붙임1 PDF 9p(시설 사진·심사표), 붙임2 HWP 신청·기업정보·계획, 붙임3 JPG, 붙임4 포털 매뉴얼 PDF 6p 및 공개 링크"
+  },
+  "evaluation": "서류 1.5배수 내외 → 발표 10 질의 5분. 문제 20·사업성 30·경쟁성 30·조직 20, 각 단계 70점 미만 제외."
+}

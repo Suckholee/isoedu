@@ -1,0 +1,53 @@
+{
+  "programId": "kstartup-179957",
+  "title": "서울디자인런2026 - 2027 트렌드 노트: 웰니스 라이프스타일에서 찾는 디자인 창업의 힌트",
+  "analyzedAt": "2026-12-09T00:11:23.996193+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179957",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조",
+  "unresolved": [
+    "공식신청처12/2대KStartup상단12/4·본문12/3모집시작충돌·최신정정확인필요.",
+    "티켓신청단계질문·동의·잔여정원/개별취소수수료미검증. 공개환불안내/마감시각은확인."
+  ],
+  "eligibility": {
+    "summary": "디자인창업관심예비·초기창업가및시민누구나,업종/지역/업력/연령/규모별도수치제한미기재.",
+    "reference": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조"
+  },
+  "support": {
+    "summary": "12/10 16~17:30서울디자인창업센터3층네트워킹라운지(마포구신촌로2길19). 이정민트렌드랩506대표·웰니스트렌드강연60분+Q&A30분. 참가5천원(연말할인/정상1만),유료참가자아메리카노T. 현금지원사업아님.",
+    "reference": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조"
+  },
+  "application": {
+    "summary": "Eventus141487현재모집중/신청기간12/2 10시~12/9 18시. KStartup상단12/4/본문12/3시작충돌보존·달력은공식신청처12/2근거. 취소마감12/9 18시,마이페이지신청행사에서취소/환불요청·결제수단/시점/사유별수수료변동으로확정금액미기재. 유료신청·결제실행없음."
+  },
+  "period": {
+    "start": "2026-12-02",
+    "end": "2026-12-09",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조"
+  },
+  "evaluation": {
+    "summary": "KStartup선정절차없음,실제티켓잔여정원/신청입력문항미검증.",
+    "reference": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조"
+  },
+  "exclusions": {
+    "items": [
+      "별도제외조건없음으로단정하지않음·티켓실제신청문항/동의미확인."
+    ],
+    "reference": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조"
+  },
+  "businessPlan": {
+    "format": "첨부 지정양식·제출방법은 신청절차 참고",
+    "reference": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인 티켓 신청",
+      "condition": "별도 신청서·사업계획서 업로드 지정 없음. 실제 신청 문항·개인정보·취소환불 조건 미확인",
+      "reference": "KStartup상세·포스터JPG전체시각/TXT·공식Eventus141487기간/금액/장소/취소환불본문현재대조"
+    }
+  ]
+}

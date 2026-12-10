@@ -1,0 +1,54 @@
+{
+  "programId": "kstartup-179881",
+  "title": "2026 가죽·패션 소상공인 네트워킹데이 공고",
+  "analyzedAt": "2026-12-09T00:11:23.634226+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179881",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1enNcPqynSjkjhWlp4awZ33dXMNJKEVVddzQxpV_HjbJbZw",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구",
+  "unresolved": [
+    "현재Google폼응답종료확인. 정확종료시각·현장/추가접수가능여부미확인. 공고행사취소로해석하지않음.",
+    "응답종료로현재질문/동의재확인불가. 12/4보존폼의26추천프로그램대27안내·센터이용동의범위등미해결."
+  ],
+  "eligibility": {
+    "summary": "서울시가죽·패션산업소상공인 및관련분야참석희망자. 연령/업력/규모수치별도미기재. 회사자료없어적합성미판정.",
+    "reference": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구"
+  },
+  "support": {
+    "summary": "12/9 15~18시강동가죽제조지원센터공용장비실(고덕로108 1F),26운영성과/27센터계획·가죽패션지원사업안내후16~18네트워킹·다과식사. 현금지원사업아님·지원금/자부담비율해당없음.",
+    "reference": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구"
+  },
+  "application": {
+    "summary": "중요:12/9 09:07KST확인시공식Google폼이 /closedform 으로이동하여 더이상응답을받지않는다고명시. 공고15시마감일은보존하되현재온라인접수종료확인,정확조기종료시각/현장참여가능여부미확인. 과거폼문항은12/4기록보존,이번현재폼질문열람불가. https://forms.gle/cVvF1ZRsgs1fHCnu6"
+  },
+  "period": {
+    "start": "2026-11-19",
+    "end": "2026-12-09",
+    "deadlineTime": "15:00",
+    "timezone": "Asia/Seoul",
+    "reference": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구"
+  },
+  "evaluation": {
+    "summary": "포스터·공고온라인사전신청선착순마감,인원수미공표. 현재폼접수종료.",
+    "reference": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구"
+  },
+  "exclusions": {
+    "items": [
+      "제외조건공고별도미기재. 온라인사전신청필수이나현재폼응답종료로신규신청가능단정불가."
+    ],
+    "reference": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구"
+  },
+  "businessPlan": {
+    "format": "첨부 지정양식·제출방법은 신청절차 참고",
+    "reference": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인사전신청·개인정보동의",
+      "condition": "별도첨부없음·행사시까지보유·성명상호연락처이메일사업자정보고지와실제질문범위차이",
+      "reference": "포스터PDF1쪽/카드PDF3쪽/제2026-13호공고PDF1쪽/행사개요PDF1쪽 총6쪽본문·표·QR전체시각, 공식uid245공지 및Google폼closedform현재종료문구"
+    }
+  ]
+}

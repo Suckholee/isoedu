@@ -1,0 +1,65 @@
+{
+  "programId": "kstartup-179695",
+  "title": "2026년 대전 스타트업 원스톱 지원센터 아카데미 4회차",
+  "analyzedAt": "2026-11-21T00:12:02.539568+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179695",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 기간·선정·교육안내, PNG 포스터 전면 시각 및 TXT 대체문자 전체 대조. 모아폼 공개 URL200은 JS 실행 필요 셸까지만 확인. 11/22마감 임박 재검토, 첨부SHA 다중집합은 종전파일과 대조.",
+  "unresolved": [
+    "모아폼 JS 셸만 응답: 최종 문항/동의/접수상태 확인 불가.",
+    "포스터/TXT 모집10/29시작·교육17시종료와 K-Startup11/2 09시시작·교육16:30종료 충돌. 11/22접수마감 일치·17시는상세만, 최종 운영시간 기관확인 필요."
+  ],
+  "eligibility": {
+    "summary": "대전 지역 예비·초기창업자. 프로그램별 약30명 선착순, 자격요건 확인 후 신청1주 내(평일) 개별통보. 회사정보 확보 전 적합 여부 판단 안함."
+  },
+  "support": {
+    "summary": "11/25 대전 스타트업파크 본부1층 콜라보룸, IR전략/AI활용IR/선후배네트워킹/1:1BM·금융·투자 상담. 현금지원 한도·자부담 공고 미명시.",
+    "reference": "K-Startup 기간·선정·교육안내, PNG 포스터 전면 시각 및 TXT 대체문자 전체 대조. 모아폼 공개 URL200은 JS 실행 필요 셸까지만 확인. 11/22마감 임박 재검토, 첨부SHA 다중집합은 종전파일과 대조."
+  },
+  "application": {
+    "channel": "https://moaform.com/q/m1RhhZ"
+  },
+  "period": {
+    "start": "2026-11-02",
+    "end": "2026-11-22",
+    "deadlineTime": "17:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 기간·선정·교육안내, PNG 포스터 전면 시각 및 TXT 대체문자 전체 대조. 모아폼 공개 URL200은 JS 실행 필요 셸까지만 확인. 11/22마감 임박 재검토, 첨부SHA 다중집합은 종전파일과 대조."
+  },
+  "evaluation": {
+    "summary": "프로그램별30명 내외 선착순. 신청 후 자격검토·평일1주 내 안내, 평가배점 없음.",
+    "reference": "K-Startup 기간·선정·교육안내, PNG 포스터 전면 시각 및 TXT 대체문자 전체 대조. 모아폼 공개 URL200은 JS 실행 필요 셸까지만 확인. 11/22마감 임박 재검토, 첨부SHA 다중집합은 종전파일과 대조."
+  },
+  "exclusions": {
+    "items": [
+      "별도 업종이나 정량 제외 기준 미기재."
+    ],
+    "reference": "K-Startup 상세, 포스터 이미지 전체와 대체 TXT, 모아폼 공개 진입"
+  },
+  "businessPlan": {
+    "format": "별도 사업계획서 요구 없음. 모아폼 동적 질문·동의 및 신청상태 미확인.",
+    "reference": "K-Startup 기간·선정·교육안내, PNG 포스터 전면 시각 및 TXT 대체문자 전체 대조. 모아폼 공개 URL200은 JS 실행 필요 셸까지만 확인. 11/22마감 임박 재검토, 첨부SHA 다중집합은 종전파일과 대조.",
+    "sections": [
+      {
+        "name": "IR 스토리 설계·투자유치 전략"
+      },
+      {
+        "name": "AI 활용 IR 개선"
+      },
+      {
+        "name": "선배창업가 노하우"
+      },
+      {
+        "name": "BM·금융·투자유치 개별상담"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인 참가 신청(상세에는 별도 제출서류 없음)",
+      "condition": "필수",
+      "reference": "K-Startup 기간·선정·교육안내, PNG 포스터 전면 시각 및 TXT 대체문자 전체 대조. 모아폼 공개 URL200은 JS 실행 필요 셸까지만 확인. 11/22마감 임박 재검토, 첨부SHA 다중집합은 종전파일과 대조."
+    }
+  ]
+}

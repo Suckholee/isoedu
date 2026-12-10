@@ -1,0 +1,64 @@
+{
+  "programId": "kstartup-179810",
+  "title": "2026년 4차 단국대학교(천안) 창업보육센터 &#039;창조플러스존&#039;입주기업 모집 (연장)",
+  "analyzedAt": "2026-11-19T00:02:26.162394+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179810",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1ZuVQgBUnwbe9vTlYoMqq7josw8Wh-eeMldRU1LJmLvqLNQ",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "연장 모집공고 HWP 1~10절, HWP 신청·계획·개인정보·산학협력, 505호 PDF 사진 및 모집 포스터 1쪽 시각 확인",
+  "unresolved": [
+    "공고·신청 표의 산학협력 희망서가 해당 시이지만 K-Startup 제출목록은 일반 필수처럼 병기. 적용기관 확인. 운영 홈페이지 지정 발표자료 양식 미확인(자유형식 허용)."
+  ],
+  "eligibility": {
+    "summary": "예비 또는 창업7년 이내 기술창업 중소기업. 증빙을 갖춘 산학협력 연구소·R&D 전담부서 지사 조건. 유흥/사행·공해·체납·신용불량·도소매 전용 제외."
+  },
+  "support": {
+    "summary": "천안 단국대 산학협력관 505호47.5㎡ 1실, 12/1 예정. 3년+심사 최대5년, 단독 월383,800원 VAT포함·분기1,151,400원. 공동실 월165,000원은 별도 요금 안내. 주소변경1개월. 사업화·산학연계·투자 역량지원(투자 확정 아님).",
+    "reference": "연장 모집공고 HWP 1~10절, HWP 신청·계획·개인정보·산학협력, 505호 PDF 사진 및 모집 포스터 1쪽 시각 확인"
+  },
+  "application": {
+    "channel": "biobi@dankook.ac.kr"
+  },
+  "period": {
+    "start": "2026-11-13",
+    "end": "2026-11-20",
+    "deadlineTime": "17:00",
+    "timezone": "Asia/Seoul",
+    "reference": "연장 모집공고 HWP 1~10절, HWP 신청·계획·개인정보·산학협력, 505호 PDF 사진 및 모집 포스터 1쪽 시각 확인"
+  },
+  "evaluation": {
+    "summary": "서류60점 이상→대표 PT10분+질의10분; 업력별 배점, 역량·사업성·기술·입주적합성. 11/24·25 심사,27 결과 예정.",
+    "reference": "연장 모집공고 HWP 1~10절, HWP 신청·계획·개인정보·산학협력, 505호 PDF 사진 및 모집 포스터 1쪽 시각 확인"
+  },
+  "businessPlan": {
+    "format": "HWP 지정 신청/계획서; 발표PPT/PDF 자유형식",
+    "reference": "연장 모집공고 HWP 1~10절, HWP 신청·계획·개인정보·산학협력, 505호 PDF 사진 및 모집 포스터 1쪽 시각 확인",
+    "sections": [
+      {
+        "name": "기업·대표·사업현황"
+      },
+      {
+        "name": "기술개발·시장·경쟁"
+      },
+      {
+        "name": "사업화·생산·판매"
+      },
+      {
+        "name": "재무·인력·협력"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "입주신청·계획, 개인정보 동의, 발표자료 자유PPT/PDF",
+      "condition": "필수",
+      "reference": "연장 모집공고 HWP 1~10절, HWP 신청·계획·개인정보·산학협력, 505호 PDF 사진 및 모집 포스터 1쪽 시각 확인"
+    },
+    {
+      "name": "대표 주민등본, 등록증·법인등본·납세·성과·산학협력 희망·가점 증빙(공고10절 구분)",
+      "condition": "해당 시",
+      "reference": "연장 모집공고 HWP 1~10절, HWP 신청·계획·개인정보·산학협력, 505호 PDF 사진 및 모집 포스터 1쪽 시각 확인"
+    }
+  ]
+}

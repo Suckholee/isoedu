@@ -1,0 +1,53 @@
+{
+  "programId": "kstartup-179956",
+  "title": "[창업 교육] 국내 기업의 해외 진출 및 B2B 영업 전략 (링크드인+AI 활용 노하우)",
+  "analyzedAt": "2026-12-09T00:11:23.986048+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179956",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인",
+  "unresolved": [
+    "Microsoft Forms HTTP200 Loading셸만반환해실제문항·동의·제출서류미확인·12/10재시도.",
+    "포스터입주/관심기업대상과공고누구나의지역/입주외범위·잔여정원미확인."
+  ],
+  "eligibility": {
+    "summary": "해외진출/글로벌B2B영업관심중소기업·소상공인·예비창업가누구나(상세),포스터는입주기업및해외진출관심기업으로안내. 지역/입주외범위확인필요.",
+    "reference": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인"
+  },
+  "support": {
+    "summary": "무료12/10 14~16시광진경제허브도약관3층세미나실. 유준영FoundersLab대표,LinkedIn바이어/파트너발굴·AI기업/결정권자리서치·아웃바운드·영업메시지·후속영업. 현금지원/자부담비율해당없음.",
+    "reference": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인"
+  },
+  "application": {
+    "summary": "12/9 18시까지 https://forms.cloud.microsoft/r/YnwnibL3ST 또는포스터QR동일폼온라인신청. 현재HTTP200이나Loading셸로실제질문/동의/추가서류읽기실패·제출없음."
+  },
+  "period": {
+    "start": "2026-12-04",
+    "end": "2026-12-09",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인"
+  },
+  "evaluation": {
+    "summary": "별도선발없이선착순15명내외(가급적희망자전원선발예정). 잔여정원미검증.",
+    "reference": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인"
+  },
+  "exclusions": {
+    "items": [
+      "별도제외조건미기재·실제Microsoft Forms질문정적응답Loading으로미확인."
+    ],
+    "reference": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인"
+  },
+  "businessPlan": {
+    "format": "첨부 지정양식·제출방법은 신청절차 참고",
+    "reference": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인 신청폼",
+      "condition": "실제 문항·필수 및 조건부 업로드·개인정보 동의 확인 실패. 별도 신청서·사업계획서 제출 지정은 공개 안내에 없음",
+      "reference": "K-Startup신청/선정/교육·JPG포스터전체시각 및대체TXT전체대조·Microsoft Forms공개응답Loading확인"
+    }
+  ]
+}

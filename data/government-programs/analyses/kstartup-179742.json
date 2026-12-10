@@ -1,0 +1,113 @@
+{
+  "programId": "kstartup-179742",
+  "title": "(인천 대학 청년 창업펀드 2호) UniVest Scale-up 참여기업 모집",
+  "analyzedAt": "2026-11-20T00:38:44.988944+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179742",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행.",
+  "unresolved": [
+    "모집 시작 충돌: K-Startup 11/6 11:20, 공식 BizOK 10/30 11:00 및 공고PDF 10/30. 공식 접수처 기간을 달력에 우선 기록하고 불일치 보존.",
+    "BizOK 묶음 필수서류에 이전확약 포함하나 HWP 별첨4는 인천 외 본사만 해당시. 재무제표 미발급 기업 대체 제출 규정 미확인. HWP 전체 페이지 시각 미검증·실제 업로드 제한 미검증."
+  ],
+  "eligibility": {
+    "summary": "인천 본사 또는 투자 후1년 내 본사 인천 이전·투자 회수까지 유지하는 법인 창업기업. 대표자가 경인여자대/연세대/인천가톨릭대/인천대/인하공전/인하대/재능대/청운대/한국폴리텍Ⅱ대학 재학·졸업·교직원이고, 투자6개월 전부터 대표권 임원 등기(창업6개월 미만은 창업시부터), 50% 초과 지분 보유 요건 모두 충족. 벤처투자 불인정 업종(유흥·사행 등) 제외. 청년 펀드 명칭으로 별도 연령 수치를 추정하지 않음."
+  },
+  "support": {
+    "summary": "1차 약8개사 VC멘토링, 2027.5 데모데이 약1개사 선정·2027.6까지 1억원 이상 직접투자 추진. 투자 조건 심사를 거치는 지분 투자이며 현금 보조금·무조건 지급 아님.",
+    "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+  },
+  "application": {
+    "channel": "https://bizok.incheon.go.kr/open_content/support.do?act=detail&policyno=7204 (기업정보 등록 후 온라인 접수)"
+  },
+  "period": {
+    "start": "2026-10-30",
+    "end": "2026-11-26",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+  },
+  "evaluation": {
+    "summary": "신청 자격 검토 후 운용사 BSK인베스트먼트 정성 서면평가. 창업팀25/시장25/기술 또는 BM 파급력50. 멘토링 개선 이행 성과를 2차 데모데이에 반영.",
+    "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+  },
+  "businessPlan": {
+    "format": "신청서 HWP 별첨1~4 지정양식. IR 자료 별도, 공고·양식에 페이지 제한 명시 없음. 서식의 설립일/고용/투자 금액은 예시이므로 실제값 확인.",
+    "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행.",
+    "sections": [
+      {
+        "name": "회사 개요(업종·핵심경쟁력3줄·본사/공장/연구소)"
+      },
+      {
+        "name": "대표자 인적사항·학력·교직원 관계"
+      },
+      {
+        "name": "기술등급 TCB 보유 및 유효기간"
+      },
+      {
+        "name": "투자 유치 이력"
+      },
+      {
+        "name": "5개 핵심역량 해당성 및 각1줄 근거"
+      },
+      {
+        "name": "IR 팀25·시장25·기술/BM 파급력50 근거"
+      },
+      {
+        "name": "이전확약 해당시 이전지·상주인원·시기·운영내용"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "별첨1 지정 참가신청서",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "별첨2 기업/개인정보 이용·제공동의서",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "별첨3 인권존중의무 이행서약서",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "9개 대학 재학/졸업/재직증명",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "사업자등록증 및 법인등기부등본",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "2024·2025년 재무제표",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "IR 자료(팀/시장/기술·BM 평가내용 반영)",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "주주명부, 국세·지방세 및4대보험 완납증명",
+      "condition": "필수",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "인천 외 본사는 별첨4 사업장 이전 확약서(서식 명시 해당시)",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    },
+    {
+      "name": "설립 후 해당 연도 재무제표 발급 불가 시 대체 증빙/면제는 기관 확인 필요",
+      "condition": "해당 시",
+      "reference": "K-Startup 상세; 모집PDF 1~4쪽; BizOK policyno=7204 공개 본문·첨부 PDF SHA256 동일 대조, 별도 HWP 신청서 BodyText/Section0~1(별첨1~4) 전체 추출 확인. 실제 로그인·업로드·제출 미수행."
+    }
+  ]
+}

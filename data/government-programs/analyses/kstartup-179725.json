@@ -1,0 +1,50 @@
+{
+  "programId": "kstartup-179725",
+  "title": "(부산센터) 2026년 제10회 제대군인 창업 워크숍 개최 안내",
+  "analyzedAt": "2026-11-22T01:07:57.361202+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179725",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1MT8OmxMwXmFTtscbuzA3yb1xXCZdtXBZZa8aLFCVvjkU9g",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 기간/대상/교육/문의 및 국가보훈부 제10회 창업워크숍 PDF포스터1쪽 전문 추출·전체 시각 대조. VNET idx5746 공개페이지는 일정항목값 없는 로그인/페이지셸 확인. 실제 신청 안함.",
+  "unresolved": [
+    "VNET 공개화면에서 실제강좌 상세값/신청입력·증빙조건 확인불가. 로그인·접수 안함. 전화/메일 신청가능 여부·잔여정원은 담당자확인 필요."
+  ],
+  "eligibility": {
+    "summary": "5년이상 중·장기복무 제대(예정)군인 또는 의무복무 전역3년이내 취업맞춤특기병/저소득·모범장병/등급미달경상이자. 자격증빙 실제 접수 요구는 담당자 확인. 일반기업 대상 공고 아님·회사별 적합 판단 안함."
+  },
+  "support": {
+    "summary": "11/24 10~17 부산지방보훈청4층 박재혁실(중앙대로148번길13), 교육비·중식 무료. 정부지원·사업계획2h/창업전략2h/생성형AI마케팅2h. 전직지원금 대상자의 구직활동인정 안내는 포스터기관설명이며 개인 적용 판단 안함.",
+    "reference": "K-Startup 기간/대상/교육/문의 및 국가보훈부 제10회 창업워크숍 PDF포스터1쪽 전문 추출·전체 시각 대조. VNET idx5746 공개페이지는 일정항목값 없는 로그인/페이지셸 확인. 실제 신청 안함."
+  },
+  "application": {
+    "channel": "VNET https://vnet.go.kr/esta/EstaLcr002D.do?idx=5746 또는 담당자044-202-5732/junhyuklee@korea.kr"
+  },
+  "period": {
+    "start": "2026-11-04",
+    "end": "2026-11-23",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 기간/대상/교육/문의 및 국가보훈부 제10회 창업워크숍 PDF포스터1쪽 전문 추출·전체 시각 대조. VNET idx5746 공개페이지는 일정항목값 없는 로그인/페이지셸 확인. 실제 신청 안함."
+  },
+  "evaluation": {
+    "summary": "상세는 별도 평가없음. 정원/잔여석·선착순조건은 미명시. 교육3개과정 각2h.",
+    "reference": "K-Startup 기간/대상/교육/문의 및 국가보훈부 제10회 창업워크숍 PDF포스터1쪽 전문 추출·전체 시각 대조. VNET idx5746 공개페이지는 일정항목값 없는 로그인/페이지셸 확인. 실제 신청 안함."
+  },
+  "businessPlan": {
+    "format": "사업계획서/별도파일 제출요구없음. VNET로그인후 신청문항 미확인, 전화/담당메일 경로 안내 확인.",
+    "reference": "K-Startup 기간/대상/교육/문의 및 국가보훈부 제10회 창업워크숍 PDF포스터1쪽 전문 추출·전체 시각 대조. VNET idx5746 공개페이지는 일정항목값 없는 로그인/페이지셸 확인. 실제 신청 안함.",
+    "sections": [
+      {
+        "name": "참가자 자격·연락정보(실제 요청항목은 기관확인)"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "참가신청(상세 별도 제출서류 없음)",
+      "condition": "필수",
+      "reference": "K-Startup 기간/대상/교육/문의 및 국가보훈부 제10회 창업워크숍 PDF포스터1쪽 전문 추출·전체 시각 대조. VNET idx5746 공개페이지는 일정항목값 없는 로그인/페이지셸 확인. 실제 신청 안함."
+    }
+  ]
+}

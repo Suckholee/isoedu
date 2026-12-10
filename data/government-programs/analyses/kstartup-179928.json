@@ -1,0 +1,53 @@
+{
+  "programId": "kstartup-179928",
+  "title": "상지대학교 창업보육센터 12월 스타트업 역량강화 창업교육 참가자 모집",
+  "analyzedAt": "2026-12-06T00:09:39.317409+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179928",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문",
+  "unresolved": [
+    "교육장소HWP/내외부포스터5층502대공개폼3층코워킹라운지,종료17대18시·참가누구나대입주/관내범위 충돌 유지",
+    "기관최신정정·실시간정원·참가비·동의이메일고지대실제이메일문항없음 확인 필요(내장포스터는1024x1536확보/전체시각완료)"
+  ],
+  "eligibility": {
+    "summary": "HWP/외부·내장포스터는 (예비)입주기업 및 관내(예비)창업기업,공개신청폼 소개는 창업관심누구나,유형선택 입주/관내/예비3개. 지역관내정의/나이·업력상한 미공표·최종참가범위 충돌미해결.",
+    "reference": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문"
+  },
+  "support": {
+    "summary": "김경민 노무사 인사노무기초·기초노동질서/근로계약/임금/근로시간·휴식. 12/7 14시시작,본문HWP17시종료대외부PNG/내장PNG18시. 장소HWP/포스터벤처창업관5층교육장(502)대폼3층코워킹라운지. 15명내외상세기준·비용/현금지원/자부담미공표.",
+    "reference": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문"
+  },
+  "application": {
+    "summary": "11/25~12/6 23:59까지 공개Google Forms https://forms.gle/Xcr5Y7TqFFnukytr8·HTTP200및8문항전체확인. 소속/직위/유형/이름/연락처/강좌/동의필수,질의선택. 실제개인정보입력/로그인/제출없음·개인메일문항없으나동의고지이메일포함·서류별도제출지정없음."
+  },
+  "period": {
+    "start": "2026-11-25",
+    "end": "2026-12-06",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문"
+  },
+  "evaluation": {
+    "summary": "15명내외·선발배점/선착순여부미공표·현재폼은열람가능하나제출가능/최종정원확정안함.",
+    "reference": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문"
+  },
+  "exclusions": {
+    "items": [
+      "별도 업종/규모제외 미공표. 개인정보동의거부시교육참여불가. 실제모집상태·정원잔여 미확인."
+    ],
+    "reference": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문"
+  },
+  "businessPlan": {
+    "format": "공개안내·Google폼에별도사업계획서 제출지정없음",
+    "reference": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인신청폼",
+      "condition": "소속/직위/유형/참석자/연락처/교육선택 필수·사전질의선택·개인정보동의필수(교육종료까지보관)",
+      "reference": "12/6마감후속: 상지HWP Section0 전체·외부포스터+HWP내장1024x1536포스터 전체시각·공개Google폼8문항/동의고지 전문"
+    }
+  ]
+}

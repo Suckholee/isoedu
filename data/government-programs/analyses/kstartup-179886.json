@@ -1,0 +1,53 @@
+{
+  "programId": "kstartup-179886",
+  "title": "서울디자인런 2026 - 돈 없이도 줄 세우는 브랜드의 비밀",
+  "analyzedAt": "2026-11-27T00:16:47.017723+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179886",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내",
+  "unresolved": [
+    "시작일 KStartup/본문11/25 10시 대 이벤터스11/24 10시 충돌. 실제신청처공개기간달력기록·원문이력보존.",
+    "동적신청필수문항·개인정보고지·실제티켓잔여·구체환불기한미확인. 신청/결제하지않음."
+  ],
+  "eligibility": {
+    "summary": "디자인창업 관심 예비·초기창업가/시민 누구나. 업력/소재지수치제한미명시.",
+    "reference": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내"
+  },
+  "support": {
+    "summary": "12/3 15~17시 서울디자인창업센터3층. 권윤정/나세훈 역발상비주얼마케팅. 1인5000원(할인·정상10000원),유료참가자커피. 직접지원금없음. 포스터13회차12/10은 별도행사.",
+    "reference": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내"
+  },
+  "application": {
+    "summary": "이벤터스140701 행사명·5000원티켓·12/2 18시확인. 실제개인정보/신청·결제·환불마감 동적최종단계미검증."
+  },
+  "period": {
+    "start": "2026-11-24",
+    "end": "2026-12-02",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내"
+  },
+  "evaluation": {
+    "summary": "선정평가없음·정원/잔여석미확인.",
+    "reference": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내"
+  },
+  "exclusions": {
+    "items": [
+      "별도제외 미공표. 유료참가자커피혜택·로그인후신청조건추가확인."
+    ],
+    "reference": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "이벤터스 신청",
+      "condition": "공개본문 제출서류없음. 실제필수입력/결제필드는미확인.",
+      "reference": "디자인런12회차PNG전체시각·대체TXT전문·KStartup본문·이벤터스공개일정/가격/환불안내"
+    }
+  ]
+}

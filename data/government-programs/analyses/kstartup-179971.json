@@ -1,0 +1,58 @@
+{
+  "programId": "kstartup-179971",
+  "title": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
+  "analyzedAt": "2026-12-09T00:13:07.996218+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)",
+  "unresolved": [
+    "숭실대재학/휴학슈패스내부신청문항·추가조건미확인. AI관련전공학사이상의대상적용범위확인필요.",
+    "Google동의표이미지는보유기간을관계법령및수집목적불필요시파기라고만기재·명확한기간미기재. 최신추가조건/정원상태미검증."
+  ],
+  "eligibility": {
+    "summary": "캠퍼스타운입주기업·예비/창업기업·AI기반기업종사자·AI관련전공학사이상 대상(공고). Google폼은기업/입주/AI종사/기타구분,숭실재학·휴학자는슈패스신청안내. 업력/규모/지역수치제한별도미기재·학력요건정확적용범위미확인. 총40명·5회전원참석필수.",
+    "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)"
+  },
+  "support": {
+    "summary": "무료5회총15시간12/22·23·28·29·30각13:30~16:30숭실정보과학관101호. AI/LLM·데이터품질/편향·수집/출처·개인정보저작권·RAG·전처리·프롬프트·임베딩벡터검색실습. GoogleColab·코딩무경험참여가능. 현금지원/자부담해당없음.",
+    "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)"
+  },
+  "application": {
+    "summary": "기업등일반경로Google폼 https://forms.gle/4icoCErRJ7eUUDkJ8 의8필수문항(성명/전화/메일/구분/동기/경로/5일참석/개인정보동의). 숭실재학/휴학자는슈패스경로로폼안내;포스터의슈패스단일표현범위는일부해소. 학생내부신청페이지미열람. 개인정보동의표이미지까지읽음·신청입력제출없음."
+  },
+  "period": {
+    "start": "2026-12-08",
+    "end": "2026-12-21",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)"
+  },
+  "evaluation": {
+    "summary": "선착순최대40명. 잔여정원·별도평가배점미공표.",
+    "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)"
+  },
+  "exclusions": {
+    "items": [
+      "별도제외조건미공표·전일정불참가능자는필수참석조건확인필요. 적합성회사정보없이미판정."
+    ],
+    "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)"
+  },
+  "businessPlan": {
+    "format": "사업계획서지정없음·온라인동기선택(기타자유입력가능)",
+    "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "Google온라인참가신청8문항",
+      "condition": "모두필수·성명/전화/이메일/구분/참여동기/유입경로/5일참석확인/개인정보동의·파일첨부질문없음",
+      "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)"
+    },
+    {
+      "name": "슈패스학생신청",
+      "condition": "숭실재학/휴학해당·실제내부문항/추가서류미확인",
+      "reference": "KStartup신청/대상/5회교육/문의, 포스터JPG전체시각/TXT대조, 공개Google폼8문항정의전체·개인정보동의이미지전체시각(별도이미지SHA저장)"
+    }
+  ]
+}

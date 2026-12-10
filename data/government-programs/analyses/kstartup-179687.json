@@ -1,0 +1,72 @@
+{
+  "programId": "kstartup-179687",
+  "title": "2027년 청년 쿡 비즈니스·푸드테크 센터 스타트업 모집 공고",
+  "analyzedAt": "2026-11-16T00:02:23.067164+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179687",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 상세, 비즈니스·푸드테크 공고 HWPX 각 본문·표·내장 별첨, 서울시 청년몽땅정보통",
+  "unresolved": [
+    "센터별 구글 폼의 최종 입력 및 업로드 제한 미확인. K-Startup 공통 제출 목록과 푸드테크 개별 별첨이 달라 유형별 서식을 우선 확인."
+  ],
+  "eligibility": {
+    "summary": "대표자 19~39세 식품제조/푸드테크 스타트업, 병역 기간에 따라 최대 3세 가산. 비즈니스 광진 20개(8입주), 푸드테크 영등포 17개(7입주).",
+    "reference": "K-Startup 상세, 비즈니스·푸드테크 공고 HWPX 각 본문·표·내장 별첨, 서울시 청년몽땅정보통"
+  },
+  "support": {
+    "summary": "초기 사업비 총 150만원 중 지원 100만원, 자부담 50만원. 무료 공간 12개월 및 연장평가, 멘토링·판로·투자 연계.",
+    "reference": "K-Startup 상세, 비즈니스·푸드테크 공고 HWPX 각 본문·표·내장 별첨, 서울시 청년몽땅정보통"
+  },
+  "application": {
+    "summary": "11/20 23:59까지 센터별 신청 링크로 제출."
+  },
+  "period": {
+    "start": "2026-11-02",
+    "end": "2026-11-20",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 접수 및 서울시 사업 안내 일자"
+  },
+  "evaluation": {
+    "summary": "서면·발표 70점 이상 고득점순. 비즈니스 발표 7분/질의 3분. 푸드테크 평가표 기본30·아이템40·사업성30(가점 별도).",
+    "reference": "K-Startup 상세, 비즈니스·푸드테크 공고 HWPX 각 본문·표·내장 별첨, 서울시 청년몽땅정보통"
+  },
+  "exclusions": {
+    "items": [
+      "중복 지원·기존 수혜 및 분야별 제한은 각 HWPX 지원 자격 참조. 양식 누락 시 심사 제외."
+    ],
+    "reference": "K-Startup 상세, 비즈니스·푸드테크 공고 HWPX 각 본문·표·내장 별첨, 서울시 청년몽땅정보통"
+  },
+  "businessPlan": {
+    "format": "센터별 양식 및 PPT→PDF",
+    "reference": "K-Startup 상세, 비즈니스·푸드테크 공고 HWPX 각 본문·표·내장 별첨, 서울시 청년몽땅정보통",
+    "sections": [
+      {
+        "name": "작성 항목",
+        "items": [
+          "팀·창업동기",
+          "아이템·기술·이미지",
+          "시장·차별성·사업화",
+          "공간활용·판매·성장"
+        ]
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "지원서, 발표자료, 유의사항 확인서",
+      "condition": "비즈니스. PPT를 PDF로 변환, 제품 이미지 포함.",
+      "reference": "비즈니스 HWPX 제출서류 표"
+    },
+    {
+      "name": "지원신청서·공간활용계획서·개인/기업정보 동의서·발표자료",
+      "condition": "푸드테크. 입주/비입주 구분에 따라 공간 계획 항목 상이.",
+      "reference": "푸드테크 HWPX 별첨1~3"
+    },
+    {
+      "name": "등록증·등기 및 가점 증빙",
+      "condition": "공고 조건에 따라 해당 시",
+      "reference": "HWPX 제출서류"
+    }
+  ]
+}

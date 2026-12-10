@@ -1,0 +1,48 @@
+{
+  "programId": "kstartup-179611",
+  "title": "[청년 취창업 특강] 나만의 일을 만들어가는 방법",
+  "analyzedAt": "2026-11-14T00:08:16.810467+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179611",
+  "status": "상세 확인·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 공식 상세 및 관악청년청 참가 페이지·공개 화면",
+  "unresolved": [
+    "K-Startup 10/23 00:00과 관악청년청 10/22 15:00 모집 시작 충돌, 양쪽 마감 11/16 23:59 동일.",
+    "회원 신청 이후 실제 입력과 개인정보 동의 항목 미확인. 공고 공개 첨부 없음.",
+    "주최처 신청 인원 표시만 있고 모집 정원 000 표기여서 정원 미확인."
+  ],
+  "eligibility": {
+    "summary": "만 19~39세 청년(원문 병기 1987년 이후 출생). 기업지원금 대상 사업과 구별되는 청년 무료 교육.",
+    "reference": "양쪽 모집대상"
+  },
+  "support": {
+    "summary": "무료 특강, 11/25 19:00~20:30 관악청년청 3층 다목적강당. 주차 지원 없음.",
+    "reference": "K-Startup 교육안내·주최처"
+  },
+  "application": {
+    "summary": "관악청년청 온라인 신청 후 11/18 선정 문자에 참여 확정 회신."
+  },
+  "period": {
+    "start": "2026-10-23",
+    "end": "2026-11-16",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 신청방법 및 대상·관악청년청 신청 및 선정 안내 공통 마감"
+  },
+  "evaluation": {
+    "summary": "11/18 선정자 문자, 평가·선발 기준 미공개.",
+    "reference": "관악청년청 선정 안내"
+  },
+  "exclusions": {
+    "items": [
+      "선정 문자에 기한 내 회신하지 않으면 취소 가능."
+    ],
+    "reference": "관악청년청 선정 안내"
+  },
+  "businessPlan": {
+    "format": "별도 계획서 공개 안내 없음",
+    "reference": "K-Startup 제출서류",
+    "sections": []
+  },
+  "requiredDocuments": []
+}

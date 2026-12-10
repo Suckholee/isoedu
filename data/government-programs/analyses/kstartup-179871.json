@@ -1,0 +1,67 @@
+{
+  "programId": "kstartup-179871",
+  "title": "[창업행사] IR 피칭·피치덱 완성, 1:1 피치덱 밀착 멘토링까지 한 번에!!!",
+  "analyzedAt": "2026-11-26T00:06:51.948986+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179871",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의",
+  "unresolved": [
+    "멘토링피치덱파일형식/분량/이메일접수기준시각미공표.신청마감일이후추가허용단정안함.",
+    "만19~39와폼1987~2007생표기의경계일판별미확인."
+  ],
+  "eligibility": {
+    "summary": "예비/초기청년19~39세창업가.멘토링은기존피치덱보유4명선착순.지역마포우선→서북권→성실동기→타지역조건.",
+    "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+  },
+  "support": {
+    "summary": "무료12/4 13~18:30나루3층.창업토크·IR피칭·피치덱제작·네트워킹.멘토링4명각30분16:30~18:30.현금한도/비율/자부담미공표.",
+    "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+  },
+  "application": {
+    "summary": "공개온라인신청18문항.멘토링선택후mpnaroo1@naver.com에기존피치덱을보내야신청간주.선정12/3 18시전문자.카카오친구가입ID/분기조사협조필수(실제가입/제출안함)."
+  },
+  "period": {
+    "start": "2026-11-23",
+    "end": "2026-12-03",
+    "deadlineTime": "14:00",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+  },
+  "evaluation": {
+    "summary": "초과마포청년우선·서북권/동기등상세기준,멘토링기존피치덱4명선착순.투자유치확약아님.",
+    "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+  },
+  "exclusions": {
+    "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+  },
+  "businessPlan": {
+    "format": "일반별도계획서없음,멘토링기존피치덱은조건부필수.신청문항아이템/동기.",
+    "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의",
+    "sections": [
+      {
+        "name": "창업아이템"
+      },
+      {
+        "name": "신청동기"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "공개신청/동의",
+      "condition": "유형·실명·성별·생년·지역·전화·이메일·아이템·동기·유입·멘토링여부·촬영동의·선정안내·청년통장여부.개인정보5년·통장가입시이름/생년복지재단전달안내.",
+      "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+    },
+    {
+      "name": "기존피치덱",
+      "condition": "멘토링신청자만이메일제출필수,분량·형식미기재.",
+      "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+    },
+    {
+      "name": "본인/지역증빙",
+      "condition": "당일신분/사원/학생증/등본등중1.불참예외진료/사고등객관증빙조건부.",
+      "reference": "KStartup본문·스캔포스터PDF1쪽전면·나루공식소개/공개신청18문항·동의"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "programId": "kstartup-179860",
+  "title": "2026년 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고",
+  "analyzedAt": "2026-12-05T00:13:32.007829+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179860",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v12nOTLmY56PsFuSnHD0HnUeWJtM_FjGba_sbTqBz5DboQcg",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "공고PDF pp1~5 전쪽 시각·HWP Section0 신청/동의/IR항목 전체·공식기관 PDF/HWP 바이트 대조 및 PPTX12슬라이드 텍스트·공식 상세",
+  "unresolved": [
+    "PDF 발행11/19대 최초공고/업력 기준11/23, 업력3년 경계·우대 이전요건·실제 투자조건 기관확인 필요",
+    "공식 PPTX 내용12슬라이드 확인, HWP/PPTX 전체 시각배치·온라인 신청 입력문항 미검증"
+  ],
+  "eligibility": {
+    "summary": "전국 투자유치 희망 5년 이내 법인·개인사업자, 공고 기준 회사설립·사업자등록 완료 및 창업기업확인서 발급 가능. PDF p1 2021/11/23 이후 창업 기준. 업력3~5년은 국내외 투자유치 이력 없어야 함. AI/소부장/로봇/모빌리티/에너지/친환경/헬스케어 기술 전분야, 조선해양·우주항공·친환경에너지·미래모빌리티 우대. HWP 울산소재/투자확약 전 이전은 우대 확인항목으로 전국 지원제한으로 단정하지 않음.",
+    "reference": "PDFpp1~2 모집대상/분야·신청HWP 우대확인"
+  },
+  "support": {
+    "summary": "센터펀드 직접투자2~3억원은 별도 예비·본 투자심사 후 결정, 보조금 아님. 일반 TIPS R&D최대8억원+연계 사업화/해외마케팅3억원 추천 가능, 보장 아님. 약60억원 조달목표 및 기존19개사 동반5.8억/후속31.6억/보증대출5.1억/사업화3.8억은 과거 평균·전체목표로 본기업 지급한도 아님. 자기부담률·지분/가치평가 조건 미공표. 모집00개사, 연간 직접투자10/TIPS10 목표는 차수 확정정원 아님.",
+    "reference": "PDFpp2~3 신청혜택/모집규모"
+  },
+  "application": {
+    "summary": "울산스타트업허브 프로그램 신청 온라인,11/23~12/11 16:00, 공식 상세11/23 09시 시작 확인. 신청서날인·동의날인·사업자등록증·창업기업확인서·IR자료 모두 PDF 전환 제출. 서류12/16~18→12/23개별안내→IR12/28~29→12/31선정안내→내부IR/투심/TIPS추천. 실제 온라인 입력·업로드 화면 미확인, 제출 없음."
+  },
+  "period": {
+    "start": "2026-11-23",
+    "end": "2026-12-11",
+    "deadlineTime": "16:00",
+    "timezone": "Asia/Seoul",
+    "reference": "공고PDF pp1~5 전쪽 시각·HWP Section0 신청/동의/IR항목 전체·공식기관 PDF/HWP 바이트 대조 및 PPTX12슬라이드 텍스트·공식 상세"
+  },
+  "evaluation": {
+    "summary": "PDF p4 IR 고객문제인식/해결방안/핵심경쟁력/팀 구성, 배점 미공표. 최종선정도 투자심사 과정에서 중도 탈락 가능. 점수 비공개·일정변동 가능.",
+    "reference": "PDFp4 평가및선정·p5 투자심사"
+  },
+  "exclusions": {
+    "items": [
+      "금융기관 채무불이행 규제·국세/지방세 체납 규제·휴폐업·허위자료·자격증빙 불가·IR상 사업내용/시장/5개년계획 등 부실. 공동·각자대표 모두 제외대상 미해당 필요. 영업비밀 자료 제출 금지 및 NDA 불가 안내."
+    ],
+    "reference": "PDFpp4~5 참가제외/유의사항"
+  },
+  "businessPlan": {
+    "format": "첨부 지정양식·제출방법은 신청절차 참고",
+    "reference": "HWP IR작성항목·공식PPTX 슬라이드1~12",
+    "sections": [
+      {
+        "name": "사업개요",
+        "items": []
+      },
+      {
+        "name": "시장/고객 문제",
+        "items": []
+      },
+      {
+        "name": "해결방안",
+        "items": []
+      },
+      {
+        "name": "MVP·레퍼런스",
+        "items": []
+      },
+      {
+        "name": "차별성·경쟁우위",
+        "items": []
+      },
+      {
+        "name": "SOM/SAM/TAM 목표시장",
+        "items": []
+      },
+      {
+        "name": "시장진입·확장",
+        "items": []
+      },
+      {
+        "name": "2026 포함 5개년 추정실적·수익성",
+        "items": []
+      },
+      {
+        "name": "팀",
+        "items": []
+      },
+      {
+        "name": "비전",
+        "items": []
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "참가신청서",
+      "condition": "첨부HWP 지정양식, 날인 후 PDF",
+      "reference": "공고PDF pp1~5 전쪽 시각·HWP Section0 신청/동의/IR항목 전체·공식기관 PDF/HWP 바이트 대조 및 PPTX12슬라이드 텍스트·공식 상세"
+    },
+    {
+      "name": "개인정보 수집·이용동의서",
+      "condition": "첨부HWP 날인·성명/성별/생년월일/연락처/이메일, 신청일부터3년 보유",
+      "reference": "공고PDF pp1~5 전쪽 시각·HWP Section0 신청/동의/IR항목 전체·공식기관 PDF/HWP 바이트 대조 및 PPTX12슬라이드 텍스트·공식 상세"
+    },
+    {
+      "name": "사업자등록증",
+      "condition": "필수 PDF",
+      "reference": "공고PDF pp1~5 전쪽 시각·HWP Section0 신청/동의/IR항목 전체·공식기관 PDF/HWP 바이트 대조 및 PPTX12슬라이드 텍스트·공식 상세"
+    },
+    {
+      "name": "창업기업확인서",
+      "condition": "필수 PDF",
+      "reference": "공고PDF pp1~5 전쪽 시각·HWP Section0 신청/동의/IR항목 전체·공식기관 PDF/HWP 바이트 대조 및 PPTX12슬라이드 텍스트·공식 상세"
+    },
+    {
+      "name": "IR자료",
+      "condition": "기존 자유자료 또는 공식 PPTX가이드 활용, PDF 변환·투자검토 가능한 내용",
+      "reference": "공고PDF pp1~5 전쪽 시각·HWP Section0 신청/동의/IR항목 전체·공식기관 PDF/HWP 바이트 대조 및 PPTX12슬라이드 텍스트·공식 상세"
+    }
+  ]
+}

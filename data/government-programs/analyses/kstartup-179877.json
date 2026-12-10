@@ -1,0 +1,83 @@
+{
+  "programId": "kstartup-179877",
+  "title": "2026년 한국외대 창업보육센터 입주기업 모집 공고",
+  "analyzedAt": "2026-11-28T00:05:34.865798+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179877",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문",
+  "unresolved": [
+    "공고3년미만 대 신청서기존업체2년미만 표기충돌. 양식시장규모2014·일정2018/2019 잔존·최신양식기관확인필요.",
+    "본문최대5년 대 HWP1 매년계약/최대5년연장과부담금표6/7년차 병존. 정확총입주상한·월부담금적용기간기관확인필요.",
+    "원문세제감면현행법·최신정정/HWP전체조판/발급유효기간미확인. HWPX는사진설명만이며실제전경은별도JPG확인."
+  ],
+  "eligibility": {
+    "summary": "3년미만 기술형창업기업 또는예비. 전기전자/정보통신/컴퓨터·해외수출소비재우대. 용인글로벌캠퍼스207호15평1실.",
+    "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+  },
+  "support": {
+    "summary": "15평보증330만원·월부담44만2200원은2층1/2년차할인기준. 연차/실적따라변동·전기/전화별도. 회의/공용장비/식당/무료주차·전시/홈페이지/인증/시제품/IP/자문지원예시,금액·비율미공표. 조세감면은공고자료주장으로만보존·현행법검증/회사별적용미판정.",
+    "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+  },
+  "application": {
+    "summary": "sjm@hufs.ac.kr 이메일. 공고11/24~29 날짜만/KStartup23:59명시. 서류→발표→승인/계약·개별통보. 입주시기조정가능."
+  },
+  "period": {
+    "start": "2026-11-24",
+    "end": "2026-11-29",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+  },
+  "evaluation": {
+    "summary": "서류적격/경영계획→내외부발표·질의. 수행능력/기술/시장/사업성·심사평균70이상고득점순. 세부배점/발표시간미명시.",
+    "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+  },
+  "exclusions": {
+    "items": [
+      "금융기관불량거래규제·BI입주제외업종·정부지원사업부적격·센터운영위부적당판정. 허위/누락시선정취소."
+    ],
+    "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+  },
+  "businessPlan": {
+    "format": "HWP지정양식/10쪽이내. 대표이력별도·금액표단위천원. 과거예시연도는확정회사정보로전용금지.",
+    "reference": "HWP2첨부2~3",
+    "sections": [
+      {
+        "name": "창업계획요약:개념/사업성/아이템"
+      },
+      {
+        "name": "창업개요·목적/특성"
+      },
+      {
+        "name": "아이템특성/개발진척·시장규모"
+      },
+      {
+        "name": "상품화·판매·소요/조달자금/산출근거"
+      },
+      {
+        "name": "분기사업화추진일정"
+      },
+      {
+        "name": "대표이력/학경력/사업화/과제실적"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "입주신청서·사업계획서·대표자이력",
+      "condition": "각1부·대표서명날인. 사업계획10쪽이내.",
+      "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+    },
+    {
+      "name": "주민등록등본/참여인력동의",
+      "condition": "대표등본1부,대표및참여자개인정보수집/제3자동의각1부. 원문주민번호필드존재,플랫폼에임의추가수집안함.",
+      "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+    },
+    {
+      "name": "사업자등록/법인등기·재무제표",
+      "condition": "해당시각1부. 추가평가보조서류해당시. 발급유효기간미명시.",
+      "reference": "입주공고HWP1·신청/계획/이력HWP2·동의HWP3 전문, HWPX제목/미리보기·별도호실JPG시각, KStartup본문"
+    }
+  ]
+}

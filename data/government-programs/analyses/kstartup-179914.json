@@ -1,0 +1,78 @@
+{
+  "programId": "kstartup-179914",
+  "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집",
+  "analyzedAt": "2026-12-07T01:31:26.546023+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1_ccLQx_SlL9Aaf8iFd2wo5WHXTZaDGzM7ZHCsG27QdR1LA",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인",
+  "unresolved": [
+    "필수양식1실물미확보·온라인입력대첨부양식범위/로그인후문항·동의/업로드한도미확인",
+    "지원9분야대8분야문구·정원잔여/최신행사등록세부 미확인"
+  ],
+  "eligibility": {
+    "summary": "예비또는상담일기준7년이내창업기업(신산업10년이내).계약·지식재산·개인정보·규제·노무·투자·법무·재도전·해외9분야대p4문구8분야차이.분쟁/소송자체지원제외·상담주제대상범위확인필요.",
+    "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+  },
+  "support": {
+    "summary": "12/9 13~17시코엑스2층ThePlatz·총40팀·1:1대면45분이내,현장접수16시마감.늦으면상담단축/시간연장없음.후속별도원스톱상담2026기업300만원/건100만원내 가능은현금지급아님.정원/실시간잔여/행사입장요건미확정.",
+    "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+  },
+  "application": {
+    "summary": "11/27~12/7 18시 KStartup온라인접수+ComeUp2026행사사전등록/사이드신청 모두필수.실명인증공통·창업기업공동/금융인증/SCI/국세청택1,실명등록최대3일.총40팀제출완료선착순.포털공개200은로그인안내단계·실제문항/최종서류미확인.양식1질의상담신청서첨부필수(PDFp4)이나동반양식실물없음.변호사참고자료/사업계획IR PDF선택.신청·회원가입·제출없음."
+  },
+  "period": {
+    "start": "2026-11-27",
+    "end": "2026-12-07",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+  },
+  "evaluation": {
+    "summary": "자격·법률지원분야충족 후제출완료선착순40팀,별도점수평가없음. PDF요건검토는8분야라9분야표와차이.",
+    "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+  },
+  "exclusions": {
+    "items": [
+      "지원대상/법률분야미충족·분쟁/소송지원제외,확정후취소/불참시후속현장상담불이익가능.비대면/전화상담없음.신청자료는매칭변호사사전준비용·보안각서/비밀유지예정이나실제동의문항미확인."
+    ],
+    "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+  },
+  "businessPlan": {
+    "format": "첨부 지정양식·제출방법은 신청절차 참고",
+    "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인",
+    "sections": [
+      {
+        "name": "법률상담질의·희망시간·기업/분야",
+        "items": []
+      },
+      {
+        "name": "사업계획/IR은참고선택",
+        "items": []
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "상담신청/질의양식1",
+      "condition": "필수·본문온라인기본대PDF양식1첨부필수 충돌",
+      "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+    },
+    {
+      "name": "상담참고자료",
+      "condition": "선택",
+      "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+    },
+    {
+      "name": "사업계획/IR",
+      "condition": "선택자유PDF",
+      "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+    },
+    {
+      "name": "ComeUp사전등록",
+      "condition": "입장필수·신청분리",
+      "reference": "ComeUp법률상담PDF pp1~5 전문/표/등록안내/제출목록/유의사항 전쪽시각·공개포털/행사홈 재확인"
+    }
+  ]
+}

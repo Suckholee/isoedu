@@ -1,0 +1,55 @@
+{
+  "programId": "kstartup-179874",
+  "title": "「제3회 K-ROBOTICS STARTUP CUP」 GRAND FINAL 참가 신청(~12/3 목)",
+  "analyzedAt": "2026-11-27T00:16:47.017723+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179874",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1NJwjnKD4SDA7rVRXmi0x1E77hQzHoeVUp1J6AUS-xlgLxg",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항",
+  "unresolved": [
+    "KStartup 제목12/3까지와 상세신청마감12/2 18시 불일치. 상세마감 우선보존·기관최신확인필요.",
+    "행사본문14~18시대 계획/폼19:30은 석식포함범위차이로 구분. 개인정보보유기간에 (안) 잔존·최종정책미확인.",
+    "PDF/HWPX본문·표항목대조,PDF4포스터시각. HWPX전체조판동등성/실제접수미검증."
+  ],
+  "eligibility": {
+    "summary": "로봇/피지컬AI 관심 누구나 행사참관. Fresh/Deep 10팀은 이미 본선진출 명단·신규 경진대회 모집 아님.",
+    "reference": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항"
+  },
+  "support": {
+    "summary": "12/3 14~18시 본행사·18~19:30석식네트워킹,13:40등록. IR10팀/키노트/네트워킹 참관. 지원금·상금 신규신청 대상 아님. 참가비 미공표.",
+    "reference": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항"
+  },
+  "application": {
+    "summary": "본문 /edit 링크는 공개viewform으로 정상리디렉션. 소속·성명·직위·연락·메일·석식참석·개인정보동의7필수. 파일업로드없음."
+  },
+  "period": {
+    "start": "2026-11-24",
+    "end": "2026-12-02",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항"
+  },
+  "evaluation": {
+    "summary": "일반참관 선정평가 해당없음. IR7분/질의7분은 기존본선10팀 프로그램이고 신청자평가아님.",
+    "reference": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항"
+  },
+  "exclusions": {
+    "items": [
+      "참관 지역/업력/규모 제한 미명시. 개인정보미동의시 신청제한. 경진팀 업력기준을 일반참관자에 적용안함."
+    ],
+    "reference": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "GoogleForm 참가신청",
+      "condition": "7필수문항 입력. 별도파일/사업계획서 요구 없음. 개인정보 행사종료후3개월이내파기(안) 표기.",
+      "reference": "KROBOTICS PDF4쪽 전문·HWPX중복본문대조·PDF4포스터/별도PNG·대체TXT·공개폼7필수문항"
+    }
+  ]
+}

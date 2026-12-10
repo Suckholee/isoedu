@@ -1,0 +1,51 @@
+{
+  "programId": "kstartup-179699",
+  "title": "2026년 탄소배출권 실무교육 안내",
+  "analyzedAt": "2026-11-23T03:39:44.061120+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179699",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸",
+  "unresolved": [
+    "신청시작 포스터10/22 대 KStartup11/2 18시. 마감일11/24 공통,20시는 KStartup만 명시.",
+    "교육요일 본문수요일 대 HWP·포스터목요일, 장소 본문교육실 대 HWP·포스터대강당. 대체TXT 서울생활종합라자 오타도 이미지와 불일치. 정정확인 전 충돌 보존.",
+    "Naver Form JS셸만 확보되어 신청문항·첨부/동의 규격 미확인."
+  ],
+  "eligibility": {
+    "summary": "서울 주소 기후테크 기업 및 예비창업자30명. 업종 녹색성·기후테크 여부 심사. 업력·매출·규모 상한 미기재.",
+    "reference": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸"
+  },
+  "support": {
+    "summary": "11/26 10~12:30 배출권거래제·국제/국내탄소시장·확보/수익화·감축량 산정 실습, 서울새활용플라자5층 대강당(HWP·포스터). 참가비·지원금한도/비율/자부담 미공표.",
+    "reference": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸"
+  },
+  "application": {
+    "summary": "이메일 greeninfo@nigt.re.kr 또는 Naver Form. 공개 Naver는 JS셸로 등록문항 확인 불가. 선착순30명, 주최자 일정변경 가능."
+  },
+  "period": {
+    "start": "2026-11-02",
+    "end": "2026-11-24",
+    "deadlineTime": "20:00",
+    "timezone": "Asia/Seoul",
+    "reference": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸"
+  },
+  "evaluation": {
+    "summary": "서울소재, 기업보유기술 녹색성·기후테크 여부 검토 후 선착순30명. 점수표 미기재.",
+    "reference": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸"
+  },
+  "exclusions": {
+    "reference": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸"
+  },
+  "businessPlan": {
+    "format": "HWP·포스터에 사업계획서 별첨 지정 없음. Naver 실제문항은 미확인.",
+    "reference": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "이메일/네이버 등록",
+      "condition": "필수 등록. 신청 질문·증빙·동의·업로드 규격은 공개폼 셸로 미확인. 임의서류 생성 안함.",
+      "reference": "추진계획 HWP 목적/개요/프로그램 전부; JPG 포스터 전면 시각·대체TXT 대조; K-Startup 신청/선정/문의; Naver Form 공개 셸"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "programId": "kstartup-179754",
+  "title": "제79회 단디벤처포럼 [2026 단디벤처 투자로드쇼] 1:1 투자상담회·IR 피칭기업 모집",
+  "analyzedAt": "2026-11-15T02:27:52.835292+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179754",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "공식 상세, 스캔 포스터 PDF 1쪽 시각 전체 확인, 공개 단축 신청 링크 재시도",
+  "unresolved": [
+    "공개 신청 URL HTTP 401로 실제 질문·IR 파일·분량 및 동의 사항 미확인.",
+    "상세 이메일 접수 병기와 포스터상 온라인 안내의 제출 채널 여부 기관 확인.",
+    "이전 확인 원문 또는 첨부 내용이 달라져 다시 검토 필요."
+  ],
+  "eligibility": {
+    "summary": "프리시드~시드 투자유치 희망 스타트업",
+    "reference": "공고 상세"
+  },
+  "support": {
+    "summary": "12/1 부산 농심호텔 1:1 투자상담 12개사 및 IR 피칭 4개사·피드백. 피칭 1등 부산중기청장상. 현금·비율 미명시.",
+    "reference": "포스터 모집부문"
+  },
+  "application": {
+    "summary": "Google 폼 접수, K-Startup은 이메일도 병기."
+  },
+  "period": {
+    "start": "2026-11-09",
+    "end": "2026-11-19",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 신청기간·스캔 PDF 포스터 접수기간"
+  },
+  "evaluation": {
+    "summary": "서류심사, 11/20 개별 통보. 배점 미공개.",
+    "reference": "상세 및 포스터"
+  }
+}

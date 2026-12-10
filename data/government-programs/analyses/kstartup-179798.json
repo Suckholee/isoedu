@@ -1,0 +1,25 @@
+{
+  "programId": "kstartup-179798",
+  "title": "성남시 여성플러스센터 창업지원실 입주기업 모집공고",
+  "analyzedAt": "2026-11-17T00:05:19.935752+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179798",
+  "status": "기존 첨부 분석 보존·최신 본문 대조 필요",
+  "reviewStatus": "partial",
+  "reviewScope": "붙임 1~2 HWPX 공고·심사표·신청서·사업계획서·동의서",
+  "unresolved": [
+    "이전 본문 대조 기준파일이 임시폴더에서 소실되어 오늘 본문 동일성 미확인. 첨부 SHA-256 대조는 별도 보존. 오늘부터 저장소에 본문 기준본 보관."
+  ],
+  "eligibility": {},
+  "support": "5개사, 2027년 1년(심사 최대 2년), 보증금 50만원, 월 5/7만원(독립형 단독 10만원), 컨설팅·시설·교육. 직접 지원금 없음.",
+  "application": {
+    "channel": "demi129@korea.kr"
+  },
+  "period": {
+    "start": "2026-11-16",
+    "end": "2026-11-30",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "붙임 1~2 HWPX 공고·심사표·신청서·사업계획서·동의서"
+  },
+  "evaluation": "서류 자격 → 대표 5분 발표+5분 질의 → 평균 70점 이상 고득점. 가점 최대 5점."
+}

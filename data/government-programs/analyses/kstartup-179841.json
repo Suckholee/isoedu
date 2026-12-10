@@ -1,0 +1,90 @@
+{
+  "programId": "kstartup-179841",
+  "title": "2026년 초기창업패키지 로켓십 IR 경진대회 참가기업 모집 (4회차: 자율 분야)",
+  "analyzedAt": "2026-11-29T03:00:21.688892+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179841",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v1PxHo2Vri95KoyewhB2BaFK86QtOstrMhRP3v-HF1tXOLZQ",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터; 포스터 시각 확인·HWP와 PDF 핵심자격/일정/서류 비교.",
+  "unresolved": [
+    "KStartup와 첨부 문의전화 차이 및 동의서 전시참가 잔존문구 미해결",
+    "HWP 삽입 도형·서명란 원본 전체 시각 확인 남음"
+  ],
+  "eligibility": {
+    "summary": "2023~2026 초기창업패키지 선정·졸업기업만. 4회차 자유분야, 회차10팀 선발·상위3팀 통합데모데이. 협약/선정 이력 증빙 필요.",
+    "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+  },
+  "support": {
+    "summary": "IR·30분 투자상담·최대5억원 직접투자 및 TIPS 연계 검토. 확정 지원금 아님. 보조율·자부담 미공표. 12/11 IR10분+질의5분,12/29 통합데모데이.",
+    "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+  },
+  "application": {
+    "summary": "ac4@cntt.co.kr 이메일에 지정 신청서와 증빙·IR PPT 제출. 12/7 서류평가→12/11 IR→12/29 13~18시 여의도 켄싱턴 통합 데모데이."
+  },
+  "period": {
+    "start": "2026-11-20",
+    "end": "2026-12-04",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터; 포스터 시각 확인·HWP와 PDF 핵심자격/일정/서류 비교."
+  },
+  "evaluation": {
+    "summary": "창업자20·비즈니스모델25·아이템시장성25·성장30. 최고·최저점 제외 평균 고득점 선발.",
+    "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+  },
+  "exclusions": {
+    "items": [
+      "유흥·사행 등 제외업종(56211/56212/91249 등), 채무불이행·국세지방세체납 등. 신용회복/재기/워크아웃 등 예외는 공고 개별조건 확인."
+    ],
+    "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+  },
+  "businessPlan": {
+    "format": "신청 HWP+IR PPT. 별도 사업계획서 양식/IR 목차·분량 제한 미공표",
+    "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터",
+    "sections": [
+      {
+        "name": "제품/서비스의 고객혜택 요약",
+        "items": [],
+        "limit": null
+      },
+      {
+        "name": "기업/대표/담당자·창업/이력",
+        "items": [],
+        "limit": null
+      },
+      {
+        "name": "2023~25 국내외 매출·투자/투자자·주요성과",
+        "items": [],
+        "limit": null
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "참가신청서·개인정보 동의서·기업 의무이행확약서",
+      "condition": "공통·첨부1 지정양식 서명",
+      "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+    },
+    {
+      "name": "IR 발표자료",
+      "condition": "PPT 형식",
+      "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+    },
+    {
+      "name": "초기창업패키지 협약/선정확인서",
+      "condition": "2023~26 이력",
+      "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+    },
+    {
+      "name": "사업자등록증",
+      "condition": "공통",
+      "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+    },
+    {
+      "name": "법인등기부등본",
+      "condition": "법인·공고일 이후 발급·말소사항 포함 제출용",
+      "reference": "CNT2026-027 모집 HWP 전체·동일 공고 PDF p1~5 및 신청 HWP Section0 전체·포스터"
+    }
+  ]
+}

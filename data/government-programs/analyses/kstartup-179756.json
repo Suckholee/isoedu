@@ -1,0 +1,54 @@
+{
+  "programId": "kstartup-179756",
+  "title": "VC밋업 : 4인의 심사역과 함께하는 테이블토크",
+  "analyzedAt": "2026-11-29T03:02:15.984359+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179756",
+  "status": "상세 분석·첨부 없음·신청문항 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개",
+  "unresolved": [
+    "로그인후 신청문항·개인정보동의 확인불가",
+    "모집30/신청41의 초과접수 처리와 초기창업 업력기준 미공표",
+    "KStartup와 공식시작일 차이 정정여부 미확인"
+  ],
+  "eligibility": {
+    "summary": "1987년 이후 출생 청년 예비/초기창업자. 초기창업 구체 업력·지역 제한 미공표. 모집30명, 공개페이지신청41명/모집중이 동시표시되어 수용여부 미확인.",
+    "reference": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개"
+  },
+  "support": {
+    "summary": "무료12/10 15~17시 관악청년청3층 다목적강당(남부순환로1759). 4인VC 패널1시간+그룹라운드테이블1시간. 투자/보조금 약정없음.",
+    "reference": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개"
+  },
+  "application": {
+    "summary": "관악청년청 공식프로그램에서 로그인후 신청. 공개GET만열람·가입/제출없음. 공식기간10/30 00시~12/3 23:59."
+  },
+  "period": {
+    "start": "2026-10-30",
+    "end": "2026-12-03",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개"
+  },
+  "evaluation": {
+    "summary": "KStartup선정절차 해당없음. 공식인원초과 후 수용방식/선발기준/통보방법 미확인.",
+    "reference": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개"
+  },
+  "exclusions": {
+    "items": [
+      "별도제외조건 미공표. 인원초과 표시는 대기접수/선발/마감으로 추정하지 않음."
+    ],
+    "reference": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인 신청",
+      "condition": "별도첨부서류 없음·로그인후 필수문항 미확인",
+      "reference": "관악청년청 공식1259 프로그램 상세·KStartup 본문 전체; 공고첨부0개"
+    }
+  ]
+}

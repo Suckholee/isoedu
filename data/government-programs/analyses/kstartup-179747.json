@@ -1,0 +1,40 @@
+{
+  "programId": "kstartup-179747",
+  "title": "2026년 경기스타트업플랫폼 온라인 밋업위크(4차) 투자자 모집",
+  "analyzedAt": "2026-11-15T02:27:52.835292+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179747",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "공식 상세, 투자자 모집 포스터 전체 시각·대체 TXT, Google 공개 폼 개인정보 첫 화면",
+  "unresolved": [
+    "공고 상세 11/18 17:00 vs 포스터/TXT 18:00, 정정 미확인. 기존 달력 17:00 유지하고 확인 문구 표시.",
+    "행사 종료 상세 17:00 vs 포스터·폼 16:30. 상단 관심기업 6개 선택과 시간표 5개 밋업 차이.",
+    "공개 폼 후속 질문과 동의 보유기간 확인 필요.",
+    "현재 K-Startup 11/18 17:00, 포스터 18:00 충돌. 17:00 기준으로 준비하고 주최기관 확인 필요."
+  ],
+  "eligibility": {
+    "summary": "국내 AC·VC·CVC 등 투자기관 10곳. 스타트업 참가기업 모집과 구별.",
+    "reference": "공고 상세 및 포스터 모집 대상"
+  },
+  "support": {
+    "summary": "11/19 판교 창업라운지에서 투자기관과 경기 소재 스타트업의 기업당 30분 IR·상담. 현금 지원 없음으로 안내되지 않음.",
+    "reference": "포스터 세부 시간표"
+  },
+  "application": {
+    "summary": "공고 상세 Google 폼으로 접수. 신청 뒤 별도 안내."
+  },
+  "period": {
+    "start": "2026-11-06",
+    "end": "2026-11-18",
+    "deadlineTime": "17:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 원문 시각(포스터 18:00과 충돌. 공식 확인 필요)"
+  },
+  "requiredDocuments": [
+    {
+      "name": "투자사 수요조사 및 개인정보 동의",
+      "condition": "동의 필수. 첫 화면 소속·직위·성명·연락처·메일 고지.",
+      "reference": "Google 공개 폼 첫 화면"
+    }
+  ]
+}

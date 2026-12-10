@@ -1,0 +1,52 @@
+{
+  "programId": "kstartup-179793",
+  "title": "[경과원 X 나이스디앤비] 스타트업 공공시장 진출 실전 특강 - 공공입찰부터 기업·기술평가까지 한번에!",
+  "analyzedAt": "2026-11-13T01:17:40.841142+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179793",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup, 포스터 전체 및 대체 텍스트, 공개 Google 폼 분기·동의",
+  "unresolved": [
+    "상세의 폭넓은 대상과 신청서의 경기도 소재·창업예정 문구 차이. 관외 대상 신청 범위 미확인."
+  ],
+  "eligibility": {
+    "summary": "예비창업자·기업 대표/재직자·대학(원)생·유관기관. 폼은 경기 창업 예정·소재 구분 및 대표/재직자 우선 표시.",
+    "reference": "K-Startup, 포스터 전체 및 대체 텍스트, 공개 Google 폼 분기·동의"
+  },
+  "support": {
+    "summary": "무료 공공입찰·신용평가·TCB 실무, 11/25 14~16시 경기스타트업브릿지 4층. 보조금 미기재.",
+    "reference": "K-Startup, 포스터 전체 및 대체 텍스트, 공개 Google 폼 분기·동의"
+  },
+  "application": {
+    "summary": "공개 Google 폼, 유형별 분기 입력."
+  },
+  "period": {
+    "start": "2026-11-12",
+    "end": "2026-11-24",
+    "deadlineTime": "15:00",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup, 포스터 전체 및 대체 텍스트, 공개 Google 폼 분기·동의"
+  },
+  "evaluation": {
+    "summary": "검토 후 선착순, 창업기업 대표·재직자 우선.",
+    "reference": "K-Startup, 포스터 전체 및 대체 텍스트, 공개 Google 폼 분기·동의"
+  },
+  "exclusions": {
+    "items": [
+      "필수 개인정보 수집/제공 거부 시 참여 불가. 업력·규모 한도 미기재."
+    ],
+    "reference": "K-Startup, 포스터 전체 및 대체 텍스트, 공개 Google 폼 분기·동의"
+  },
+  "businessPlan": {
+    "format": "별도 사업계획서 미기재",
+    "reference": "K-Startup, 포스터 전체 및 대체 텍스트, 공개 Google 폼 분기·동의",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "신청서",
+      "condition": "성명·성별·전화·이메일·유형. 기업 등 분기는 회사명·직위, 학생은 대학명. 필수 동의 5년. 홍보 동의는 응답 필요하나 거부 가능, 보유 2년.",
+      "reference": "공개 폼의 기본·분기·동의"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "programId": "kstartup-179710",
+  "title": "2026년 인공지능산업융합사업단「AI 창업동」 입주기업 모집 공고",
+  "analyzedAt": "2026-11-18T00:19:39.457207+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179710",
+  "pdfUrl": "https://www.k-startup.go.kr/afile/fileDownload/v11EJE4tLCS7MOIsBvGuvLrxbSnzB77Ms5DZMPqRRVglacww",
+  "status": "공식 상세·첨부 분석 완료",
+  "reviewStatus": "complete",
+  "reviewScope": "공고 제2026-28호 PDF 15쪽, 별첨 배치도 PDF 3쪽 시각 대조. 공식 게시판 PDF 중복 대조 및 별도 ZIP 신청서·계획서 2종·동의서·자가진단",
+  "unresolved": [],
+  "eligibility": {
+    "summary": "광주 AI 창업동 입주 대상: 지정 업종 AI 중소기업(개인/법인) 또는 공고 붙임2 투자·지원기관. 체납·금융불량·강제집행/파산·휴폐업·공해 유발 제외. 동일 기업/대표 중복 입주 불가."
+  },
+  "support": {
+    "summary": "21개실, 2년 단위 심사 최대 10년. 연 217만6천~620만2천원 VAT 포함. 보증금 6개월 또는 보증보험, 관리비 전용㎡당 월 1,250원, 전기 추후 실사용 예정. 실증장비 30% 할인, 광주 소재 기존기업 컴퓨팅 기업부담금 50% 할인 변동 가능. 직접 보조금 없음.",
+    "reference": "공고 제2026-28호 PDF 15쪽, 별첨 배치도 PDF 3쪽 시각 대조. 공식 게시판 PDF 중복 대조 및 별도 ZIP 신청서·계획서 2종·동의서·자가진단"
+  },
+  "application": {
+    "channel": "chnoh@aicluster.or.kr"
+  },
+  "period": {
+    "start": "2026-11-03",
+    "end": "2026-11-23",
+    "deadlineTime": "17:00",
+    "timezone": "Asia/Seoul",
+    "reference": "공고 제2026-28호 PDF 15쪽, 별첨 배치도 PDF 3쪽 시각 대조. 공식 게시판 PDF 중복 대조 및 별도 ZIP 신청서·계획서 2종·동의서·자가진단"
+  },
+  "evaluation": "적격검토→발표/필요시 서면. 최고·최저 제외 70점 이상. AI 30/20/10/20/20, 지원기관 40/40/20, 가점 벤처6·이노비즈2·연구소2. 1~3순위 호실 중복 없이 작성.",
+  "businessPlan": {
+    "format": "공식 ZIP 내 대상별 HWP 2종, 안내문 삭제 및 해당 없음 표기, 필요한 경우 추가 증빙",
+    "reference": "공고 제2026-28호 PDF 15쪽, 별첨 배치도 PDF 3쪽 시각 대조. 공식 게시판 PDF 중복 대조 및 별도 ZIP 신청서·계획서 2종·동의서·자가진단",
+    "sections": [
+      {
+        "name": "기업·대표·매출/고용·인증"
+      },
+      {
+        "name": "사업계획·입주 목적·공간"
+      },
+      {
+        "name": "기술·시장·사업화"
+      },
+      {
+        "name": "연계·경영자금·집적단지 효과"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "신청서·입주 사업계획서 및 HWP, 사업자등록, 등본(개인 대표 주민등록), 국세·지방세, 주거래은행 금융확인, 2024/25 표준재무, 4대보험, 총사업자등록 사실증명, 중소기업확인, 동의서, 자가진단",
+      "condition": "필수",
+      "reference": "공고 제2026-28호 PDF 15쪽, 별첨 배치도 PDF 3쪽 시각 대조. 공식 게시판 PDF 중복 대조 및 별도 ZIP 신청서·계획서 2종·동의서·자가진단"
+    },
+    {
+      "name": "일부 등본·세금·금융·보험·사실증명은 최근 1개월. 법인은 금융확인 법인·대표 각각, 재무제표 없으면 부가세 과표. 지원기관 등록증 및 벤처·이노비즈·연구소 유효 증빙.",
+      "condition": "해당 시",
+      "reference": "공고 제2026-28호 PDF 15쪽, 별첨 배치도 PDF 3쪽 시각 대조. 공식 게시판 PDF 중복 대조 및 별도 ZIP 신청서·계획서 2종·동의서·자가진단"
+    }
+  ]
+}

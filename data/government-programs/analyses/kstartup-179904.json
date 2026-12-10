@@ -1,0 +1,64 @@
+{
+  "programId": "kstartup-179904",
+  "title": "2026년 시흥 R-AI-S-E 워케이션 참가자 모집",
+  "analyzedAt": "2026-11-28T00:05:34.865798+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401",
+  "unresolved": [
+    "기간충돌:KStartup11/26 17~12/2 23:59 대 공식시흥공고11/24 09~12/2 18시. 공식첨부시간우선달력반영,정정표시/최신판본기관확인필요.",
+    "공식연결GoogleForm HTTP401로실제문항·서류용량/제출형식미확인·접근제한우회없음.",
+    "본문제외대상X는명시적무제한자격으로해석하지않음. 첨단산업요건/관외판정·정부사업실적증명범위추가확인필요. HWPX전체시각배치미검증."
+  ],
+  "eligibility": {
+    "summary": "시흥시외지역첨단산업종사자/창업가20명. AI인증·AI/로봇특허/SW저작권·정부지자체R&D/실증실적보유기업재직자등예시. 모집기간발급재직증명으로소속확인.",
+    "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+  },
+  "support": {
+    "summary": "12/8~9시흥정왕/거북섬 체류형업무·AI인프라탐방·네트워킹. 웨이브엠이스트2인1실/첫날석식·둘째조식·PC없는오피스2곳·웰컴키트·선택체험. 직접보조금/금액/자부담/교통비지원미공표.",
+    "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+  },
+  "application": {
+    "summary": "공식공고내QR·GoogleForm. 선착순20명·12/3개별문자(미선정별도안내없음),포기후순위12/4까지. 본문접수기간과공식공고시간불일치."
+  },
+  "period": {
+    "start": "2026-11-24",
+    "end": "2026-12-02",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+  },
+  "evaluation": {
+    "summary": "자격/서류확인후선착순. 점수평가없음·미비제외·후순위선정.",
+    "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+  },
+  "exclusions": {
+    "items": [
+      "서류미비시별도안내없이선정제외·허위시취소. 본인서류만·필수동의미동의서비스제한가능. 공고미명시체납/연령등추가안함."
+    ],
+    "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+  },
+  "businessPlan": {
+    "format": "공개 자료에 사업계획서 제출 지정 없음",
+    "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "QR참가신청서",
+      "condition": "GoogleForm401로세부필드/첨부규격미확인.",
+      "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+    },
+    {
+      "name": "소속·재직증빙",
+      "condition": "재직증명서·사업자등록증명원등. 재직증명은모집기간중발급만인정.",
+      "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+    },
+    {
+      "name": "개인정보수집/제3자/촬영초상권동의",
+      "condition": "공식HWPX붙임지정·서명. 개인정보/제3자보유사업종료시,사진동영상사업종료후1년. 제3자제공처는사업수행기관표기.",
+      "reference": "시흥시공고2026-3080 공식HWPX본문·제출/선정/별첨동의전문, JPG포스터전체·TXT전문, KStartup본문·GoogleForm401"
+    }
+  ]
+}

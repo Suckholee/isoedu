@@ -1,0 +1,25 @@
+{
+  "programId": "kstartup-179800",
+  "title": "성동안심상가(소셜벤처 허브센터) 입주기업 모집 공고",
+  "analyzedAt": "2026-11-17T00:05:19.935752+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179800",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "붙임1 HWPX 모집 I~II·심사표, 붙임2 HWPX 내장 지도/평면도 시각 검토, 붙임3 HWPX 서식2~2-3",
+  "unresolved": [
+    "시작일 충돌: 모집 HWPX 11/9, K-Startup 11/12 18:00. 검토 일정도 11/23~24와 11/24~25로 상이. 마감 11/20 18:00 일치."
+  ],
+  "eligibility": {},
+  "support": "501호 2석, 5년·심사 1회 5년 연장, 2026 기준 석당 연 990,620원(부가세·관리비 별도), 2027 금액 미확정. 지급보증보험 연 사용료 30%, 분납 시 추가 보증 조건.",
+  "application": {
+    "channel": "shb0312@sd.go.kr"
+  },
+  "period": {
+    "start": "2026-11-12",
+    "end": "2026-11-20",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul",
+    "reference": "붙임1 HWPX 모집 I~II·심사표, 붙임2 HWPX 내장 지도/평면도 시각 검토, 붙임3 HWPX 서식2~2-3"
+  },
+  "evaluation": "적격 확인→위원회 면접. 성장성과 40·역량30·지역30, 성동 소재/최근 고용 각각 가점 5. 결석 제외."
+}

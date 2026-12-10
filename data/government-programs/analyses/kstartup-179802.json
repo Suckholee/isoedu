@@ -1,0 +1,25 @@
+{
+  "programId": "kstartup-179802",
+  "title": "[창업행사] KOBIA와 함께하는 마포 청년 창업 재도전(모두의 창업 Re:Boot)",
+  "analyzedAt": "2026-11-17T00:05:19.935752+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179802",
+  "status": "기존 첨부 분석 보존·최신 본문 대조 필요",
+  "reviewStatus": "partial",
+  "reviewScope": "PDF 포스터 1p 시각, 마포청년나루 공고/공개 신청 문항",
+  "unresolved": [
+    "이전 본문 대조 기준파일이 임시폴더에서 소실되어 오늘 본문 동일성 미확인. 첨부 SHA-256 대조는 별도 보존. 오늘부터 저장소에 본문 기준본 보관."
+  ],
+  "eligibility": {},
+  "support": "11/27 10~16 마포청년나루 무료, 특강·워크숍 10인·일대일 멘토링 12인, 현장 계획서 멘토링. 현금 없음.",
+  "application": {
+    "channel": "https://www.naroo.or.kr/bbs/content.php?co_id=program_02&np_seq=1308"
+  },
+  "period": {
+    "start": "2026-11-12",
+    "end": "2026-11-26",
+    "deadlineTime": "14:00",
+    "timezone": "Asia/Seoul",
+    "reference": "PDF 포스터 1p 시각, 마포청년나루 공고/공개 신청 문항"
+  },
+  "evaluation": "초과 시 지역 우선, 별도 평가 없음. 11/26 18:00 이전 개별 문자."
+}

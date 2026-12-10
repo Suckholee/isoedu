@@ -1,0 +1,108 @@
+{
+  "programId": "kstartup-179731",
+  "title": "한국공항공사 창업보육센터 입주기업 모집 공고",
+  "analyzedAt": "2026-11-25T00:16:01.516608+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179731",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "KStartup 신청/접수/평가; HWPX Contents/section0 전체 공고·표·붙임1신청/2사업계획/3대표·직원동의; 공항공사 공개시설안내",
+  "unresolved": [
+    "접수메일 본문jsr@airport.co.kr 대 HWPX kac_csr@airport.co.kr 충돌 유지. 공식 정정 미확인.",
+    "HWPX 전체시각배치 미검증. 마감일만명시한HWPX와본문23:59 구분."
+  ],
+  "eligibility": {
+    "summary": "항공산업 분야 예비창업자 또는 공고일 기준 창업 3년 미만 기업. 개인사업자는 사업개시일, 법인은 법인설립일 기준(법인전환은 최초 창업일). 최종 선정 후 15일 내 협약, 협약 후 30일 내 사업장 주소 이전, 예비창업자는 180일 내 사업자등록. 권한 있는 회사 정보 없어 신청 가능 판단 보류."
+  },
+  "support": {
+    "summary": "독립 3실·공유 2실(각 약30㎡), 서울 강서구 하늘길70 2층. 기본 2027.1.8~2028.1.7, 평가 연장 최대3년. 임대료·관리비 무상, 교육/멘토링/홍보/지재권 지원. KAC 동반성장기금 최대2억원 저리대출은 별도 요건·신청을 거치는 융자이며 보조금 또는 확정 지원금으로 해석하지 않음.",
+    "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+  },
+  "application": {
+    "summary": "HWPX kac_csr@airport.co.kr로 이메일 제출 후02-2660-2452유선확인. 본문jsr@airport.co.kr과충돌. 서면2배수이내→발표7분/질의3분→선정15일내협약·30일내이전(예비180일등록)."
+  },
+  "period": {
+    "start": "2026-11-09",
+    "end": "2026-11-26",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "KStartup 신청/접수/평가; HWPX Contents/section0 전체 공고·표·붙임1신청/2사업계획/3대표·직원동의; 공항공사 공개시설안내"
+  },
+  "evaluation": {
+    "summary": "서면평가 약2배수 → 대표자 발표7분·질의3분. 서면30%+발표70%, 최종70점 이상. 서면20/40/30/10, 발표30/30/40. 가점 최대5(정부지원1/소음지역1/사회적 또는 여성기업1/KAC2).",
+    "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+  },
+  "exclusions": {
+    "reference": "KStartup 신청/접수/평가; HWPX Contents/section0 전체 공고·표·붙임1신청/2사업계획/3대표·직원동의; 공항공사 공개시설안내"
+  },
+  "businessPlan": {
+    "format": "HWPX 지정양식 사업계획서 7쪽 이내. 신청서·동의서와 각 증빙 PDF 변환 후 ZIP 1개, 기업명_서류명 식별. 내용 사실검증 후 작성.",
+    "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인.",
+    "sections": [
+      {
+        "name": "창업 동기/기업 소개"
+      },
+      {
+        "name": "대표자 및 팀 역량"
+      },
+      {
+        "name": "제품·서비스 기술성/시장성/객관적 비교"
+      },
+      {
+        "name": "고객·수익모델·판매/마케팅 전략"
+      },
+      {
+        "name": "연도별 자금조달·고용 및 해외시장 계획"
+      },
+      {
+        "name": "입주공간 활용계획·센터 협업 및 사회적 가치"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "지정 입주신청서 및 사업계획서",
+      "condition": "필수",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "개인정보 수집·이용동의서(대표자 및 참여 임직원)",
+      "condition": "필수",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "이력서(자유양식)",
+      "condition": "필수",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "기창업자 사업자등록증, 법인등기부등본(공고일 이후 발급)",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "해당 기업 4대보험 가입자 명부(공고일 이후)",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "2024·2025년 재무제표 또는 부가가치세 과세표준증명",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "예비창업자 사업자등록 사실여부 증명(공고일 이후)",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "기창업자 총사업자등록내역 사실증명(공고일 이후)",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    },
+    {
+      "name": "가점 증빙:최근3년 창업지원 수혜/소음대책지역 거주/사회적·여성기업/KAC 창업보육 이력",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청방법·대상/제출서류/선정절차 및 2026.11.9 HWPX Contents/section0.xml 공고·신청서·사업계획서·개인정보동의서 전체 추출 대조. BinData 로고·공간사진 5종 시각 확인. airport 공식 시설 안내는 일반 정보로만 확인, 원 공고의 정정 게시 여부 미확인."
+    }
+  ]
+}

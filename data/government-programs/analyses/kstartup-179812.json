@@ -1,0 +1,45 @@
+{
+  "programId": "kstartup-179812",
+  "title": "BoomUP AI 넥스트 웨이브",
+  "analyzedAt": "2026-11-19T00:02:26.162394+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179812",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 신청기간·프로그램, PNG·대체TXT 포스터 시각 대조, Google 공개 양식 전체 문항",
+  "unresolved": [
+    "개인정보 수집목적은 있으나 공개폼에 보유기간 미표기. 실제 동적 필수검증·제출 미실시."
+  ],
+  "eligibility": {
+    "summary": "인천 지역 창업·예비창업자 및 모두의창업1·2차 신청자. 공개폼 구분에 해당없음 선택도 있으므로 대상 밖의 참가 가능성은 미확정."
+  },
+  "support": {
+    "summary": "11/21 13~16:30 인천스타트업파크 무료 특강·질의·사인회. 신청자20명 도서추첨. 현금 지원 없음.",
+    "reference": "K-Startup 신청기간·프로그램, PNG·대체TXT 포스터 시각 대조, Google 공개 양식 전체 문항"
+  },
+  "application": {
+    "channel": "https://forms.gle/hUUftLRqPr1ErZng8"
+  },
+  "period": {
+    "start": "2026-11-16",
+    "end": "2026-11-20",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 신청기간·프로그램, PNG·대체TXT 포스터 시각 대조, Google 공개 양식 전체 문항"
+  },
+  "evaluation": {
+    "summary": "선착순, 별도 심사 없음.",
+    "reference": "K-Startup 신청기간·프로그램, PNG·대체TXT 포스터 시각 대조, Google 공개 양식 전체 문항"
+  },
+  "requiredDocuments": [
+    {
+      "name": "성명·전화·회사/팀명·참가구분·개인정보 동의",
+      "condition": "필수",
+      "reference": "K-Startup 신청기간·프로그램, PNG·대체TXT 포스터 시각 대조, Google 공개 양식 전체 문항"
+    },
+    {
+      "name": "희망강연·사전질문",
+      "condition": "해당 시",
+      "reference": "K-Startup 신청기간·프로그램, PNG·대체TXT 포스터 시각 대조, Google 공개 양식 전체 문항"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "programId": "kstartup-179817",
+  "title": "2026년 서부 경기문화창조허브 제4차 가상사무실 지원기업 모집",
+  "analyzedAt": "2026-11-19T00:02:26.162394+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179817",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "원문 GCON11240 HWP 공고·신청사업계획·동의·콘텐츠산업 특수분류·IP자가점검표 5종",
+  "unresolved": [
+    "내부 충돌: 공고 대상7년미만 대 제외기준 만7년초과(7년이내); 모집규모 K-Startup15개이상 대 원문00개; 주소이전 통보1개월 대 절차2027.12.30 표기. 세금 발급시점 공고일로부터3개월전 표현·법인 제출 적용 기관 확인. 계정 이후 실제 업로드 미확인."
+  ],
+  "eligibility": {
+    "summary": "IP 콘텐츠12분야 예비 또는7년미만, 지사/분점·휴폐업·체납·채무·참여제한 제외. 통보1개월내 부천 허브주소 등록·이전, 사전진단확인과 성과 제출 가능."
+  },
+  "support": {
+    "summary": "비상주 주소·공유예약좌석3.3㎡·우편함 무료. 협약1년+1회연장 최대2년, 현금 없음. 평일10~17시, 우편월1회수거.",
+    "reference": "원문 GCON11240 HWP 공고·신청사업계획·동의·콘텐츠산업 특수분류·IP자가점검표 5종"
+  },
+  "application": {
+    "channel": "https://www.gcon.or.kr/gcon/business/gconNotice/view.do?pbancSrnm=11240&menuNo=200061&pageIndex=1"
+  },
+  "period": {
+    "start": "2026-10-29",
+    "end": "2026-11-20",
+    "deadlineTime": "14:00",
+    "timezone": "Asia/Seoul",
+    "reference": "원문 GCON11240 HWP 공고·신청사업계획·동의·콘텐츠산업 특수분류·IP자가점검표 5종"
+  },
+  "evaluation": {
+    "summary": "5위원 최고최저 제외 평균70이상 고득점. 경영20·성장40·사업계획40, IP가점최대5.",
+    "reference": "원문 GCON11240 HWP 공고·신청사업계획·동의·콘텐츠산업 특수분류·IP자가점검표 5종"
+  },
+  "businessPlan": {
+    "format": "지정HWP, ZIP 가상사무실_기업명(대표자).zip, 별지 가능",
+    "reference": "원문 GCON11240 HWP 공고·신청사업계획·동의·콘텐츠산업 특수분류·IP자가점검표 5종",
+    "sections": [
+      {
+        "name": "회사/인력/거래/매출"
+      },
+      {
+        "name": "제품기술"
+      },
+      {
+        "name": "시장분석"
+      },
+      {
+        "name": "품질·기술경쟁"
+      },
+      {
+        "name": "생산·판매"
+      }
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "첨부1신청/계획, 첨부2동의, 지콘스타트업 사전진단확인",
+      "condition": "필수",
+      "reference": "원문 GCON11240 HWP 공고·신청사업계획·동의·콘텐츠산업 특수분류·IP자가점검표 5종"
+    },
+    {
+      "name": "기창업 등록·세금·4대보험; 공고일로부터3개월전 발급분 표기, IP가점용 점검/권리·계약·상표 증빙",
+      "condition": "해당 시",
+      "reference": "원문 GCON11240 HWP 공고·신청사업계획·동의·콘텐츠산업 특수분류·IP자가점검표 5종"
+    }
+  ]
+}

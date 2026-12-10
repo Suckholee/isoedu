@@ -1,0 +1,25 @@
+{
+  "programId": "kstartup-179804",
+  "title": "2026 광명시 기업박람회 (GM TECH EXPO 2026)",
+  "analyzedAt": "2026-11-17T00:01:58.990294+00:00",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179804",
+  "status": "첨부 분석·일부 미확인",
+  "reviewStatus": "partial",
+  "reviewScope": "K-Startup 신청방법·행사; 홍보 JPG/대체 TXT; GM Tech Expo 공식 프로그램·관람 안내",
+  "unresolved": [
+    "공식 행사 페이지의 일반 온라인 등록 양식 직접 링크는 확인하지 못함; 현장 접수는 공고 명시"
+  ],
+  "eligibility": {},
+  "support": "11/20 12:00~16:00 광명시민체육관 무료 관람; 기업 전시, VC·바이어 매칭, 제품 홍보·상담. 직접 지원금 없음.",
+  "application": {
+    "channel": "https://gmtechexpo2026.kr/"
+  },
+  "period": {
+    "start": "2026-11-13",
+    "end": "2026-11-19",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul",
+    "reference": "K-Startup 신청방법·행사; 홍보 JPG/대체 TXT; GM Tech Expo 공식 프로그램·관람 안내"
+  },
+  "evaluation": "일반 참관 선발 없음; 전시기업 선발과 별개"
+}
