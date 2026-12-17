@@ -11,6 +11,7 @@ docs/reference/customer-candidates.*
 docs/reference/customer-document-evidence.md
 .next-dev
 .git
+/.croche
 .env*
 
 참고자료

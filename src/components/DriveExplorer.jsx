@@ -811,42 +811,7 @@ export default function DriveExplorer({
             </button>
           </div>
 
-          <div className="space-y-3">
-            <div className="p-3 rounded-xl bg-blue-50/70 border border-blue-200 space-y-1">
-              <div className="font-bold text-blue-900 text-xs">클라우드 스토리지 현황</div>
-              <div className="text-sm font-black text-blue-700">245.6 GB / 2,000 GB (12.3%)</div>
-              <div className="w-full bg-blue-200 h-1.5 rounded-full overflow-hidden mt-1.5">
-                <div className="bg-blue-600 h-full rounded-full" style={{ width: '12.3%' }}></div>
-              </div>
-            </div>
-
-            <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
-              <div className="flex justify-between"><span>관리 문서:</span><b className="text-slate-900">{documents.length}건</b></div>
-              <div className="flex justify-between"><span>사후심사 D-Day:</span><b className="text-amber-600">D-26일 임박</b></div>
-              <div className="flex justify-between"><span>소유자:</span><b>최고관리자 (Peter)</b></div>
-              <div className="flex justify-between"><span>동기화 상태:</span><b className="text-emerald-600">실시간 연동중</b></div>
-            </div>
-          </div>
-
-          <div className="flex-1 overflow-y-auto space-y-2 pt-2 border-t border-slate-100">
-            <div className="font-bold text-slate-400 uppercase tracking-wider text-[10px]">
-              최근 감사 및 개정 활동 로그
-            </div>
-            <div className="space-y-2.5 text-[11px]">
-              <div className="p-2 rounded-lg bg-slate-50 space-y-0.5">
-                <div className="font-bold text-slate-800">QM-09 기후변화 검토서 2024년판 반영</div>
-                <div className="text-slate-400">품질관리자 · 방금 전</div>
-              </div>
-              <div className="p-2 rounded-lg bg-slate-50 space-y-0.5">
-                <div className="font-bold text-slate-800">네오앤피터 우선 준비 세트 동기화 완료</div>
-                <div className="text-slate-400">시스템 자동 연동 · 10분 전</div>
-              </div>
-              <div className="p-2 rounded-lg bg-slate-50 space-y-0.5">
-                <div className="font-bold text-slate-800">ISO 9001 사후심사 D-26 알림</div>
-                <div className="text-slate-400">시스템 자동 발송 · 1시간 전</div>
-              </div>
-            </div>
-          </div>
+          <div className="space-y-3 text-xs"><h3 className="font-bold">현재 회사의 문서 정보</h3><p>{currentCompany?.name||'회사 선택 필요'}</p><p>등록된 문서 {documents.length}건</p><p>저장된 문서 정보를 기준으로 표시합니다. 사용 용량·외부 심사·자동 발송 상태는 연결되어 있지 않습니다.</p></div><div className="flex-1 overflow-auto space-y-2"><h3 className="text-xs font-bold">최근 수정 문서</h3>{[...documents].filter(d=>d.lastModified||d.updatedAt).sort((a,b)=>String(b.lastModified||b.updatedAt).localeCompare(String(a.lastModified||a.updatedAt))).slice(0,10).map(d=><button className="block w-full text-left text-xs p-2 rounded-lg hover:bg-slate-50" key={d.id} onClick={()=>onOpenDetail(d)}><strong className="block">{d.title||d.name}</strong><span>{String(d.lastModified||d.updatedAt).slice(0,10)}</span></button>)}{!documents.length&&<p className="text-xs text-slate-500">등록한 문서가 없습니다.</p>}</div>
 
           <div className="pt-2 border-t">
             <button

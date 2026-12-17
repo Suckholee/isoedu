@@ -1,22 +1,29 @@
 'use client';
+import {workspaceNotesKey,readWorkspaceNotes,changeWorkspaceNotes} from '../lib/workspaceNotes.mjs';
+import {taskToday} from '../lib/workTaskDates.mjs';
 import ModalLayer from './ui/ModalLayer';
 
 import React, { useState, useEffect, useRef } from 'react';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import {usesEnterpriseWorkspace} from '../lib/platformAccess.mjs';
 import {parsePreparationPath,preparationPath} from '../lib/preparationRoutes.mjs';
-import { navFromPath, platformHref } from '../lib/platformRoutes.mjs';
+import { CERTIFICATION_NAV, navFromPath, platformHref } from '../lib/platformRoutes.mjs';
 import Header from '../components/Header';
 import PlatformUtilityView from '../components/PlatformUtilityView';
 import Sidebar from '../components/PlatformSidebar';
 import DriveExplorer from '../components/DriveExplorer';
+import ReferenceEntry from './ReferenceEntry';
 import ClientDrive from './ClientDrive';
 import ManagedClientDrive from './ManagedClientDrive';
 import IsoComplianceMatrixView from '../components/IsoComplianceMatrixView';
 import MyWorkView from './MyWorkView';
 import BusinessPlanEntry from './BusinessPlanEntry';
 import EnterpriseWorkspace from './EnterpriseWorkspace';
+import MainMentor from './MainMentor';
 import CertificationCuration from './CertificationCuration';
+import { GUEST_CERTIFICATION_PROFILE } from '../lib/curation/client.mjs';
 import CertificationLibrary from './CertificationLibrary';
+import CertificationApplication from './CertificationApplication';
 import SecondBrain from './SecondBrain';
 import GrowthIntakeHandoff from './GrowthIntakeHandoff';
 import {useMemberPortal} from '../hooks/useMemberPortal';
@@ -117,64 +124,14 @@ export default function PlatformWorkspace() {
   const [isKeepOpen, setIsKeepOpen] = useState(false);
   const [isAddonModalOpen, setIsAddonModalOpen] = useState(false);
 
-  // Keep Memos State
-  const [keepNotes, setKeepNotes] = useState([
-    {
-      id: 'note-1',
-      title: '사후심사 D-26 필수 결재선 마감',
-      tag: '긴급',
-      content: '내부품질심사 보고서(QMS-P-004) 및 최고경영자 경영검토(QMS-P-002) 5월 30일까지 대표이사 전자 결재 완료 필요.',
-      date: '2025-05-20'
-    },
-    {
-      id: 'note-2',
-      title: '위험성평가표 현장 서명 전수 점검',
-      tag: '중대재해',
-      content: 'ISO 45001 사후심사 대비 공정별 작업자 서명 누락 여부 확인 (근로자 참여 입증 필수).',
-      date: '2025-05-19'
-    },
-    {
-      id: 'note-3',
-      title: '계측기 3종 국가공인 검교정 성적서 수령',
-      tag: '품질',
-      content: '정밀 저울 및 온습도계 한국표준과학연구원 성적서 사내 AI 드라이브 업로드 완료할 것.',
-      date: '2025-05-18'
-    }
-  ]);
-  const [newNoteTitle, setNewNoteTitle] = useState('');
-  const [newNoteContent, setNewNoteContent] = useState('');
-
-  // Add-ons State
-  const [addons, setAddons] = useState([
-    {
-      id: 'addon-1',
-      name: '모두싸인 (Modusign) 전자결재',
-      desc: 'ISO 기안자·검토자·대표이사 직인 전자서명 공인인증 연동',
-      icon: '✍️',
-      active: true
-    },
-    {
-      id: 'addon-2',
-      name: '올바로시스템 (Allbaro) 폐기물 연동',
-      desc: '환경부 지정 폐기물 인계내역 ISO 14001 드라이브 자동 전송',
-      icon: '♻️',
-      active: false
-    },
-    {
-      id: 'addon-3',
-      name: 'KAB 한국인정지원센터 실시간 조회',
-      desc: '공인 인증서 상태, 사후심사 일정 및 인증기관 변동 자동 알림',
-      icon: '🏛️',
-      active: true
-    },
-    {
-      id: 'addon-4',
-      name: '카카오톡 / Slack 심사 D-Day 알림봇',
-      desc: '만기 30일 전 담당자 및 최고경영자에게 자동 알림 발송',
-      icon: '🔔',
-      active: true
-    }
-  ]);
+  const noteKey=workspaceNotesKey(user?.id,currentCompany?.id);
+  const [noteSnapshot,setNoteSnapshot]=useState({key:'',items:[]});
+  const keepNotes=noteSnapshot.key===noteKey?noteSnapshot.items:[];
+  const [noteError,setNoteError]=useState('');
+  const [newNoteTitle,setNewNoteTitle]=useState('');
+  const [newNoteContent,setNewNoteContent]=useState('');
+  useEffect(()=>{setNewNoteTitle('');setNewNoteContent('');try{setNoteSnapshot({key:noteKey,items:readWorkspaceNotes(localStorage,noteKey)});setNoteError('');}catch(e){setNoteSnapshot({key:noteKey,items:[]});setNoteError(e.message||'메모를 읽지 못했습니다.');}},[noteKey]);
+  const shortcuts=[['drive','회사 문서함','원본·준비 서류 확인'],['certification_library','인증 자료실','공식 안내·매뉴얼 탐색'],['gov_programs','지원사업','수집 공고와 신청 준비'],['schedule','일정','회사 프로젝트·문서 기한 확인']];
 
   // Filters & Toast
   const [activeStatusFilter, setActiveStatusFilter] = useState('ALL');
@@ -278,6 +235,14 @@ export default function PlatformWorkspace() {
     setActiveDoc(doc);
     setIsEditorOpen(true);
   };
+
+  const openedDocument=useRef('');
+  useEffect(()=>{
+    const id=pathname==='/documents/iso'?searchParams.get('document'):null;
+    if(!id){openedDocument.current='';return;}
+    const found=documents.find(d=>d.id===id&&d.companyId===currentCompany?.id);
+    if(found&&openedDocument.current!==`${accountId}/${currentCompany.id}/${id}`){openedDocument.current=`${accountId}/${currentCompany.id}/${id}`;handleOpenDoc(found);}
+  },[pathname,searchParams,documents,accountId,currentCompany?.id]);
 
   // 신규 고객사 심사 프로젝트 생성 핸들러 (사용자 핵심 요구 기능)
   const handleCreateProject = async (newProj) => {
@@ -404,39 +369,28 @@ export default function PlatformWorkspace() {
     return merged.filter(doc => codes.has(doc.code));
   });
 
-  const handleAddKeepNote = (e) => {
-    e.preventDefault();
-    if (!newNoteTitle.trim()) return;
-    const note = {
-      id: `note-${Date.now()}`,
-      title: newNoteTitle.trim(),
-      tag: '심사메모',
-      content: newNoteContent.trim() || '세부 메모 내용이 없습니다.',
-      date: new Date().toISOString().split('T')[0]
-    };
-    setKeepNotes([note, ...keepNotes]);
-    setNewNoteTitle('');
-    setNewNoteContent('');
-    showToast('새 심사 메모가 저장되었습니다.');
+  const handleAddKeepNote = e => {
+    e.preventDefault();if(!newNoteTitle.trim())return;
+    try{const note={id:crypto.randomUUID(),title:newNoteTitle.trim(),tag:'개인 메모',content:newNoteContent.trim(),date:taskToday()};const items=changeWorkspaceNotes(localStorage,noteKey,old=>[note,...old]);setNoteSnapshot({key:noteKey,items});setNewNoteTitle('');setNewNoteContent('');setNoteError('');showToast('이 기기에 개인 메모를 저장했습니다.');}catch(e){setNoteError(e.message||'메모를 저장하지 못했습니다. 입력은 유지됩니다.');}
   };
-
-  const handleDeleteKeepNote = (noteId) => {
-    setKeepNotes(keepNotes.filter(n => n.id !== noteId));
-    showToast('메모가 삭제되었습니다.');
-  };
-
-  const handleToggleAddon = (addonId) => {
-    setAddons(addons.map(a => {
-      if (a.id === addonId) {
-        const nextState = !a.active;
-        showToast(`'${a.name}' 연동이 ${nextState ? '활성화' : '비활성화'}되었습니다.`);
-        return { ...a, active: nextState };
-      }
-      return a;
-    }));
+  const handleDeleteKeepNote = noteId => {
+    try{const items=changeWorkspaceNotes(localStorage,noteKey,old=>old.filter(n=>n.id!==noteId));setNoteSnapshot({key:noteKey,items});setNoteError('');showToast('개인 메모를 삭제했습니다.');}catch(e){setNoteError(e.message||'메모를 삭제하지 못했습니다.');}
   };
 
   const selectCompany = comp => {setCurrentCompany(comp);setActiveProject(comp?projects.find(p=>p.companyId===comp.id)||null:null);const p=clientContextSearch(searchParams.toString(),comp);if(['business_plan','business_plan_analysis'].includes(activeNav)){for(const key of ['planProject','document','section'])p.delete(key);if(!comp)p.set('company','');}router.push((activeNav==='project'?'/certifications':pathname)+(p.size?'?'+p:''),{scroll:false});showToast(comp?`${comp.name} 기준으로 전환했습니다.`:'전체 거래처로 전환했습니다.');};
+  const isPublicCertificationRoute = activeNav === 'certification_library' || CERTIFICATION_NAV.some(([id]) => id === activeNav);
+  if (isPublicCertificationRoute && (authLoading || !user)) {
+    if (authLoading) return <p className="p-6" role="status">화면을 준비하고 있습니다.</p>;
+    return <div className="public-certification-shell ppt-layout flex h-dvh overflow-hidden">
+      <Sidebar publicCertification isOpen={isSidebarOpen} onToggle={handleToggleSidebar} activeNav={activeNav}
+        onSelectNav={setActiveNav} onHome={() => router.push('/')} />
+      <main ref={contentRef} className="min-w-0 flex-1 overflow-y-auto bg-slate-50">
+        {activeNav === 'certification_application' ? <CertificationApplication />
+          : activeNav === 'certification_library' ? <CertificationLibrary publicPreview />
+          : <CertificationCuration key={activeNav} guest management={activeNav === 'compliance'} company={GUEST_CERTIFICATION_PROFILE} />}
+      </main>
+    </div>;
+  }
   return (
     <div className="iso-app ppt-layout h-screen flex flex-col text-slate-800 font-sans overflow-hidden">
 
@@ -445,6 +399,7 @@ export default function PlatformWorkspace() {
 
         {/* Left Google Drive Sidebar (Collapsible) */}
         <Sidebar
+          administrator={profile?.role==='ADMIN'}
           enterprise={memberPortal.enterprise}
           companies={clientCompanies}
           onSelectCompany={selectCompany}
@@ -509,9 +464,10 @@ export default function PlatformWorkspace() {
 
             {/* Scrollable View Content Canvas */}
             <div ref={contentRef} className={`platform-scroll flex-1 overflow-auto ${activeNav==='second_brain'?"platform-document-content":activeNav==='certification_library'?"platform-library-content":memberPortal.enterprise&&(parsePreparationPath(pathname)||searchParams.get("prepareProject"))?"platform-document-content":""}`}>
+              {activeNav==='dashboard'&&!parsePreparationPath(pathname)&&!memberPortal.loading&&!memberPortal.error&&<MainMentor key={`${accountId}/${currentCompany?.id||'public'}`} compact company={currentCompany} companies={clientCompanies} onSelectCompany={selectCompany}/>}
               {activeNav!=='certification_library'&&searchParams.get("intake")==="1"&&<GrowthIntakeHandoff companies={(memberPortal.context?.companies||[]).filter(c=>memberPortal.enterprise||clientCompanies.some(client=>client.id===c.id))} currentCompany={currentCompany}/>}
 
-              {activeNav==='certification_library'?<CertificationLibrary />:isCloudMode&&user&&(memberPortal.loading||memberPortal.error)?<div className="p-6"><p role={memberPortal.error?'alert':'status'}>{memberPortal.error?'회원 화면을 불러오지 못했습니다. 회사 연결 설정을 확인해 주세요.':'회원·회사 정보를 확인하고 있습니다.'}</p>{memberPortal.error&&<button className="text-blue-700 underline mt-3" onClick={memberPortal.reload}>다시 불러오기</button>}</div>:['business_plan','business_plan_analysis'].includes(activeNav)?<BusinessPlanEntry
+              {activeNav==='certification_library'?<CertificationLibrary />:isCloudMode&&user&&(memberPortal.loading||memberPortal.error)?<div className="p-6"><p role={memberPortal.error?'alert':'status'}>{memberPortal.error?'회원 화면을 불러오지 못했습니다. 회사 연결 설정을 확인해 주세요.':'회원·회사 정보를 확인하고 있습니다.'}</p>{memberPortal.error&&<button className="text-blue-700 underline mt-3" onClick={memberPortal.reload}>다시 불러오기</button>}</div>:activeNav==='drive'&&currentCompany&&!documentStore.ready?<div className="p-6"><p role={documentStore.error?'alert':'status'}>{documentStore.error||'회사 문서를 불러오는 중입니다.'}</p>{documentStore.error&&<button className="text-blue-700 underline mt-3" onClick={()=>window.dispatchEvent(new CustomEvent('honestone:documents-saved',{detail:{companyId:currentCompany.id}}))}>다시 불러오기</button>}</div>:['business_plan','business_plan_analysis'].includes(activeNav)?<BusinessPlanEntry
                 key={`${accountId}/${activeNav}`}
                 analysis={activeNav==='business_plan_analysis'}
                 companies={planCompanies}
@@ -525,7 +481,7 @@ export default function PlatformWorkspace() {
                   setProjects(previous=>[project,...previous.filter(item=>item.id!==project.id)]);
                   return true;
                 }}
-              />:activeNav==='second_brain'?<SecondBrain key={`${accountId}/${currentCompany?.id||'none'}`} company={currentCompany} companies={clientCompanies} accountId={accountId} projects={projects} documents={documents} onSelectCompany={selectCompany} onOpenDocument={handleOpenDoc} onSelectProject={handleSelectProject}/>:activeNav==='curation'?<CertificationCuration key={`${accountId}/${currentCompany?.id||'none'}`} company={currentCompany} companies={clientCompanies} onSelectCompany={selectCompany} onPrepare={handoff=>{setSelectedGovProgram(null);setSelectedCuration(handoff);setIsNewProjectModalOpen(true);}}/>:memberPortal.enterprise?<EnterpriseWorkspace context={memberPortal.context} company={currentCompany} projects={projects} documents={documents} activeNav={activeNav} activeProject={activeProject} onSelectCompany={c=>{selectCompany(c);if(activeNav==='settings')setActiveNav('dashboard');}} onSelectProject={handleSelectProject} onProjectsLoaded={(companyId,loaded)=>setProjects(old=>[...old.filter(p=>p.companyId!==companyId),...loaded.map(p=>({...old.find(x=>x.id===p.id),...p}))])} onRefresh={async()=>{const uid=accountRef.current;const w=await loadWorkspace();if(accountRef.current===uid){setCompanies(w.companies);setProjects(w.projects);memberPortal.reload();}}} onOpenDocument={handleOpenDoc} onAddDocument={handleAddDocument} onUpdateDocument={handleUpdateDocument} onOpenUpload={()=>setIsAddModalOpen(true)} onOpenDocuments={()=>setActiveNav('drive')}/>:<>
+              />:activeNav==='second_brain'?<SecondBrain key={`${accountId}/${currentCompany?.id||'none'}`} company={currentCompany} companies={clientCompanies} accountId={accountId} projects={projects} documents={documents} onSelectCompany={selectCompany} onOpenDocument={handleOpenDoc} onSelectProject={handleSelectProject}/>:activeNav==='certification_application'?<CertificationApplication company={currentCompany}/>:activeNav==='curation'?<CertificationCuration enterprise={memberPortal.enterprise} key={`${accountId}/${currentCompany?.id||'none'}`} company={currentCompany} companies={clientCompanies} onSelectCompany={selectCompany} onPrepare={handoff=>{setSelectedGovProgram(null);setSelectedCuration(handoff);setIsNewProjectModalOpen(true);}}/>:memberPortal.enterprise&&usesEnterpriseWorkspace(activeNav,pathname)?<EnterpriseWorkspace context={memberPortal.context} company={currentCompany} projects={projects} documents={documents} activeNav={activeNav} activeProject={activeProject} onSelectCompany={c=>{selectCompany(c);if(activeNav==='settings')setActiveNav('dashboard');}} onSelectProject={handleSelectProject} onProjectsLoaded={(companyId,loaded)=>setProjects(old=>[...old.filter(p=>p.companyId!==companyId),...loaded.map(p=>({...old.find(x=>x.id===p.id),...p}))])} onRefresh={async()=>{const uid=accountRef.current;const w=await loadWorkspace();if(accountRef.current===uid){setCompanies(w.companies);setProjects(w.projects);memberPortal.reload();}}} onOpenDocument={handleOpenDoc} onAddDocument={handleAddDocument} onUpdateDocument={handleUpdateDocument} onOpenUpload={()=>setIsAddModalOpen(true)} onOpenDocuments={()=>setActiveNav('drive')}/>:<>
               {currentCompany&&<div className="managed-context-bar"><strong>현재 거래처 · {currentCompany.name}</strong><button onClick={()=>selectCompany(null)}>전체 거래처로 전환</button></div>}
               {activeNav==='gov_programs'&&currentCompany&&<p className="px-8 text-sm text-slate-500">{currentCompany.name} 작업 중 · 공고는 전체 목록이며 회사 정보에 따른 신청 적합성 판정은 아직 제공되지 않습니다.</p>}
 
@@ -662,7 +618,8 @@ export default function PlatformWorkspace() {
               )}
 
               {/* VIEW 1: Google Drive Document Explorer (핵심 기본 뷰) */}
-              {activeNav === 'drive' && pathname !== '/documents/iso' && (isCloudMode?<ManagedClientDrive clients={clientCompanies} selectedClient={currentCompany} documents={documents} onSelectClient={selectCompany} onOpenDocument={handleOpenDoc} onAddDocument={()=>setIsAddModalOpen(true)} onCreateClient={()=>setIsNewProjectModalOpen(true)}/>:<ClientDrive selectedClient={currentCompany}/>)}
+              {activeNav === 'drive' && !['/documents/iso','/documents/references'].includes(pathname) && (isCloudMode?<ManagedClientDrive clients={clientCompanies} selectedClient={currentCompany} documents={documents} onSelectClient={selectCompany} onOpenDocument={handleOpenDoc} onAddDocument={()=>setIsAddModalOpen(true)} onCreateClient={()=>setIsNewProjectModalOpen(true)}/>:<ClientDrive selectedClient={currentCompany}/>)}
+              {activeNav==='drive'&&pathname==='/documents/references'&&<ReferenceEntry currentCompany={currentCompany} onAddDocument={handleAddDocument} onOpenDetail={handleOpenDoc}/>}
               {activeNav === 'drive' && pathname === '/documents/iso' && (
                 <DriveExplorer
                   documents={documents}
@@ -747,6 +704,9 @@ export default function PlatformWorkspace() {
               {/* VIEW 6: Workspace Management & Sandbox Reset */}
               {activeNav === 'workspace' && (
                 <WorkspaceView
+                  companies={clientCompanies} projects={projects} documents={documents} currentCompany={currentCompany} enterprise={memberPortal.enterprise}
+                  onOpenProject={handleSelectProject} onCreateProject={()=>setIsNewProjectModalOpen(true)}
+                  onOpenCompany={c=>router.push(platformHref('drive',clientContextSearch(searchParams.toString(),c),{company:c.id}),{scroll:false})}
                   onResetData={handleResetData}
                 />
               )}
@@ -770,27 +730,26 @@ export default function PlatformWorkspace() {
         </div>
 
         {/* 3. Google Drive Signature Right Companion Bar (우측 아이콘 레일) */}
-        <div className="hidden w-14 bg-slate-50 flex-col items-center py-4 space-y-4 shrink-0 border-l border-slate-200/50 select-none">
+        <div className="hidden lg:flex w-14 bg-slate-50 flex-col items-center py-4 space-y-4 shrink-0 border-l border-slate-200/50 select-none">
 
           {/* Calendar (사후심사 D-26) */}
           <button
-            onClick={() => setActiveNav('dashboard')}
-            title="ISO 사후심사 일정 (D-26)"
+            onClick={() => setActiveNav('schedule')}
+            title="회사 일정 확인"
             className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200/70 transition-colors relative group"
           >
             <div className="w-7 h-7 rounded-lg bg-blue-600 text-white flex flex-col items-center justify-center font-bold text-[9px] shadow-2xs">
-              <span className="text-[7px] leading-none">6월</span>
-              <span className="leading-tight">15</span>
+              <CalendarIcon size={18}/>
             </div>
             <span className="absolute right-12 bg-slate-900 text-white text-[11px] px-2 py-1 rounded shadow-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-50">
-              사후심사 D-26일
+              회사 일정 확인
             </span>
           </button>
 
           {/* Keep / Memo Button -> Opens ISO Audit Keep Drawer */}
           <button
             onClick={() => setIsKeepOpen(true)}
-            title="ISO 심사 메모 (Google Keep)"
+            title="이 기기의 개인 메모"
             className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-200/70 transition-colors relative group"
           >
             <div className="w-7 h-7 rounded-lg bg-amber-400 text-white flex items-center justify-center shadow-2xs">
@@ -832,7 +791,7 @@ export default function PlatformWorkspace() {
           {/* Gemini AI Co-pilot */}
           <button
             onClick={() => setIsAiPanelOpen(!isAiPanelOpen)}
-            title="Gemini AI 규격 어시스턴트"
+            title="써티멘토 AI 멘토"
             className="w-10 h-10 rounded-full flex items-center justify-center hover:bg-purple-100 transition-colors relative group"
           >
             <div className="w-7 h-7 rounded-lg bg-gradient-to-tr from-purple-600 to-indigo-600 text-white flex items-center justify-center shadow-2xs">
@@ -848,7 +807,7 @@ export default function PlatformWorkspace() {
           {/* Add Add-on Icon -> Opens Workspace Add-on Marketplace Modal */}
           <button
             onClick={() => setIsAddonModalOpen(true)}
-            title="추가 부가기능 (Google Workspace Add-ons)"
+            title="기능 바로가기"
             className="w-9 h-9 rounded-full flex items-center justify-center hover:bg-slate-200 text-slate-500 transition-colors relative group"
           >
             <Plus className="w-5 h-5" />
@@ -868,7 +827,7 @@ export default function PlatformWorkspace() {
                   <Sparkles className="w-4 h-4" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900">Gemini AI 규격 어시스턴트</h3>
+                  <h3 className="text-sm font-bold text-slate-900">써티멘토 AI 멘토</h3>
                   <div className="text-[10px] text-purple-700">ISO 인증 진단 및 규격 문서 자동 편성</div>
                 </div>
               </div>
@@ -883,8 +842,8 @@ export default function PlatformWorkspace() {
 
             <div className="flex-1 overflow-y-auto p-4">
               <AIConsultantPanel
-                onImportDocuments={handleImportAiDocs}
-                currentCompany={currentCompany || { name: '회사 선택 필요' }}
+                onSelectCompany={selectCompany}
+                currentCompany={currentCompany}
               />
             </div>
           </aside>
@@ -907,8 +866,8 @@ export default function PlatformWorkspace() {
                   <Lightbulb className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900">ISO 심사 준비 메모 (Keep)</h3>
-                  <p className="text-[11px] text-slate-500">사후심사 전 부서간 확인 필요 사항 퀵 메모</p>
+                  <h3 className="text-sm font-bold text-slate-900">개인 메모</h3>
+                  <p className="text-[11px] text-slate-500">이 기기에만 보관됩니다. 계정·회사별로 분리하며 공유되지 않습니다.</p>
                 </div>
               </div>
               <button onClick={() => setIsKeepOpen(false)} className="p-1.5 text-slate-400 hover:bg-slate-100 rounded-lg">
@@ -919,14 +878,14 @@ export default function PlatformWorkspace() {
             {/* Quick Add Form */}
             <form onSubmit={handleAddKeepNote} className="p-4 border-b border-slate-100 bg-slate-50/50 space-y-2">
               <input
-                type="text"
+                type="text" maxLength={180} aria-label="개인 메모 제목"
                 value={newNoteTitle}
                 onChange={(e) => setNewNoteTitle(e.target.value)}
                 placeholder="메모 제목 (예: 3층 소화기 정기 점검표 첨부)"
                 className="w-full px-3 py-1.5 text-xs font-bold border border-slate-200 rounded-lg focus:outline-none focus:ring-1 focus:ring-amber-500 bg-white"
               />
               <textarea
-                value={newNoteContent}
+                maxLength={5000} aria-label="개인 메모 내용" value={newNoteContent}
                 onChange={(e) => setNewNoteContent(e.target.value)}
                 placeholder="세부 조치 내용..."
                 rows={2}
@@ -943,6 +902,7 @@ export default function PlatformWorkspace() {
               </div>
             </form>
 
+            {noteError&&<p role="alert" className="px-4 text-sm text-red-700">{noteError}</p>}
             {/* Notes Stream */}
             <div className="flex-1 overflow-y-auto p-4 space-y-3">
               {keepNotes.map(note => (
@@ -952,7 +912,7 @@ export default function PlatformWorkspace() {
                       {note.tag}
                     </span>
                     <button
-                      onClick={() => handleDeleteKeepNote(note.id)}
+                      aria-label={note.title+' 메모 삭제'} onClick={() => handleDeleteKeepNote(note.id)}
                       className="p-1 rounded text-slate-400 hover:text-rose-600 opacity-0 group-hover:opacity-100 transition-opacity"
                     >
                       <Trash2 className="w-3.5 h-3.5" />
@@ -978,8 +938,8 @@ export default function PlatformWorkspace() {
                   <Zap className="w-4 h-4" />
                 </div>
                 <div>
-                  <h3 className="text-base font-bold text-slate-900">ISO Enterprise Add-on 마켓플레이스</h3>
-                  <p className="text-xs text-slate-400">외부 공인 기관 및 전자서명 시스템 실시간 연동</p>
+                  <h3 className="text-base font-bold text-slate-900">기능 바로가기</h3>
+                  <p className="text-xs text-slate-400">회사 업무에 필요한 화면을 바로 엽니다.</p>
                 </div>
               </div>
               <button onClick={() => setIsAddonModalOpen(false)} className="p-1 rounded-lg text-slate-400 hover:bg-slate-100">
@@ -988,28 +948,7 @@ export default function PlatformWorkspace() {
             </div>
 
             <div className="space-y-3">
-              {addons.map(item => (
-                <div key={item.id} className="p-3.5 rounded-xl border border-slate-200/90 flex items-center justify-between hover:border-blue-400 transition-colors">
-                  <div className="flex items-center gap-3 pr-2">
-                    <span className="text-2xl">{item.icon}</span>
-                    <div>
-                      <div className="font-bold text-xs sm:text-sm text-slate-900">{item.name}</div>
-                      <div className="text-xs text-slate-400 mt-0.5 leading-snug">{item.desc}</div>
-                    </div>
-                  </div>
-
-                  <button
-                    onClick={() => handleToggleAddon(item.id)}
-                    className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all shrink-0 ${
-                      item.active
-                        ? 'bg-emerald-50 text-emerald-700 border border-emerald-300 hover:bg-emerald-100'
-                        : 'bg-slate-100 text-slate-600 hover:bg-blue-50 hover:text-blue-700'
-                    }`}
-                  >
-                    {item.active ? '✓ 활성화됨' : '설치 및 연동'}
-                  </button>
-                </div>
-              ))}
+              {shortcuts.map(([nav,name,description])=><button type="button" key={nav} onClick={()=>{setIsAddonModalOpen(false);setActiveNav(nav);}} className="w-full p-3 text-left rounded-lg border border-slate-200 hover:bg-blue-50"><strong className="block text-sm">{name} →</strong><span className="text-xs text-slate-500">{description}</span></button>)}
             </div>
 
             <div className="pt-2 border-t flex justify-end">
@@ -1052,7 +991,9 @@ export default function PlatformWorkspace() {
         onClose={() => {
           setIsEditorOpen(false);
           setActiveDoc(null);
+          if(pathname==='/documents/iso'&&searchParams.has('document')){const p=new URLSearchParams(searchParams);p.delete('document');router.replace(pathname+(p.size?'?'+p:''),{scroll:false});}
         }}
+        readOnly={isCloudMode&&memberPortal.context?.companies.find(c=>c.id===currentCompany?.id)?.canEdit!==true}
         onSave={handleSaveEditor}
         onUpdateDocument={handleUpdateDocument}
         onToggleChecklist={handleToggleChecklist}
@@ -1060,6 +1001,7 @@ export default function PlatformWorkspace() {
       />
 
       <AddDocumentModal
+        isReady={documentStore.ready}
         isOpen={isAddModalOpen}
         onClose={() => setIsAddModalOpen(false)}
         onAddDocument={handleAddDocument}

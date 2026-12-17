@@ -1,5 +1,6 @@
 'use client';
 import ModalLayer from './ui/ModalLayer';
+import {usePathname} from 'next/navigation';
 
 import React, { useState, useRef, useEffect } from 'react';
 import {
@@ -54,12 +55,11 @@ export default function Header({
   const [isAppsDropdownOpen, setIsAppsDropdownOpen] = useState(false);
   const [isUserMenuOpen, setIsUserMenuOpen] = useState(false);
   const [isHelpModalOpen, setIsHelpModalOpen] = useState(false);
-  const [isSettingsModalOpen, setIsSettingsModalOpen] = useState(false);
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
+  const pathname=usePathname();
   const { profile, logout, switchDemoRole, isDemoMode } = useAuth();
 
   // Settings State
-  const [alertThreshold, setAlertThreshold] = useState('30');
 
   const dropdownRef = useRef(null);
   const appsRef = useRef(null);
@@ -146,7 +146,7 @@ export default function Header({
         {/* Gemini / AI Assistant Sparkle Button */}
         <button
           onClick={onToggleAiPanel}
-          title="Gemini AI 규격 어시스턴트"
+          title="써티멘토 AI 멘토"
           className={`p-2.5 rounded-full transition-all ${
             isAiPanelOpen
               ? 'bg-purple-100 text-purple-700 ring-2 ring-purple-400'
@@ -160,22 +160,22 @@ export default function Header({
         <button
           onClick={() => setIsHelpModalOpen(true)}
           title="지원 및 고객센터"
-          className="p-2.5 rounded-full hover:bg-slate-200/70 text-slate-600 transition-colors"
+          className="platform-header-action p-2.5 rounded-full hover:bg-slate-200/70 text-slate-600 transition-colors"
         >
           <HelpCircle className="w-5 h-5" />
         </button>
 
         {/* Settings Icon -> Opens Settings Modal */}
         <button
-          onClick={() => setIsSettingsModalOpen(true)}
-          title="환경설정 및 알림 기준"
-          className="p-2.5 rounded-full hover:bg-slate-200/70 text-slate-600 transition-colors"
+          onClick={() => onSelectNav?.('settings')}
+          title="회사·계정 설정"
+          className="platform-header-action p-2.5 rounded-full hover:bg-slate-200/70 text-slate-600 transition-colors"
         >
           <Settings className="w-5 h-5" />
         </button>
 
         {/* Google 9-Dots Apps Icon -> Opens Apps Dropdown */}
-        <div className="relative" ref={appsRef}>
+        <div className="relative platform-header-action" ref={appsRef}>
           <button
             onClick={() => setIsAppsDropdownOpen(!isAppsDropdownOpen)}
             title="써티멘토 도구"
@@ -189,85 +189,9 @@ export default function Header({
               <div className="text-xs font-bold text-slate-500 mb-3 uppercase tracking-wider">
                 써티멘토 서비스
               </div>
-              <div className="grid grid-cols-3 gap-3 text-center">
-                <div
-                  onClick={() => {
-                    setIsAppsDropdownOpen(false);
-                    onSelectNav && onSelectNav('drive');
-                  }}
-                  className="p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer transition-colors flex flex-col items-center"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-lg mb-1">
-                    📁
-                  </div>
-                  <span className="text-xs font-semibold text-slate-800">AI 드라이브</span>
-                </div>
-
-                <div
-                  onClick={() => {
-                    setIsAppsDropdownOpen(false);
-                    onSelectNav && onSelectNav('radar');
-                  }}
-                  className="p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer transition-colors flex flex-col items-center"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center font-bold text-lg mb-1">
-                    🧭
-                  </div>
-                  <span className="text-xs font-semibold text-slate-800">만기 레이더</span>
-                </div>
-
-                <div
-                  onClick={() => {
-                    setIsAppsDropdownOpen(false);
-                    onSelectNav && onSelectNav('dashboard');
-                  }}
-                  className="p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer transition-colors flex flex-col items-center"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-purple-100 text-purple-600 flex items-center justify-center font-bold text-lg mb-1">
-                    📊
-                  </div>
-                  <span className="text-xs font-semibold text-slate-800">심사 대시보드</span>
-                </div>
-
-                <div
-                  onClick={() => {
-                    setIsAppsDropdownOpen(false);
-                    onToggleAiPanel();
-                  }}
-                  className="p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer transition-colors flex flex-col items-center"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold text-lg mb-1">
-                    🤖
-                  </div>
-                  <span className="text-xs font-semibold text-slate-800">AI 어시스턴트</span>
-                </div>
-
-                <div
-                  onClick={() => {
-                    setIsAppsDropdownOpen(false);
-                    alert('KOITA 한국산업기술진흥협회 연구개발지원시스템 연동 포털로 이동합니다.');
-                  }}
-                  className="p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer transition-colors flex flex-col items-center"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold text-lg mb-1">
-                    🔬
-                  </div>
-                  <span className="text-xs font-semibold text-slate-800">연구소 포털</span>
-                </div>
-
-                <div
-                  onClick={() => {
-                    setIsAppsDropdownOpen(false);
-                    alert('KAB 한국인정지원센터 공식 인증서 조회 시스템으로 이동합니다.');
-                  }}
-                  className="p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer transition-colors flex flex-col items-center"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center font-bold text-lg mb-1">
-                    🏆
-                  </div>
-                  <span className="text-xs font-semibold text-slate-800">KAB 인증조회</span>
-                </div>
-              </div>
+              <div className="grid grid-cols-3 gap-3 text-center">{[
+                ['drive','회사 문서함','📁'],['radar','유효기간·리스크','🧭'],['dashboard',enterprise?'우리 회사 준비':'내 업무','📋'],['mentor','AI 멘토','✨'],['certification_library','인증 자료실','📚'],['certification_application','인증 신청 안내','🏷️']
+              ].map(([nav,label,icon])=><button key={nav} type="button" onClick={()=>{setIsAppsDropdownOpen(false);if(nav==='mentor')onToggleAiPanel();else onSelectNav(nav);}} className="p-2.5 rounded-xl hover:bg-slate-50 flex flex-col items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-500"><span aria-hidden="true" className="w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-lg mb-1">{icon}</span><span className="text-xs font-semibold text-slate-800">{label}</span></button>)}</div>
             </div>
           )}
         </div>
@@ -405,32 +329,14 @@ export default function Header({
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
                 <HelpCircle className="w-5 h-5 text-blue-600" />
-                <span>써티멘토 고객지원 및 심사 핫라인</span>
+                <span>써티멘토 이용 안내</span>
               </h3>
               <button onClick={() => setIsHelpModalOpen(false)} className="p-1 rounded-lg text-slate-400 hover:bg-slate-100">
                 <X className="w-5 h-5" />
               </button>
             </div>
 
-            <div className="space-y-3 text-xs text-slate-700">
-              <div className="p-3.5 rounded-xl bg-blue-50 border border-blue-200 space-y-1">
-                <span className="font-bold text-blue-900 block">📞 사후심사 긴급 핫라인 (전담 선임심사원 배정)</span>
-                <p className="text-blue-800">평일 09:00 ~ 18:00 (점심시간 12:00~13:00 제외) | 직통: 02-555-8942</p>
-              </div>
-
-              <div className="space-y-2">
-                <div className="font-bold text-slate-900">자주 묻는 질문 (FAQ)</div>
-                <div className="p-2.5 rounded-lg border border-slate-200 space-y-1">
-                  <div className="font-semibold text-slate-800">Q. D-Day 만기 알림 기준은 어떻게 산정되나요?</div>
-                  <div className="text-slate-500">A. ISO 9001/14001 인증 만료일 기준 90일 전 Warning, 30일 전 Critical 상태로 자동 전환됩니다.</div>
-                </div>
-                <div className="p-2.5 rounded-lg border border-slate-200 space-y-1">
-                  <div className="font-semibold text-slate-800">Q. 연구원 변경 시 KOITA 신고 기한은?</div>
-                  <div className="text-slate-500">A. 변경일로부터 14일 이내 필수이며, 미신고 시 연구소 인정 취소 및 세액공제 추징 리스크가 발생합니다.</div>
-                </div>
-              </div>
-            </div>
-
+            <div className="space-y-4 text-xs text-slate-600 leading-relaxed"><p>기업회원은 회사 자료를 모으고 인증 추천·서류 준비를 이어갑니다. 컨설턴트는 거래처별 프로젝트와 업무를 관리합니다.</p><ol className="list-decimal pl-4 space-y-2"><li>상단에서 작업할 회사를 선택합니다.</li><li>인증 자료실에서 준비 방법을 확인하고 원본 서류를 올립니다.</li><li>프로젝트에서 제출 항목과 작성 내용을 연결하고 저장합니다.</li><li>내 업무·인증 관리에서 저장한 준비 목록과 일정을 확인합니다.</li></ol><p>AI 추천과 내부 준비 현황은 공식 신청·심사·인증 결과를 의미하지 않습니다.</p><div className="flex gap-2"><button className="px-3 py-2 border rounded-lg" onClick={()=>{setIsHelpModalOpen(false);onSelectNav('dashboard');}}>내 업무 열기</button><button className="px-3 py-2 border rounded-lg" onClick={()=>{setIsHelpModalOpen(false);onSelectNav('certification_library');}}>인증 자료실 열기</button></div></div>
             <div className="pt-2 flex justify-end">
               <button
                 onClick={() => setIsHelpModalOpen(false)}
@@ -443,67 +349,8 @@ export default function Header({
         </ModalLayer>
       )}
 
-      {/* 5. Settings Modal */}
-      {isSettingsModalOpen && (
-        <ModalLayer onClose={() => setIsSettingsModalOpen(false)} className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4 animate-fade-in">
-          <div className="bg-white w-full max-w-lg rounded-2xl shadow-2xl border border-slate-200 p-6 space-y-5 animate-scale-up">
-            <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-              <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
-                <Settings className="w-5 h-5 text-slate-700" />
-                <span>환경설정 및 알림 정책</span>
-              </h3>
-              <button onClick={() => setIsSettingsModalOpen(false)} className="p-1 rounded-lg text-slate-400 hover:bg-slate-100">
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-
-            <div className="space-y-4 text-xs">
-              <div className="space-y-1.5">
-                <label className="font-bold text-slate-800 block">만기 긴급 알림 임계일수</label>
-                <select
-                  value={alertThreshold}
-                  onChange={(e) => setAlertThreshold(e.target.value)}
-                  className="w-full p-2.5 rounded-xl border border-slate-200 bg-slate-50 font-semibold text-slate-800"
-                >
-                  <option value="15">만기 15일 전 (초긴급 집중 관리)</option>
-                  <option value="30">만기 30일 전 (권장 표준값)</option>
-                  <option value="60">만기 60일 전 (공공조달 및 사전심의 대비)</option>
-                  <option value="90">만기 90일 전 (종합 갱신 로드맵)</option>
-                </select>
-              </div>
-
-              <div className="space-y-1.5">
-                <label className="font-bold text-slate-800 block">문서 저장 위치</label>
-                <div className="p-3 rounded-xl border border-slate-200 bg-slate-50">
-                  <div className="font-bold text-slate-800">{isCloudMode ? 'Supabase' : '이 브라우저'}</div>
-                  <div className="text-[11px] text-slate-500">편집기의 저장 버튼으로 변경 내용을 저장합니다.</div>
-                </div>
-              </div>
-            </div>
-
-            <div className="pt-2 flex justify-end gap-2">
-              <button
-                onClick={() => setIsSettingsModalOpen(false)}
-                className="px-4 py-2 border border-slate-200 text-slate-700 font-bold text-xs rounded-lg hover:bg-slate-100 transition-colors"
-              >
-                취소
-              </button>
-              <button
-                onClick={() => {
-                  setIsSettingsModalOpen(false);
-                  alert('설정이 성공적으로 저장되었습니다.');
-                }}
-                className="px-4 py-2 bg-blue-600 text-white font-bold text-xs rounded-lg hover:bg-blue-700 transition-colors"
-              >
-                설정 저장
-              </button>
-            </div>
-          </div>
-        </ModalLayer>
-      )}
-
-      {/* 5. Auth & Membership Modal */}
       <AuthModal
+        adminOnly={pathname==='/admin'||pathname.startsWith('/admin/')}
         isOpen={isAuthModalOpen}
         onClose={() => setIsAuthModalOpen(false)}
       />

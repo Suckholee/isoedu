@@ -1,12 +1,16 @@
 'use client';
 import ModalLayer from './ui/ModalLayer';
+import {useAuth} from '../context/AuthContext';
+import {scheduleDayDifference} from '../lib/scheduleDates.mjs';
 
 import Button from './ui/Button';
 import React, { useState, useEffect } from 'react';
 import { X, Plus, FileText, Check, BookOpen, GitPullRequest, ClipboardCheck } from 'lucide-react';
 import { HIERARCHY_LEVELS, CERTIFICATION_CATEGORIES } from '../lib/mockData';
 
-export default function AddDocumentModal({ isOpen, onClose, onAddDocument, currentCompany, initialLevel }) {
+export default function AddDocumentModal({ isOpen, onClose, onAddDocument, currentCompany, initialLevel, isReady=true }) {
+  const {profile}=useAuth();
+  const [error,setError]=useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     title: '',
@@ -14,8 +18,8 @@ export default function AddDocumentModal({ isOpen, onClose, onAddDocument, curre
     certificationCode: 'ISO_9001',
     hierarchyLevel: 'LEVEL_2',
     clauseNumber: '',
-    department: '품질경영팀',
-    author: '김준호',
+    department: '',
+    author: '',
     expiryDate: '',
     penaltyRisk: '',
     summary: '',
@@ -66,32 +70,35 @@ export default function AddDocumentModal({ isOpen, onClose, onAddDocument, curre
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (isSubmitting) return;
+    if (isSubmitting || !isReady) return;
     if (!formData.title.trim() || !formData.code.trim()) {
-      alert('문서 제목과 문서 코드를 입력해주세요.');
+      setError('문서 제목과 문서 코드를 입력해 주세요.');
       return;
     }
 
+    if(!currentCompany?.id){setError('문서를 저장할 회사를 선택해 주세요.');return;}
+    setError('');
     const newDoc = {
       id: `doc-${Date.now()}`,
-      companyId: currentCompany?.id || 'comp-1',
+      companyId: currentCompany.id,
       title: formData.title,
       code: formData.code.toUpperCase(),
       standards: [formData.certificationCode],
       hierarchyLevel: formData.hierarchyLevel,
       clauseNumber: formData.clauseNumber || '표준 조항',
-      department: formData.department || '품질경영팀',
-      author: formData.author || '담당자',
+      department: formData.department || '',
+      author: profile?.fullName || '',
       version: 'v1.0',
       revisionNo: 'Rev. 1.0',
       status: 'DRAFT',
-      docStatus: '승인 대기',
+      docStatus: '초안 작성 중',
+      reviewStatus: 'DRAFT',
       expiryDate: formData.expiryDate || null,
-      dDay: formData.expiryDate ? Math.round((new Date(`${formData.expiryDate}T00:00:00`) - new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate())) / 86400000) : null,
-      penaltyRisk: formData.penaltyRisk || '만기 미갱신 시 심사 지적 및 규격 불일치 리스크',
+      dDay: scheduleDayDifference(formData.expiryDate),
+      penaltyRisk: formData.penaltyRisk || '',
       summary: formData.summary || '신규 등록된 ISO 규격 관리 문서입니다.',
       checklist: [
-        { text: '최신 표준 규격 요구사항 대조 완료', done: true },
+        { text: '최신 표준 규격 요구사항 대조', done: false },
         { text: '담당 부서장 검토 및 승인 서명', done: false },
         { text: '관련 실무자 교육 및 사내 공지', done: false },
       ],
@@ -104,8 +111,8 @@ export default function AddDocumentModal({ isOpen, onClose, onAddDocument, curre
     setIsSubmitting(true);
     try {
       const saved = await onAddDocument(newDoc);
-      if (saved) onClose();
-    } finally { setIsSubmitting(false); }
+      if (saved) onClose();else setError('문서를 저장하지 못했습니다. 입력은 유지됩니다.');
+    } catch(e){setError(e.message||'문서를 저장하지 못했습니다.');}finally { setIsSubmitting(false); }
   };
 
   return (
@@ -122,6 +129,7 @@ export default function AddDocumentModal({ isOpen, onClose, onAddDocument, curre
           </button>
         </div>
 
+        {error&&<p role="alert" className="px-6 pt-3 text-sm text-red-700">{error}</p>}
         <form onSubmit={handleSubmit} className="p-6 space-y-4 text-xs sm:text-sm max-h-[80vh] overflow-y-auto">
           
           <div>
@@ -131,7 +139,7 @@ export default function AddDocumentModal({ isOpen, onClose, onAddDocument, curre
               required
               value={formData.title}
               onChange={(e) => setFormData({ ...formData, title: e.target.value })}
-              placeholder="예: 내부심사 관리 절차서, 작업안전 지침서"
+              aria-label="문서명" placeholder="예: 내부심사 관리 절차서, 작업안전 지침서"
               className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-hidden"
             />
           </div>
@@ -144,7 +152,7 @@ export default function AddDocumentModal({ isOpen, onClose, onAddDocument, curre
                 required
                 value={formData.code}
                 onChange={(e) => setFormData({ ...formData, code: e.target.value })}
-                placeholder="예: QM-05, QMS-P-003"
+                aria-label="문서 코드" placeholder="예: QM-05, QMS-P-003"
                 className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:outline-hidden font-mono uppercase"
               />
             </div>
@@ -243,11 +251,11 @@ export default function AddDocumentModal({ isOpen, onClose, onAddDocument, curre
               취소
             </button>
             <Button
-              type="submit" disabled={isSubmitting}
+              type="submit" disabled={isSubmitting||!isReady}
               className="transition-all flex items-center gap-1.5"
             >
               <Plus className="w-4 h-4" />
-              <span>문서 등록 완료</span>
+              <span>{!isReady?'회사 문서를 불러오는 중…':isSubmitting?'저장 중…':'초안 문서 저장'}</span>
             </Button>
           </div>
 

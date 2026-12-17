@@ -29,9 +29,10 @@ export function growthTaskPayload(draft,{userId,companyId,assignee='나',origin}
  const steps=program?[program.action==='prepare'?'회사 정보와 신청 조건 대조':'관심 공고의 지원 조건 확인','공식 원문에서 최신 모집 기간 확인',...program.requiredDocuments.map(name=>`제출 요건 확인 · ${name}`),'필요 서류와 준비 일정 정리']:INTERESTS[data.interest].steps;
  return {id:data.id,created_by:userId,company_id:companyId,title:(program?`${program.action==='prepare'?'지원사업 준비':'관심사업'} · ${program.title}`:`${INTERESTS[data.interest].label} · ${data.companyName} 준비 방향 확인`).slice(0,180),status:'todo',assignee:assignee.slice(0,80),due_date:null,official_due_date:null,notes:INTAKE_PREFIX+JSON.stringify(data),source_url:program?.sourceUrl||new URL('/',origin).href,checklist:steps.map((text,i)=>({id:String(i),text,done:false}))};
 }
+function sameMentorPreparation(left,right){try{const a=JSON.parse(left),b=JSON.parse(right);return a?.kind==='main-mentor-plan'&&b?.kind===a.kind&&typeof a.requestId==='string'&&a.requestId===b.requestId&&a.text===b.text&&JSON.stringify(a.cards)===JSON.stringify(b.cards);}catch{return false;}}
 export async function saveGrowthTask(client,payload){
  const result=await client.from('work_tasks').insert(payload).select().single();
  if(!result.error)return result.data;
- if(result.error.code==='23505'){const existing=await client.from('work_tasks').select('*').eq('id',payload.id).eq('created_by',payload.created_by).single();if(!existing.error&&existing.data.company_id===payload.company_id&&existing.data.notes===payload.notes)return existing.data;}
+ if(result.error.code==='23505'){const existing=await client.from('work_tasks').select('*').eq('id',payload.id).eq('created_by',payload.created_by).single();if(!existing.error&&existing.data.company_id===payload.company_id&&(existing.data.notes===payload.notes||sameMentorPreparation(existing.data.notes,payload.notes)))return existing.data;}
  throw Error('준비 정보를 저장하지 못했습니다. 입력 내용은 유지됩니다. 로그인과 회사 권한을 확인한 뒤 다시 시도해 주세요.');
 }

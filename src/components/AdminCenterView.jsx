@@ -5083,7 +5083,7 @@ export default function AdminCenterView({
         </ModalLayer>
       )}
 
-      <AuthModal isOpen={authModalOpen} onClose={() => setAuthModalOpen(false)} />
+      <AuthModal adminOnly isOpen={authModalOpen} onClose={() => setAuthModalOpen(false)} />
     </div>
   );
 }

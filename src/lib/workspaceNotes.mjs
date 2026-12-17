@@ -1,0 +1,3 @@
+export const workspaceNotesKey=(actor,company)=>'certimento_notes_v1/'+encodeURIComponent(actor||'guest')+'/'+encodeURIComponent(company||'all');
+export function readWorkspaceNotes(storage,key){const raw=storage.getItem(key);if(!raw)return [];const d=JSON.parse(raw);if(!Array.isArray(d)||!d.every(n=>typeof n.id==='string'&&typeof n.title==='string'&&typeof n.content==='string'))throw Error('저장된 메모를 읽지 못했습니다. 원래 자료는 유지했습니다.');return d;}
+export function changeWorkspaceNotes(storage,key,change){const next=change(readWorkspaceNotes(storage,key));if(next.length>100)throw Error('이 회사의 개인 메모는 최대 100개까지 보관할 수 있습니다.');storage.setItem(key,JSON.stringify(next));return next;}

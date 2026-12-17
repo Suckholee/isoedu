@@ -1,8 +1,14 @@
 import {parsePreparationPath} from './preparationRoutes.mjs';
 export const NAV_PATHS = Object.freeze({
- dashboard:'/dashboard', second_brain:'/second-brain', business_plan_analysis:'/business-plan-analysis', business_plan:'/business-plan', curation:'/certification-curation', certification_library:'/certification-library', compliance:'/certifications', drive:'/documents', schedule:'/audit-schedule',
+ dashboard:'/dashboard', second_brain:'/second-brain', business_plan:'/business-plan', business_plan_analysis:'/business-plan-analysis', curation:'/certification-curation', certification_library:'/certification-library', compliance:'/certifications', drive:'/documents', schedule:'/audit-schedule',
+ certification_application:'/certification-application',
  radar:'/risks', notifications:'/notifications', gov_programs:'/government-programs', admin:'/admin', agent_schedules:'/agent-schedules', reports:'/reports', settings:'/settings', workspace:'/workspaces', project:'/projects',
 });
+export const CERTIFICATION_NAV = [
+ ['curation', '인증 추천'],
+ ['compliance', '인증 관리'],
+ ['certification_application', '인증 신청'],
+];
 export function navFromPath(pathname) { return Object.entries(NAV_PATHS).find(([,path])=>pathname===path||pathname.startsWith(`${path}/`))?.[0] || null; }
 export function validPlatformPath(section, detail=[]) {
  const nav=navFromPath(`/${section}`);

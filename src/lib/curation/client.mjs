@@ -1,5 +1,7 @@
 import {normalizeProfile,curateCertifications} from './engine.mjs';
 import {CURATION_VERSION} from './catalog.mjs';
+export const GUEST_CERTIFICATION_PROFILE = Object.freeze({ id: 'guest-certifications', name: '' });
+
 export function createCurationClient({cloud=true,storage,fetcher=fetch}){
  const key=id=>'honestone_curation_v1:'+id;
  async function call(url,options){const response=await fetcher(url,{credentials:'same-origin',cache:'no-store',...options});let data;try{data=await response.json();}catch{throw Error('저장소 응답을 확인하지 못했습니다.');}if(!response.ok)throw Object.assign(Error(data.error||'요청에 실패했습니다.'),{status:response.status});return data;}

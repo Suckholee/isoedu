@@ -754,7 +754,7 @@ export default function ProjectDetailView({
                             {doc.author || '담당자'} / {doc.approver || '대표'}
                           </td>
                           <td className="py-3 px-2 text-right whitespace-nowrap">
-                            <button className="text-blue-600 hover:underline font-bold text-xs">
+                            <button onClick={()=>onOpenDetail(doc)} className="text-blue-600 hover:underline font-bold text-xs">
                               열람 / 수정 →
                             </button>
                           </td>

@@ -1,9 +1,12 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { ArrowLeft, BookOpen, ChevronDown, ChevronRight, ClipboardList, ExternalLink, FileText, Search } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { certificationApplication } from '../lib/curation/application.mjs';
+import { platformHref } from '../lib/platformRoutes.mjs';
 import AuthModal from './AuthModal';
 import styles from './CertificationLibrary.module.css';
 
@@ -13,7 +16,7 @@ const matches = (guide, query) => normalize(
   [guide.id.replaceAll('_', ' '), guide.name, guide.type, guide.summary, guide.audience].join(' ')
 ).includes(normalize(query));
 
-export default function CertificationLibrary() {
+export default function CertificationLibrary({ publicPreview = false }) {
   const { user, isLoading } = useAuth();
   const [authOpen, setAuthOpen] = useState(false);
   const pathname = usePathname();
@@ -24,7 +27,7 @@ export default function CertificationLibrary() {
   const [query, setQuery] = useState('');
   const [attempt, setAttempt] = useState(0);
   const [result, setResult] = useState(null);
-  const accountId = user?.id;
+  const accountId = publicPreview ? 'public' : user?.id;
   const pageRef = useRef(null);
   const previousGuide = useRef(selectedId);
 
@@ -43,7 +46,7 @@ export default function CertificationLibrary() {
     const controller = new AbortController();
     async function load() {
       try {
-        const response = await fetch('/api/certification-library', { signal: controller.signal, cache: 'no-store' });
+        const response = await fetch(publicPreview ? '/api/certification-library?scope=public' : '/api/certification-library', { signal: controller.signal, cache: 'no-store' });
         const data = await response.json();
         if (!response.ok || !Array.isArray(data.guides)) {
           throw new Error(data.error || '자료를 불러오지 못했습니다.');
@@ -55,7 +58,7 @@ export default function CertificationLibrary() {
     }
     load();
     return () => controller.abort();
-  }, [accountId, attempt]);
+  }, [accountId, attempt, publicPreview]);
 
   function updateSearch(patch, method = 'push') {
     const next = new URLSearchParams(search);
@@ -82,7 +85,7 @@ export default function CertificationLibrary() {
           <span className={styles.headingIcon}><BookOpen size={22} aria-hidden="true" /></span>
           <div><h1>인증 자료실</h1><p>국내외 인증의 준비 절차와 서류를 찾아보세요.</p></div>
         </div>
-        <span className={styles.free}>회원 무료</span>
+        <span className={styles.free}>{publicPreview ? '공개 가이드' : '회원 무료'}</span>
       </header>
       {isLoading && !accountId ? <p className={styles.state} role="status">로그인 상태를 확인하고 있습니다.</p>
         : !accountId ? <div className={styles.state}>
@@ -162,6 +165,7 @@ function Guide({ guide }) {
         <a href={guide.source.url} target="_blank" rel="noreferrer">
           {guide.source.name} <ExternalLink size={14} aria-hidden="true" />
         </a>
+        {certificationApplication(guide.id) && <Link href={platformHref('certification_application', '', { applicationCertification: guide.id })}>신청 안내 보기 <ChevronRight size={14} aria-hidden="true" /></Link>}
       </section>
     </>
   );

@@ -34,7 +34,7 @@ export default function VentureConversation({row,content,canEdit,busy,onBusy,onR
    <label htmlFor={`answer-${row.id}`}>AI에게 답변하거나 수정 요청</label>
    <textarea id={`answer-${row.id}`} rows={3} maxLength={4000} value={answer} onChange={e=>{setAnswer(e.target.value);pending.current=null;}} disabled={!!busy||!canEdit} placeholder="답변을 적어 주세요. 모르는 내용은 모른다고 알려주셔도 됩니다." onKeyDown={e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'&&!e.nativeEvent.isComposing){e.preventDefault();send();}}}/>
    <div><button type="button" disabled={!!busy||!canEdit} onClick={()=>send('현재 사업계획서에서 가장 먼저 확인할 부족한 정보를 한두 가지 질문해 주세요. 아직 본문은 수정하지 마세요.')}>부족한 정보 물어보기</button><button type="submit" disabled={!!busy||!canEdit||!answer.trim()}>답변 보내기</button></div>
-   <small>답변·현재 본문은 OpenAI에 전달됩니다. 대화는 보관되며 본문은 검토 후 저장됩니다.</small>
+   <small>답변·현재 본문은 연결된 Google Gemini 또는 OpenAI에 전달됩니다. 대화는 보관되며 본문은 검토 후 저장됩니다.</small>
   </form>
  </aside>;
 }

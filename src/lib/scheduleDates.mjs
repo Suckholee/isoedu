@@ -1,0 +1,3 @@
+import {taskToday,validTaskDate} from './workTaskDates.mjs';
+export function scheduleDayDifference(value,now=new Date()){return value&&validTaskDate(value)?Math.round((Date.parse(value+'T00:00:00Z')-Date.parse(taskToday(now)+'T00:00:00Z'))/86400000):null;}
+export function scheduleMonthGrid(year,month){const first=new Date(Date.UTC(year,month,1)),start=new Date(first);start.setUTCDate(1-first.getUTCDay());const count=Math.ceil((first.getUTCDay()+new Date(Date.UTC(year,month+1,0)).getUTCDate())/7)*7;return Array.from({length:count},(_,i)=>{const d=new Date(start);d.setUTCDate(start.getUTCDate()+i);return {iso:d.toISOString().slice(0,10),day:d.getUTCDate(),inMonth:d.getUTCMonth()===month};});}

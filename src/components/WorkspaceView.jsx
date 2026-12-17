@@ -18,8 +18,11 @@ import {
   Sparkles
 } from 'lucide-react';
 import { WORKSPACES_DATA } from '../lib/mockData';
+import {isCloudMode} from '../lib/dataConfig';
+import CompanySpacesView from './CompanySpacesView';
 
-export default function WorkspaceView({ onResetData }) {
+export default function WorkspaceView(props){return isCloudMode?<CompanySpacesView {...props}/>:<DemoWorkspaceView {...props}/>;}
+function DemoWorkspaceView({ onResetData }) {
   const [workspaces, setWorkspaces] = useState(WORKSPACES_DATA);
   const [isResetModalOpen, setIsResetModalOpen] = useState(false);
   const [isResetting, setIsResetting] = useState(false);

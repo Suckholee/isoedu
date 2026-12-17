@@ -42,6 +42,7 @@ export function useDocuments({ companyId, userId, enabled }) {
         if (scope.current !== key) return;
         store.current = { key, documents, ready: true };
         setSnapshot(store.current);
+        setError(null);
       }).catch(err => { if (scope.current === key) setError(err.message); });
     };
     window.addEventListener('honestone:documents-saved', refresh);

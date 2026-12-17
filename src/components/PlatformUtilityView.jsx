@@ -1,6 +1,8 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import {taskToday,validTaskDate} from '../lib/workTaskDates.mjs';
+import {scheduleMonthGrid,scheduleDayDifference} from '../lib/scheduleDates.mjs';
+import React, { useMemo, useState, useEffect } from 'react';
 import {
   Calendar as CalendarIcon,
   ChevronLeft,
@@ -20,10 +22,10 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import AuthModal from './AuthModal';
+import SocialLoginButtons from './SocialLoginButtons';
 import CompanyTeamPanel from './CompanyTeamPanel';
 import ConsultantTeamPanel from './meeting/ConsultantTeamPanel';
 import CrmImportPanel from './meeting/CrmImportPanel';
-import SocialLoginButtons from './SocialLoginButtons';
 import Button from './ui/Button';
 import { isCloudMode } from '../lib/dataConfig';
 import { ISO_STANDARDS_INFO } from '../lib/isoRequirementsData';
@@ -41,54 +43,13 @@ function parseIsoDate(dateStr) {
   if (!dateStr || typeof dateStr !== 'string') return null;
   const clean = dateStr.trim().slice(0, 10);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(clean)) return null;
-  const d = new Date(`${clean}T00:00:00`);
+  if(!validTaskDate(clean))return null;
+  const d = new Date(`${clean}T12:00:00Z`);
   return Number.isNaN(d.getTime()) ? null : d;
 }
 
-function calcDDay(dateStr) {
-  const d = parseIsoDate(dateStr);
-  if (!d) return null;
-  const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  return Math.round((d.getTime() - today.getTime()) / 86400000);
-}
-
-function buildMonthGrid(year, monthIndex) {
-  const firstDay = new Date(year, monthIndex, 1);
-  const startOffset = firstDay.getDay();
-  const daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
-  const prevMonthDays = new Date(year, monthIndex, 0).getDate();
-  const cells = [];
-
-  for (let i = startOffset - 1; i >= 0; i -= 1) {
-    const dayNum = prevMonthDays - i;
-    const d = new Date(year, monthIndex - 1, dayNum);
-    cells.push({
-      iso: d.toISOString().slice(0, 10),
-      day: dayNum,
-      inMonth: false,
-    });
-  }
-  for (let dayNum = 1; dayNum <= daysInMonth; dayNum += 1) {
-    const m = String(monthIndex + 1).padStart(2, '0');
-    const dayStr = String(dayNum).padStart(2, '0');
-    cells.push({
-      iso: `${year}-${m}-${dayStr}`,
-      day: dayNum,
-      inMonth: true,
-    });
-  }
-  while (cells.length % 7 !== 0) {
-    const nextDay = cells.length - (startOffset + daysInMonth) + 1;
-    const d = new Date(year, monthIndex + 1, nextDay);
-    cells.push({
-      iso: d.toISOString().slice(0, 10),
-      day: d.getDate(),
-      inMonth: false,
-    });
-  }
-  return cells;
-}
+const calcDDay=scheduleDayDifference;
+const buildMonthGrid=scheduleMonthGrid;
 
 export default function PlatformUtilityView({
   view,
@@ -188,13 +149,14 @@ export default function PlatformUtilityView({
     const firstDate =
       activeScheduleProject?.targetDate ||
       scheduleMilestones[0]?.date ||
-      new Date().toISOString().slice(0, 10);
+      taskToday();
     return parseIsoDate(firstDate) || new Date();
   }, [activeScheduleProject, scheduleMilestones]);
 
-  const [calYear, setCalYear] = useState(() => initialCalendarDate.getFullYear());
-  const [calMonth, setCalMonth] = useState(() => initialCalendarDate.getMonth());
+  const [calYear, setCalYear] = useState(() => initialCalendarDate.getUTCFullYear());
+  const [calMonth, setCalMonth] = useState(() => initialCalendarDate.getUTCMonth());
   const [selectedIsoDate, setSelectedIsoDate] = useState('');
+  const [mounted,setMounted]=useState(false);useEffect(()=>setMounted(true),[]);
 
   const monthCells = useMemo(() => buildMonthGrid(calYear, calMonth), [calYear, calMonth]);
   const milestoneByDate = useMemo(() => {
@@ -211,7 +173,7 @@ export default function PlatformUtilityView({
     selectedIsoDate ||
     activeScheduleProject?.targetDate ||
     scheduleMilestones[0]?.date ||
-    new Date().toISOString().slice(0, 10);
+    taskToday();
 
   const selectedDateEvents = milestoneByDate.get(activeDateIso) || [];
   const targetDDay = calcDDay(activeScheduleProject?.targetDate || activeDateIso);
@@ -511,6 +473,8 @@ export default function PlatformUtilityView({
     return filteredNotifications[0] || notificationItems[0] || null;
   }, [filteredNotifications, notificationItems, selectedAlertId]);
 
+  if(view==='schedule'&&!mounted)return <p role="status" className="p-6">일정을 준비하고 있습니다.</p>;
+
   return (
     <div className="platform-dashboard space-y-6" style={{ minWidth: 0 }}>
       {/* ==================================================================== */}
@@ -685,10 +649,10 @@ export default function PlatformUtilityView({
                   <button
                     type="button"
                     onClick={() => {
-                      const now = new Date();
-                      setCalYear(now.getFullYear());
-                      setCalMonth(now.getMonth());
-                      setSelectedIsoDate(now.toISOString().slice(0, 10));
+                      const now=parseIsoDate(taskToday());
+                      setCalYear(now.getUTCFullYear());
+                      setCalMonth(now.getUTCMonth());
+                      setSelectedIsoDate(taskToday());
                     }}
                     className="px-2.5 py-1 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-700 cursor-pointer"
                   >
@@ -721,8 +685,8 @@ export default function PlatformUtilityView({
                             if (!cell.inMonth) {
                               const parsed = parseIsoDate(cell.iso);
                               if (parsed) {
-                                setCalYear(parsed.getFullYear());
-                                setCalMonth(parsed.getMonth());
+                                setCalYear(parsed.getUTCFullYear());
+                                setCalMonth(parsed.getUTCMonth());
                               }
                             }
                           }}
@@ -861,8 +825,8 @@ export default function PlatformUtilityView({
                           setSelectedIsoDate(m.date);
                           const parsed = parseIsoDate(m.date);
                           if (parsed) {
-                            setCalYear(parsed.getFullYear());
-                            setCalMonth(parsed.getMonth());
+                            setCalYear(parsed.getUTCFullYear());
+                            setCalMonth(parsed.getUTCMonth());
                           }
                         }}
                         className={`text-left p-3 rounded-xl border text-xs flex items-center justify-between gap-2 cursor-pointer transition-colors ${
@@ -888,7 +852,7 @@ export default function PlatformUtilityView({
               <div className="bg-white rounded-2xl border border-slate-200/90 shadow-2xs p-6">
                 <div className="flex items-center justify-between mb-5">
                   <h2 className="text-base font-extrabold text-slate-900">심사 · 준비 진행 상태</h2>
-                  <span className="text-xs font-semibold text-blue-600">실시간 연동</span>
+                  <span className="text-xs font-semibold text-blue-600">저장된 진행 정보</span>
                 </div>
 
                 <ol className="space-y-4 relative">
@@ -1455,12 +1419,7 @@ export default function PlatformUtilityView({
               전자발송(이메일·알림톡·SMS) 큐 및 알림 발송 규칙은 관리자 센터의 전자발송 탭에서 설정할 수 있습니다.
             </p>
           </section>
-          {user && isCloudMode && (
-            <section className="platform-card">
-              <h2 className="mb-3">로그인 방식 연결</h2>
-              <SocialLoginButtons link />
-            </section>
-          )}
+          {user && isCloudMode && <section className="platform-card"><h2 className="mb-3">로그인 방식 연결</h2><SocialLoginButtons link/></section>}
           {isCloudMode && (
             <>
 <ConsultantTeamPanel company={currentCompany}/>

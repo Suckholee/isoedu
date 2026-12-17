@@ -17,6 +17,7 @@
     "predev": "npm run prepare:reader"
   },
   "dependencies": {
+    "@h1r-ai/croche": "0.8.0",
     "@ohah/hwpjs": "^0.1.0-rc.10",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.45.6",
@@ -37,6 +38,7 @@
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.5.8",
+    "@h1r-ai/croche-cli": "0.8.0",
     "autoprefixer": "^10.4.20",
     "fake-indexeddb": "^6.2.5",
     "postcss": "^8.4.47",

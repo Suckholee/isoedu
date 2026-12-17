@@ -1,4 +1,10 @@
 {
   "framework": "nextjs",
-  "buildCommand": "npm run build"
+  "buildCommand": "npm run build",
+  "functions": {
+    "src/app/api/main-mentor/route.js": {"regions": ["sin1"]},
+    "src/app/api/auth/access/route.js": {"regions": ["sin1"]},
+    "src/app/api/auth/social-context/route.js": {"regions": ["sin1"]},
+    "src/app/auth/callback/route.js": {"regions": ["sin1"]}
+  }
 }

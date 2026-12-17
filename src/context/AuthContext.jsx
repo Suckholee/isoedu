@@ -4,9 +4,9 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 import { supabase, recordAuditLog } from '../lib/supabaseClient';
 import { isCloudMode } from '../lib/dataConfig.js';
 import { INITIAL_COMPANIES } from '../lib/mockData';
-import {loginErrorMessage} from '../lib/authForm.mjs';
 import { profileErrorMessage } from '../lib/authErrors.mjs';
 import { socialAuthOptions, socialAuthError } from '../lib/socialAuth.mjs';
+import {loginWithEmail,signupWithEmail} from '../lib/emailAuth.mjs';
 
 const AuthContext = createContext(null);
 
@@ -106,18 +106,15 @@ export function AuthProvider({ children }) {
     return () => { mounted = false; generation++; subscription.unsubscribe(); };
   }, [profileReload]);
 
-  const login = async (email, password) => {
+  const login = async (email, password, {adminOnly=false}={}) => {
     setAuthError(null);
     if (isCloudMode) {
       if (!supabase) return { success: false, error: 'Supabase 연결 설정을 확인해 주세요.' };
-      let result;
-      try { result=await supabase.auth.signInWithPassword({ email:email.trim().toLowerCase(), password }); }
-      catch(error){const message=loginErrorMessage(error);setAuthError(message);return {success:false,error:message};}
-      const {error,data}=result;
-      if (error) { const message=loginErrorMessage(error);setAuthError(message); return { success: false, error: message }; }
-      if(!data?.session||!data?.user)return {success:false,error:'로그인 세션을 받지 못했습니다. 다시 시도해 주세요.'};
-      setUser(data.user);
+      const result=await loginWithEmail(supabase,email,password);
+      if(!result.success){setAuthError(result.error);return result;}
+      setUser(result.user);
       setProfileReload(value=>value+1);
+      if(adminOnly){try{const r=await fetch('/api/auth/access?audience=admin',{cache:'no-store',signal:AbortSignal.timeout(15000)});const access=await r.json();if(!r.ok||!access.admin)return {success:false,error:access.error||'관리자 권한이 있는 계정으로 로그인해 주세요.'};}catch{return {success:false,error:'관리자 권한을 확인하지 못했습니다. 다시 시도해 주세요.'};}}
       setAuditWarning(null);
       recordAuditLog({ actionType: 'LOGIN' }).catch(() => setAuditWarning('로그인 기록을 저장하지 못했습니다. 서버 설정 확인이 필요합니다.'));
       return { success: true };
@@ -129,24 +126,22 @@ export function AuthProvider({ children }) {
     return { success: true };
   };
 
-  const startSocial = async (provider, link = false) => {
+  const startSocial = async (provider, link = false, {memberType,next}={}) => {
     if (!isCloudMode || !supabase) return { success: false, error: '클라우드 로그인 연결 설정을 확인해 주세요.' };
     if (link && !user) return { success: false, error: '먼저 기존 이메일 계정으로 로그인해 주세요.' };
     try {
-      const options = socialAuthOptions(provider, window.location);
+      const options = socialAuthOptions(provider, window.location,{next});
+      const pending=await fetch('/api/auth/social-context',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({next:new URL(options.options.redirectTo).searchParams.get('next'),memberType,link}),signal:AbortSignal.timeout(15000)});
+      if(!pending.ok)return {success:false,error:'로그인 연결 정보를 준비하지 못했습니다. 잠시 후 다시 시도해 주세요.'};
       const { error } = await (link ? supabase.auth.linkIdentity(options) : supabase.auth.signInWithOAuth(options));
       return error ? { success: false, error: socialAuthError(error) } : { success: true };
     } catch (error) { return { success: false, error: socialAuthError(error) }; }
   };
 
-  const signup = async ({ email, password, fullName, companyName = '' }) => {
+  const signup = async ({ email, password, fullName, companyName = '', memberType='enterprise' }) => {
     if (!isCloudMode) return login(email, password);
     if (!supabase) return { success: false, error: 'Supabase 연결 설정을 확인해 주세요.' };
-    const { data, error } = await supabase.auth.signUp({
-      email, password, options: { data: { full_name: fullName, company_name: companyName } },
-    });
-    return error ? { success: false, error: error.message }
-      : { success: true, needsConfirmation: !data.session };
+    return signupWithEmail(supabase,{email,password,fullName,companyName,memberType});
   };
 
   const logout = async () => {
@@ -169,7 +164,7 @@ export function AuthProvider({ children }) {
     isAuthenticated: isCloudMode ? Boolean(user) : Boolean(profile),
     isAdmin: profile?.role === 'ADMIN', isAuditor: ['ADMIN', 'AUDITOR'].includes(profile?.role),
     isMember: profile?.role === 'MEMBER', login, signup, logout, switchDemoRole,
-    loginSocial: provider => startSocial(provider), linkSocial: provider => startSocial(provider, true),
+    loginSocial: (provider,options) => startSocial(provider,false,options), linkSocial: provider => startSocial(provider, true),
   }}>{children}</AuthContext.Provider>;
 }
 

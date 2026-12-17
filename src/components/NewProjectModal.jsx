@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useState} from 'react';
 import ModalLayer from './ui/ModalLayer';
+import {programPreparationFields} from '../lib/governmentViewState.mjs';
 import {ISO_STANDARDS_INFO,ISO_MANDATORY_REQUIREMENTS} from '../lib/isoRequirementsData';
 import {
  PROJECT_KINDS,
@@ -31,14 +32,14 @@ export default function NewProjectModal({isOpen,onClose,onCreateProject,initialP
     kind:defaultKind,
     standards:defaultStandards,
     targetDate:'',
-    notes:initialCuration?.notes||'',
+    notes:initialCuration?.notes||programPreparationFields(initialProgram).notes,
     curationOrigin:initialCuration?{companyId:initialCuration.companyId,reportId:initialCuration.reportId,revision:initialCuration.revision,certificationId:initialCuration.certificationId,sourceVersion:initialCuration.sourceVersion,applicationType:CERTIFICATIONS.find(c=>c.id===initialCuration.certificationId)?.policyType}:undefined,
     programId:initialProgram?.id||'',
    });
    setTasks(suggestedProjectTasks(''));
    setManualDateKeys([]);
    setTitleEdited(Boolean(initialProgram?.title||initialCuration));
-   setCustom(initialCuration?.kind==='DOMESTIC'?preparationDocuments(initialCuration.certificationId).map(d=>d.title).join('\n'):'');
+   setCustom(initialCuration?.kind==='DOMESTIC'?preparationDocuments(initialCuration.certificationId).map(d=>d.title).join('\n'):programPreparationFields(initialProgram).documents.join('\n'));
    setError('');
    setReviewed(false);
   }

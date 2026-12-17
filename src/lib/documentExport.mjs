@@ -1,3 +1,4 @@
+import {documentTextHtml} from './documentText.mjs';
 import {buildPlanFormHtml} from './venture/planForm.mjs';
 import { DOCUMENT_REVIEW_STATUSES, requirementReviewState } from './projectWorkflow.mjs';
 
@@ -93,7 +94,7 @@ function renderDocumentSectionHtml(doc, { companyName = '' } = {}) {
    </tbody>
   </table>
   <h2 style="font-size:13pt;margin:16px 0 8px 0;color:#0f172a;">문서 본문</h2>
-  <div style="border:1px solid #cbd5e1;padding:14px;white-space:pre-wrap;font-size:10.5pt;background:#ffffff;">${escapeHtml(bodyText)}</div>
+  <div style="border:1px solid #cbd5e1;padding:14px;white-space:pre-wrap;font-size:10.5pt;background:#ffffff;">${documentTextHtml(bodyText)}</div>
   ${checklistRows}
  </section>`;
 }

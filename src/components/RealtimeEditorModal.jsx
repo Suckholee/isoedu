@@ -1,7 +1,9 @@
 'use client';
+import {documentTextHtml} from '../lib/documentText.mjs';
+import {formatSelection} from '../lib/documentEditing.mjs';
 import ModalLayer from './ui/ModalLayer';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import {
   X,
   Wifi,
@@ -62,7 +64,8 @@ export default function RealtimeEditorModal({
   onSave,
   onUpdateDocument,
   onToggleChecklist,
-  onDeleteDocument
+  onDeleteDocument,
+  readOnly=false
 }) {
   const isDraftDoc = doc?.status === 'DRAFT' || doc?.reviewStatus === 'DRAFT';
   const [activeTab, setActiveTab] = useState(() => (isDraftDoc ? 'edit' : 'preview')); // 'preview' | 'edit' | 'split' | 'audit' | 'vault'
@@ -71,7 +74,9 @@ export default function RealtimeEditorModal({
   const [isRealtimePopupOpen, setIsRealtimePopupOpen] = useState(false);
   const [isCopied, setIsCopied] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
-  const [isAiPolishing, setIsAiPolishing] = useState(false);
+  const editorRef=useRef(null);
+  const [reviewNotice,setReviewNotice]=useState('');
+  function editSelection(format){if(readOnly)return;const el=editorRef.current;if(!el)return;const next=formatSelection(content,el.selectionStart,el.selectionEnd,format);setContent(next.value);requestAnimationFrame(()=>{el.focus();el.setSelectionRange(next.start,next.end);});}
 
   // Enterprise Storage Vault & Revision States
   const { profile } = useAuth();
@@ -110,7 +115,7 @@ export default function RealtimeEditorModal({
 
   const handleFileUpload = async (e) => {
     const file = e.target.files?.[0];
-    if (!file) return;
+    if (!file || readOnly) return;
     setUploadError(null);
     setIsUploading(true);
     try {
@@ -132,7 +137,7 @@ export default function RealtimeEditorModal({
   useEffect(() => {
     if (doc) {
       setContent(doc.contentDraft || doc.content || '');
-      setPlaceholderValues({});
+      setPlaceholderValues({});setReviewNotice('');
     }
   }, [doc]);
 
@@ -141,6 +146,7 @@ export default function RealtimeEditorModal({
   const detectedPlaceholders = extractTemplatePlaceholders(content);
 
   const handleApplyPlaceholders = () => {
+    if(readOnly)return;
     const next = replaceTemplatePlaceholders(content, placeholderValues);
     if (next !== content) {
       setContent(next);
@@ -148,9 +154,9 @@ export default function RealtimeEditorModal({
   };
 
   const handleSave = async () => {
-    if (!doc || isSaving) return;
+    if (!doc || isSaving || readOnly) return;
     setIsSaving(true);
-    try { await onSave?.(doc.id, content); }
+    try {setUploadError(null);const saved=await onSave?.(doc.id,content);if(!saved)throw Error('저장하지 못했습니다. 입력은 유지됩니다.');}catch(e){setUploadError(e.message||'저장하지 못했습니다.');}
     finally { setIsSaving(false); }
   };
 
@@ -182,12 +188,12 @@ export default function RealtimeEditorModal({
   };
 
   const handleReviewStatusChange = async (nextStatus) => {
-    if (!onUpdateDocument || isSaving) return;
+    if (!onUpdateDocument || isSaving || readOnly) return;
     setIsSaving(true);
     try {
       const updated = applyDocumentReviewStatus({ ...doc, contentDraft: content }, nextStatus);
       await onUpdateDocument(updated);
-    } finally {
+    } catch(e){setUploadError(e.message||'확인 상태를 저장하지 못했습니다.');}finally {
       setIsSaving(false);
     }
   };
@@ -205,28 +211,11 @@ export default function RealtimeEditorModal({
     triggerBrowserDownload(content || '', fileName, 'text/markdown;charset=utf-8');
   };
 
-  const handleCopy = () => {
-    navigator.clipboard.writeText(content);
-    setIsCopied(true);
-    setTimeout(() => setIsCopied(false), 2000);
+  const handleCopy = async () => {
+    try{await navigator.clipboard.writeText(content);setIsCopied(true);setTimeout(()=>setIsCopied(false),2000);}catch{setUploadError('복사하지 못했습니다. 본문을 선택해 직접 복사해 주세요.');}
   };
-
-  const handlePrint = () => {
-    window.print();
-  };
-
-  const handleAiPolish = () => {
-    setIsAiPolishing(true);
-    setTimeout(() => {
-      setIsAiPolishing(false);
-      const addition = `\n\n[AI 규격 감사 보완 조항 추가 반영]
-제${Math.floor(Math.random() * 10) + 15}조 (사후심사 증빙 연계 관리)
-  1. 본 규정에 따른 모든 이행 기록은 연 1회 실시되는 정기 사후관리심사 30일 전까지 전사 AI 드라이브에 전자 등록되어야 한다.
-  2. 부적합 발생 시 14일 이내 시정조치계획서(CAR)를 발행하고 경영대리인의 승인을 득한다.`;
-      setContent(prev => prev + addition);
-      alert('🤖 AI가 최신 ISO 9001:2015 및 국내 법정 기준에 부합하도록 [사후심사 증빙 연계 관리] 조항을 보완 삽입하였습니다.');
-    }, 800);
-  };
+  const handlePrint = () => window.print();
+  const handleDocumentCheck = () => {setActiveTab('audit');setReviewNotice('현재 본문의 빈 항목을 확인했습니다. 본문은 변경하지 않았습니다.');};
 
   // D-Day Status Color
   const getDDayBadge = (dDay) => {
@@ -270,9 +259,9 @@ export default function RealtimeEditorModal({
               <div className="flex items-center gap-2 text-xs text-slate-400 mt-0.5">
                 <span>{doc.consultingDomain || 'ISO 규격 인증'}</span>
                 <span>•</span>
-                <span>{doc.department || '품질경영팀'}</span>
+                <span>{doc.department || '부서 미지정'}</span>
                 <span>•</span>
-                <span>담당: {doc.author || '김철수'}</span>
+                <span>담당: {doc.author || '담당자 미지정'}</span>
                 <span>•</span>
                 <span className="text-emerald-600 font-medium flex items-center gap-1">
                   <CheckCircle2 className="w-3.5 h-3.5" />
@@ -302,14 +291,14 @@ export default function RealtimeEditorModal({
                 <div className="absolute right-0 mt-2 w-72 bg-white rounded-xl shadow-2xl border border-slate-200 p-4 z-50 text-xs space-y-2 animate-scale-up">
                   <div className="flex items-center justify-between pb-2 border-b border-slate-100 font-bold text-slate-800">
                     <span className="flex items-center gap-1.5 text-emerald-600">
-                      <Wifi className="w-4 h-4" /> Supabase Realtime
+                      <Wifi className="w-4 h-4" /> 저장 안내
                     </span>
-                    <span className="text-[10px] text-slate-400">채널 정상</span>
+                    <span className="text-[10px] text-slate-400">수동 저장</span>
                   </div>
-                  <div className="space-y-1.5 text-[11px] text-slate-600">
-                    <div className="flex justify-between"><span>상태:</span><b className="text-emerald-600">{isCloudMode ? 'Supabase 저장' : '브라우저 저장'}</b></div>
+                  <p>저장 버튼을 눌러 현재 수정 내용을 반영합니다. 공동 편집 연결 상태를 뜻하지 않습니다.</p><div className="space-y-1.5 text-[11px] text-slate-600">
+                    <div className="flex justify-between"><span>저장 위치:</span><b className="text-emerald-600">{isCloudMode ? 'Supabase 저장' : '브라우저 저장'}</b></div>
 
-                    <div className="flex justify-between"><span>문서 채널:</span><b className="font-mono text-[10px]">realtime:doc:{doc.code}</b></div>
+                    <div className="flex justify-between"><span>문서 코드:</span><b className="font-mono text-[10px]">{doc.code||doc.id}</b></div>
 
                   </div>
                 </div>
@@ -322,7 +311,7 @@ export default function RealtimeEditorModal({
                 <span className="sr-only">문서 내부 확인 상태</span>
                 <select
                   aria-label="문서 내부 확인 상태"
-                  disabled={isSaving}
+                  disabled={isSaving||readOnly}
                   value={currentReviewStatus}
                   onChange={(e) => handleReviewStatusChange(e.target.value)}
                   className="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-800 text-xs font-semibold"
@@ -375,7 +364,7 @@ export default function RealtimeEditorModal({
             {/* Save Button */}
             <button
               onClick={handleSave}
-              disabled={isSaving}
+              disabled={isSaving||readOnly}
               className="px-3.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-xs transition-all"
             >
               <Save className="w-3.5 h-3.5" />
@@ -445,7 +434,7 @@ export default function RealtimeEditorModal({
               }`}
             >
               <Sparkles className="w-3.5 h-3.5 text-purple-600" />
-              <span>🤖 AI 규격 진단</span>
+              <span>작성 점검</span>
             </button>
 
             <button
@@ -463,12 +452,11 @@ export default function RealtimeEditorModal({
 
           {/* Quick AI Polish Action */}
           <button
-            onClick={handleAiPolish}
-            disabled={isAiPolishing}
+            onClick={handleDocumentCheck}
             className="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-xs hover:opacity-95 transition-all"
           >
-            <Sparkles className={`w-3.5 h-3.5 ${isAiPolishing ? 'animate-spin' : ''}`} />
-            <span>{isAiPolishing ? 'AI 조항 분석 중...' : 'AI 규격 조항 보완'}</span>
+            <CheckSquare className="w-3.5 h-3.5" />
+            <span>미작성 항목 점검</span>
           </button>
 
         </div>
@@ -586,11 +574,11 @@ export default function RealtimeEditorModal({
               <div className="space-y-4 pt-2">
                 <h3 className="text-base font-bold text-slate-900 border-b pb-2 flex items-center gap-2">
                   <BookOpen className="w-4 h-4 text-blue-600" />
-                  <span>문서 본문 전문 (Official Standard Text)</span>
+                  <span>문서 본문 · 내부 작성본</span>
                 </h3>
 
                 <div className="prose max-w-none text-slate-800 font-sans text-sm leading-relaxed whitespace-pre-wrap bg-white border border-slate-200/90 rounded-xl p-6 sm:p-8 font-normal shadow-2xs">
-                  {content || '등록된 전문 텍스트가 없습니다.'}
+                  <div dangerouslySetInnerHTML={{__html:documentTextHtml(content||'등록된 전문 텍스트가 없습니다.')}}/>
                 </div>
               </div>
 
@@ -609,7 +597,7 @@ export default function RealtimeEditorModal({
                     {doc.checklist.map((item, idx) => (
                       <div
                         key={idx}
-                        onClick={() => onToggleChecklist && onToggleChecklist(doc.id, idx)}
+                        disabled={readOnly||!onToggleChecklist} onClick={() => onToggleChecklist && onToggleChecklist(doc.id, idx)}
                         className="flex items-center gap-3 p-3 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition-colors text-xs text-slate-800"
                       >
                         {item.done ? (
@@ -688,21 +676,21 @@ export default function RealtimeEditorModal({
                 <div className="flex items-center gap-1 border-b border-slate-200 pb-3 mb-4 text-slate-600 text-xs overflow-x-auto">
                   <span className="font-bold text-slate-900 mr-2">편집 도구</span>
                   <button
-                    onClick={() => setContent(prev => prev + '\n**[강조 조항]** ')}
+                    onClick={() => editSelection('bold')}
                     title="굵게 (Bold)"
                     className="p-1.5 rounded hover:bg-slate-100 cursor-pointer"
                   >
                     <Bold className="w-3.5 h-3.5" />
                   </button>
                   <button
-                    onClick={() => setContent(prev => prev + '\n*[참고 사항]* ')}
+                    onClick={() => editSelection('italic')}
                     title="기울임 (Italic)"
                     className="p-1.5 rounded hover:bg-slate-100 cursor-pointer"
                   >
                     <Italic className="w-3.5 h-3.5" />
                   </button>
                   <button
-                    onClick={() => setContent(prev => prev + '\n<u>[필수 이행 사항]</u> ')}
+                    onClick={() => editSelection('underline')}
                     title="밑줄 (Underline)"
                     className="p-1.5 rounded hover:bg-slate-100 cursor-pointer"
                   >
@@ -710,33 +698,34 @@ export default function RealtimeEditorModal({
                   </button>
                   <div className="h-4 w-px bg-slate-200 mx-1"></div>
                   <button
-                    onClick={() => setContent(prev => prev + '\n- 필수 점검 항목: ')}
+                    onClick={() => editSelection('bullet')}
                     title="글머리 기호 목록"
                     className="p-1.5 rounded hover:bg-slate-100 cursor-pointer"
                   >
                     <List className="w-3.5 h-3.5" />
                   </button>
                   <button
-                    onClick={() => setContent(prev => prev + '\n1. 제1항: \n2. 제2항: ')}
+                    onClick={() => editSelection('number')}
                     title="번호 매기기 목록"
                     className="p-1.5 rounded hover:bg-slate-100 cursor-pointer"
                   >
                     <ListOrdered className="w-3.5 h-3.5" />
                   </button>
                   <button
-                    onClick={() => setContent(prev => prev + '\n### 제 조 (신설 조항)\n')}
+                    onClick={() => editSelection('heading')}
                     title="조항 헤딩 추가"
                     className="px-2 py-1 rounded hover:bg-slate-100 cursor-pointer font-bold text-[11px]"
                   >
                     + 조항 추가
                   </button>
                   <span className="ml-auto text-slate-400 font-mono text-[11px]">
-                    단어수: {content.length} 자
+                    글자수: {content.length} 자
                   </span>
                 </div>
 
                 {/* Textarea Canvas */}
                 <textarea
+                  ref={editorRef} readOnly={readOnly} aria-label="문서 본문 편집"
                   value={content}
                   onChange={(e) => setContent(e.target.value)}
                   rows={activeTab === 'split' ? 24 : 28}
@@ -773,7 +762,7 @@ export default function RealtimeEditorModal({
                     </div>
                   </div>
                   <div className="prose max-w-none text-slate-800 font-sans text-xs sm:text-sm leading-relaxed whitespace-pre-wrap bg-slate-50/60 border border-slate-200/90 rounded-xl p-5">
-                    {content || '등록된 전문 텍스트가 없습니다.'}
+                    <div dangerouslySetInnerHTML={{__html:documentTextHtml(content||'등록된 전문 텍스트가 없습니다.')}}/>
                   </div>
                   <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-[11px] text-slate-500">
                     <span>{companyDisplayName} 사내 표준 문서 · 공식 인증기관 심사·승인 별도</span>
@@ -784,71 +773,7 @@ export default function RealtimeEditorModal({
             </div>
           )}
 
-          {/* TAB 3: AI Compliance Audit & Gap Analysis */}
-          {activeTab === 'audit' && (
-            <div className="bg-white w-full max-w-4xl min-h-full rounded-2xl shadow-lg border border-slate-200 p-8 space-y-6">
-
-              <div className="flex items-center justify-between border-b pb-4">
-                <div>
-                  <h2 className="text-xl font-black text-slate-900 flex items-center gap-2">
-                    <Sparkles className="w-5 h-5 text-purple-600" />
-                    AI 규격 적합성 진단 보고서
-                  </h2>
-                  <p className="text-xs text-slate-500 mt-1">
-                    ISO 국제표준 및 국내 인증 규정에 의거한 자동화 적합성 분석
-                  </p>
-                </div>
-                <div className="text-right">
-                  <span className="text-2xl font-black text-emerald-600">98점</span>
-                  <span className="text-xs text-slate-400 block">적합 등급 (A+)</span>
-                </div>
-              </div>
-
-              {/* Analysis Highlights */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">
-                  <span className="text-xs font-bold block mb-1">규격 충족률</span>
-                  <span className="text-2xl font-black">100%</span>
-                  <p className="text-[11px] mt-1 text-emerald-700">필수 요구 조항 100% 반영 완료</p>
-                </div>
-                <div className="p-4 rounded-xl bg-blue-50 border border-blue-200 text-blue-900">
-                  <span className="text-xs font-bold block mb-1">최신 개정 반영</span>
-                  <span className="text-2xl font-black">최신본</span>
-                  <p className="text-[11px] mt-1 text-blue-700">2024년 최신 개정 법령 적용</p>
-                </div>
-                <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900">
-                  <span className="text-xs font-bold block mb-1">차기 심사 권고</span>
-                  <span className="text-2xl font-black">{doc.dDay ? `D-${doc.dDay}` : '정기'}</span>
-                  <p className="text-[11px] mt-1 text-amber-700">심사 30일 전 증빙 최신화 요망</p>
-                </div>
-              </div>
-
-              {/* AI Recommendations */}
-              <div className="p-5 rounded-xl bg-purple-50/70 border border-purple-200 space-y-3">
-                <h4 className="text-xs font-bold text-purple-900 uppercase tracking-wider flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-purple-600" />
-                  AI 심사원의 맞춤형 개선 가이드
-                </h4>
-                <ul className="text-xs text-purple-950 space-y-2 list-disc pl-4 leading-relaxed">
-                  <li><b>사후심사 증빙 연계:</b> 최근 3개월간의 사내 교육훈련 기록부(IS-F-023)와 부적합 보고서가 본 매뉴얼과 정합성을 이루고 있는지 상호 교차 검증을 완료했습니다.</li>
-                  <li><b>법정 벌칙 리스크:</b> 만기 경과 시 발생할 수 있는 <b>{doc.penaltyRisk || '정기 심사 부적합 리스크'}</b>를 방지하기 위해 심사 신청을 즉시 진행하십시오.</li>
-                  <li><b>전자 결재 인증:</b> 작성자({doc.author})와 대표이사({doc.approver})의 전자 서명이 안전하게 기록 보관되었습니다.</li>
-                </ul>
-              </div>
-
-              {/* Action */}
-              <div className="pt-4 border-t flex justify-end">
-                <button
-                  onClick={handleAiPolish}
-                  className="px-4 py-2 rounded-lg font-bold text-xs bg-purple-600 hover:bg-purple-700 text-white transition-colors flex items-center gap-2 shadow-xs"
-                >
-                  <Sparkles className="w-3.5 h-3.5" />
-                  <span>AI 조항 자동 완성 적용</span>
-                </button>
-              </div>
-
-            </div>
-          )}
+          {activeTab==='audit'&&<section className="bg-white w-full max-w-4xl rounded-xl border border-slate-200 p-6 space-y-4" aria-label="문서 작성 점검"><h2 className="text-lg font-bold">문서 작성 점검</h2><p className="text-sm text-slate-600">현재 본문에서 입력이 필요한 칸을 찾습니다. 규정 적합성·전자서명·기관 심사 결과는 별도 확인이 필요합니다.</p>{reviewNotice&&<p role="status" className="text-sm text-blue-700">{reviewNotice}</p>}{!content.trim()?<p>본문이 비어 있습니다. 편집에서 내용을 작성해 주세요.</p>:detectedPlaceholders.length?<><h3 className="font-semibold">미작성 항목 {detectedPlaceholders.length}개</h3><ul className="list-disc pl-5">{detectedPlaceholders.map(token=><li key={token}>{token}</li>)}</ul></>:<p>자동으로 찾은 빈 입력 칸은 없습니다. 회사 사실·증빙·최신 요구사항은 원문과 대조해 주세요.</p>}<button type="button" onClick={()=>setActiveTab('edit')} className="px-4 py-2 rounded-lg bg-blue-600 text-white">본문 수정하기</button></section>}
 
           {/* TAB 4: Enterprise Storage Vault & File Attachments */}
           {activeTab === 'vault' && (
@@ -880,7 +805,7 @@ export default function RealtimeEditorModal({
                   className="hidden"
                   onChange={handleFileUpload}
                   accept=".pdf,.doc,.docx,.xls,.xlsx,.hwp,.png,.jpg,.jpeg"
-                  disabled={isUploading}
+                  disabled={isUploading||readOnly}
                 />
                 <label
                   htmlFor="vault-file-input"
@@ -989,10 +914,12 @@ export default function RealtimeEditorModal({
 
         </div>
 
+        {uploadError&&activeTab!=='vault'&&<p role="alert" className="px-6 py-2 text-sm text-red-700">{uploadError}</p>}
+        {readOnly&&<p className="px-6 py-2 text-sm text-slate-600">열람 권한입니다. 원문 확인·복사·다운로드를 이용할 수 있습니다.</p>}
         {/* 4. Bottom Document Info Bar */}
         <div className="h-9 border-t border-slate-200 px-6 bg-white flex items-center justify-between text-[11px] text-slate-400 shrink-0 print:hidden">
           <div className="flex items-center gap-4">
-            <span>문서상태: <b>{doc.docStatus || '승인 완료'}</b></span>
+            <span>문서상태: <b>{DOCUMENT_REVIEW_STATUSES[currentReviewStatus]}</b></span>
             <span>•</span>
             <span>글자수: {content.length} 자</span>
             <span>•</span>
@@ -1000,7 +927,7 @@ export default function RealtimeEditorModal({
           </div>
 
           <div className="flex items-center gap-3">
-            {onDeleteDocument && (
+            {onDeleteDocument && !readOnly && (
               <button
                 onClick={() => {
                   if (confirm(`[${doc.code} ${doc.title}] 문서를 드라이브에서 삭제하시겠습니까?`)) {

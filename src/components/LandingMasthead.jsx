@@ -5,14 +5,17 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight, ArrowUp, ArrowUpRight, Building2, CalendarDays, ChevronLeft, Compass,
-  Factory, Files, Globe2, Link2, LogIn, Menu, Network, PackageCheck, PanelLeftOpen, Plane, ShieldCheck,
-  UserRound, X,
+  ClipboardCheck, Factory, FileCheck, Files, Globe2, Link2, LogIn, Menu, Network, PackageCheck, PanelLeftOpen, Plane, ShieldCheck,
+  Sparkles, UserRound, X,
 } from 'lucide-react';
 import styles from './LandingMasthead.module.css';
 import FeaturedInsights from './FeaturedInsights';
 import PeopleDirectory from './PeopleDirectory';
 import {INTERESTS} from '../lib/growthIntake.mjs';
 import {SMART_FACTORY_NOTICE} from '../lib/certificationReport.mjs';
+import {CERTIFICATION_NAV, platformHref} from '../lib/platformRoutes.mjs';
+
+const certificationIcons = { curation: Sparkles, compliance: ClipboardCheck, certification_application: FileCheck };
 
 const certificationAreas = [
   {
@@ -56,7 +59,7 @@ function Mark() {
   return <span className={styles.brandMark} aria-hidden="true">H</span>;
 }
 
-export default function LandingMasthead({user, onLogin, onStart, children, pageContent}) {
+export default function LandingMasthead({user, onLogin, onStart, children, pageContent, mentor}) {
   const [open, setOpen] = useState(true);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [shareStatus, setShareStatus] = useState('');
@@ -130,6 +133,12 @@ export default function LandingMasthead({user, onLogin, onStart, children, pageC
       </div>
       <nav className={styles.nav} aria-label="서비스 메뉴">
         <div>
+          {CERTIFICATION_NAV.map(([id, label]) => {
+            const Icon = certificationIcons[id];
+            return <Link key={id} href={platformHref(id)} aria-label={label} title={label} onClick={close}><Icon size={17} aria-hidden="true"/><span>{label}</span></Link>;
+          })}
+        </div>
+        <div>
           {certificationAreas.map(({key, title, Icon}) =>
             <button key={key} type="button" title={title} aria-label={title} onClick={() => start(key)}>
               <Icon size={17}/><span>{title}</span>
@@ -159,15 +168,16 @@ export default function LandingMasthead({user, onLogin, onStart, children, pageC
       <div className={styles.sidebarBottom}>
         {user
           ? <Link href="/dashboard" aria-label="내 업무"><LogIn size={14}/><span>내 업무</span></Link>
-          : <button aria-label="로그인" onClick={() => {close(); onLogin();}}><LogIn size={14}/><span>로그인</span></button>}
+          : <><Link href="/login" onClick={close}><LogIn size={14}/><span>로그인</span></Link><Link href="/signup" onClick={close}><UserRound size={14}/><span>회원가입</span></Link></>}
       </div>
     </aside>
 
     <div id="landing-content" className={styles.content}>
       {pageContent || <>
+      {mentor}
       <section id="process" className={styles.reportHero} aria-labelledby="report-hero-title">
         <p className={styles.reportHeroScope}>국내외 기업인증 · 제품인증</p>
-        <h1 id="report-hero-title">인증 준비, 무료 리포트부터.</h1>
+        {mentor?<h2 id="report-hero-title" className={styles.reportSubheading}>인증 준비, 무료 리포트부터.</h2>:<h1 id="report-hero-title">인증 준비, 무료 리포트부터.</h1>}
         <p className={styles.reportHeroIntro}>전문자격사와 컨설턴트가 고객에게 공유하는 인증 준비 리포트. 기업은 직접 작성하고, 필요할 때 전문가 검토와 준비 용역을 문의할 수 있습니다.</p>
         <ol className={styles.serviceSteps}>
           {reportSteps.map(({title, detail, badge}, index) =>

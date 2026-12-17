@@ -1,6 +1,7 @@
 import { cookies } from 'next/headers';
 import { createClient } from '../../../utils/supabase/server';
 import { certificationGuides } from '../../../lib/certification-library/catalog.mjs';
+import { CERTIFICATIONS } from '../../../lib/curation/catalog.mjs';
 
 export const dynamic = 'force-dynamic';
 
@@ -8,8 +9,14 @@ function reply(data, status = 200) {
   return Response.json(data, { status, headers: { 'Cache-Control': 'private, no-store' } });
 }
 
-export async function GET() {
+const publicIds = new Set(CERTIFICATIONS.map(item => item.id));
+const publicGuides = certificationGuides.filter(guide => publicIds.has(guide.id));
+
+export async function GET(request) {
   try {
+    if (request && new URL(request.url).searchParams.get('scope') === 'public') {
+      return reply({ guides: publicGuides });
+    }
     const client = createClient(cookies());
     if (!client) return reply({ error: '회원 인증 서비스에 연결할 수 없습니다.' }, 503);
     const { data, error } = await client.auth.getUser();
