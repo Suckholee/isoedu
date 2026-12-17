@@ -1,0 +1,38 @@
+{
+  "programId": "kstartup-179985",
+  "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
+  "eligibility": {
+    "summary": "지역/전공무관 19~34세 일자리밖청년, 군복무합산39세까지. 미취업/취준/쉬었음/예비창업/졸업/1년이상장기휴학. 기업지원금이 아니라 개인교육. 공개지원폼은 사업자보유라도 휴업·실사업없음 또는 월사업소득250만원미만 지원가능(확정시증빙 요청가능)."
+  },
+  "support": {
+    "summary": "국비교육비0원·완주최대20만원(출석일2만원)·중급희망 인턴십매칭 월80만원·취창업확정축하100만원·Claude유료구독 등 조건부. 현금기업사업화지원 아님. 교육1/11~22 평일09~19·출석80%수료."
+  },
+  "application": {
+    "summary": "axkookmin.com/apply에서 기본 정보와 신청 과정, 지원 동기, 최종 동의를 입력합니다."
+  },
+  "period": {
+    "start": "2026-12-10",
+    "end": "2027-01-05",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul"
+  },
+  "evaluation": {
+    "summary": "자격충족 선착순50명, 서류/면접없음·정원시조기마감·합류후개별안내. 단 신청폼은 확정시사업소득 등 증빙가능성 명시."
+  },
+  "exclusions": {
+    "items": []
+  },
+  "businessPlan": {
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "온라인지원서4단계"
+    },
+    {
+      "name": "사업자활동/소득등 자격증빙",
+      "condition": "사업자보유 등 합류확정시 요청가능(공개폼)"
+    }
+  ]
+}

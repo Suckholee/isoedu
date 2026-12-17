@@ -1,0 +1,48 @@
+{
+  "programId": "kstartup-179961",
+  "title": "2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-deadline.do?schM=view&pbancSn=179961",
+  "eligibility": {
+    "summary": "창업에 관심 있는 일반인과 예비창업자가 대상이며 강북구 거주자를 우선합니다."
+  },
+  "support": {
+    "summary": "12월 18일 18~20시 강북청년창업마루에서 정부지원 기초, 글로벌 유통·커머스, 식음료 분야 선배 창업가와 무료 1대1 상담을 진행합니다."
+  },
+  "application": {
+    "summary": "구글폼 필수 문항 13개를 작성합니다. 별도 파일 업로드는 없습니다."
+  },
+  "period": {
+    "start": "2026-12-04",
+    "end": "2026-12-16",
+    "deadlineTime": "23:59",
+    "timezone": "Asia/Seoul"
+  },
+  "evaluation": {
+    "summary": "분야별 5명 내외를 선정해 개별 안내합니다. 선착순 접수와 강북구 거주자 우선 조건이 있습니다."
+  },
+  "exclusions": {
+    "items": []
+  },
+  "businessPlan": {
+    "format": "온라인 상담 신청서, 별도 사업계획서 없음",
+    "sections": [
+      "개인기본/연락",
+      "창업여부/아이템50자이내",
+      "신청분야",
+      "구체적고민",
+      "인지경로",
+      "개인정보활용동의",
+      "일정참석및20분상담·중복응답확인"
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "Google13필수문항·개인정보동의/전일정참석확인",
+      "condition": "전체"
+    },
+    {
+      "name": "별도파일/사업계획서없음",
+      "condition": "전체공개폼정의업로드없음"
+    }
+  ]
+}

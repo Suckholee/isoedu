@@ -1,0 +1,46 @@
+{
+  "programId": "kstartup-179974",
+  "title": "2026 GIPA 스마트테크 사업 성과공유회 개최",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-deadline.do?schM=view&pbancSn=179974",
+  "eligibility": {
+    "summary": "전국기업인/예비창업자(KStartup·주포스터);공개폼소개/폼내포스터는일반시민도안내·업력규모/지역추가제한미공표."
+  },
+  "support": {
+    "summary": "고양스마트테크성과/2027지원소개·투자청전략/AX강연/네트워킹·파우치/양우산등기념품/케이터링. 현금지원/비율/자부담명시없음. 본문/포스터행사12/16 13:30~16:10(접수13:30~14)·폼설명14~16로차이."
+  },
+  "application": {
+    "summary": "구글폼으로 예비 신청한 뒤 담당자의 참석 회신을 확인합니다."
+  },
+  "period": {
+    "start": "2026-12-09",
+    "end": "2026-12-16",
+    "deadlineTime": "14:00",
+    "timezone": "Asia/Seoul"
+  },
+  "evaluation": {
+    "summary": "선착순접수후참석여부회신·점수평가없음. 시민참가가능범위·정원및선착순잔여미확인."
+  },
+  "exclusions": {
+    "items": []
+  },
+  "businessPlan": {
+    "format": "Google예비신청폼5필수·안내쪽추가",
+    "sections": [
+      "소속(무소속예비창업)",
+      "성명직위",
+      "연락처",
+      "이메일",
+      "개인정보동의"
+    ]
+  },
+  "requiredDocuments": [
+    {
+      "name": "소속/신청자성명직위/연락처/이메일/개인정보동의5항목",
+      "condition": "전체"
+    },
+    {
+      "name": "파일/사업계획서요구없음",
+      "condition": "전체폼공개정의업로드없음"
+    }
+  ]
+}

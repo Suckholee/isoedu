@@ -1,0 +1,36 @@
+{
+  "programId": "kstartup-179960",
+  "title": "2026년 서울형 R&D 성과공유회 개최 안내",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179960",
+  "eligibility": {
+    "summary": "서울테크서밋 회원사, 서울형 R&D 지원에 관심 있는 중소기업과 유관기관 등"
+  },
+  "support": {
+    "summary": "12월 17일 13~17시 SETEC 컨벤션홀에서 무료 강연, 시연, 포럼, 2027년 추진계획 소개와 1대1 기업 상담이 진행됩니다."
+  },
+  "application": {
+    "summary": "이벤터스 온라인 모집은 12월 14일 14시에 종료됐습니다. 행사 당일 현장 접수 안내는 공고를 참조하세요."
+  },
+  "period": {
+    "start": "2026-12-04",
+    "end": "2026-12-17",
+    "deadlineTime": "13:00",
+    "timezone": "Asia/Seoul"
+  },
+  "evaluation": {
+    "summary": "행사 참석을 위한 별도 선정 절차는 없습니다."
+  },
+  "exclusions": {
+    "items": []
+  },
+  "businessPlan": {
+    "format": "현장 접수 또는 온라인 행사 신청, 별도 계획서 없음",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "별도제출서류없음",
+      "condition": "KStartup본문·온라인마감폼문항미확인"
+    }
+  ]
+}

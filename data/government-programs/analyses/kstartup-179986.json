@@ -1,0 +1,34 @@
+{
+  "programId": "kstartup-179986",
+  "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-deadline.do?schM=view&pbancSn=179986",
+  "eligibility": {
+    "summary": "본문 참여희망 스타트업 누구나·광진구소재/주소이전희망 우대. 포스터는 광진경제허브센터 입주기업 심화프로그램·입주기업 대상으로 제한해 충돌. 업력/매출/고용규모 별도미기재."
+  },
+  "support": {
+    "summary": "무료 대면1:1 투자IR·법률·세무 컨설팅 기업당50분, 전문가1인당3개사. 도약관408/409호12/15~18. 현금지원한도·비율·자부담 해당없음."
+  },
+  "application": {
+    "summary": "Microsoft Forms에서 희망 분야와 참석 가능한 시간을 선택합니다."
+  },
+  "period": {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul"
+  },
+  "evaluation": {
+    "summary": "우선신청 및 시간대 비중복기업 우선. 12/15 IR09~12,12/16법률13~16,12/17IR09~12,12/18세무13~16. 정량배점 없음."
+  },
+  "exclusions": {
+    "items": []
+  },
+  "businessPlan": {
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "MS Forms 참가신청서"
+    }
+  ]
+}

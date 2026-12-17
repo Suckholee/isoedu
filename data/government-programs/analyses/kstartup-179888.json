@@ -1,0 +1,39 @@
+{
+  "programId": "kstartup-179888",
+  "title": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888",
+  "eligibility": {
+    "summary": "AI 서비스와 업무 절차 개선을 희망하는 서울 소재 스타트업, 초기·예비 창업자"
+  },
+  "support": {
+    "summary": "12월 18일 14~16시 온라인 세미나를 진행하고 참여 기업 중 희망 기업에 AI 전문가와의 1대1 온라인 상담 기회를 제공합니다."
+  },
+  "application": {
+    "summary": "스타트업플러스 PRJ007735에서 신청하고 상담 희망 여부를 기재하세요."
+  },
+  "period": {
+    "start": "2026-11-25",
+    "end": "2026-12-17",
+    "deadlineTime": "17:00",
+    "timezone": "Asia/Seoul"
+  },
+  "evaluation": {
+    "summary": "상담 배정 기준은 주최 측에 문의하세요."
+  },
+  "exclusions": {
+    "items": []
+  },
+  "businessPlan": {
+    "format": "온라인 신청",
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "KStartup별도제출서류없음"
+    },
+    {
+      "name": "컨설팅참여희망여부기재",
+      "condition": "컨설팅희망기업필수"
+    }
+  ]
+}

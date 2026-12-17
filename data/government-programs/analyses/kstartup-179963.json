@@ -1,0 +1,35 @@
+{
+  "programId": "kstartup-179963",
+  "title": "2027년 창업 및 충북지역기업지원사업설명회",
+  "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-deadline.do?schM=view&pbancSn=179963",
+  "eligibility": {
+    "summary": "전국예비창업자/창업기업누구나. 분야·업력·매출/인원제한미공표. 2027지원사업을소개하는설명회로 개별지원사업선정/자격과구분."
+  },
+  "support": {
+    "summary": "12/17 10~16 증평벨포레A홀 창업/기업/수출/IP정책설명·기술사업화/기술이전상담(필요시)·점심12~13제공. 모두의창업·중장년·창업중심/도약·충북TP/바이오/과기/IP/상공회의소/기업진흥원/청주강소특구등 안내. 지원금한도/비율/자부담해당없음. 참가비별도미기재."
+  },
+  "application": {
+    "summary": "별도 신청 없이 12월 17일 행사장에 직접 참석합니다."
+  },
+  "period": {
+    "start": "2026-12-04",
+    "end": "2026-12-16",
+    "deadlineTime": "18:00",
+    "timezone": "Asia/Seoul"
+  },
+  "evaluation": {
+    "summary": "별도심사/선정없이자유참석. 포스터2부10~16을240분으로표기해시작종료와소요시간불일치·세부운영문의필요."
+  },
+  "exclusions": {
+    "items": []
+  },
+  "businessPlan": {
+    "sections": []
+  },
+  "requiredDocuments": [
+    {
+      "name": "별도제출서류없음",
+      "condition": "본문명시·공개포스터에추가양식없음"
+    }
+  ]
+}
